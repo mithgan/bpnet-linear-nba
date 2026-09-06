@@ -28,3 +28,6 @@ env/
 Thumbs.db
 .vscode/
 .idea/
+
+# CatBoost writes training logs next to the notebook while it runs.
+catboost_info/
