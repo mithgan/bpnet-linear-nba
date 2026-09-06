@@ -1,10 +1,4 @@
-"""Stage 5. Concatenate seasons, then add rolling / calendar / ACWR features.
-
-Every feature for game G uses only games with GAME_DATE < G.GAME_DATE for the
-same player: sort by (PLAYER_ID, GAME_DATE), shift(1) within player, then roll.
-
-Outputs: game_level_stats_2015_2025_raw.csv, game_level_stats_2015_2025.csv
-"""
+"""Stage 5. Concatenate seasons, add rolling and ACWR features."""
 from __future__ import annotations
 
 import argparse
@@ -127,8 +121,7 @@ def add_rolling_features(df: pd.DataFrame) -> pd.DataFrame:
     df["DIST_L7_DAYS"] = _calendar_sum(df, "DIST_MILES", 7)
     df["DIST_L28_DAYS"] = _calendar_sum(df, "DIST_MILES", 28)
 
-    # ACWR: acute / chronic, chronic expressed as a weekly equivalent.
-    # Zero or missing chronic gives NaN, never 0 or inf.
+
     chronic_min = df["MIN_L28_DAYS"] / 4.0
     df["ACWR_min_7_28"] = np.where(chronic_min.notna() & (chronic_min > 0),
                                    df["MIN_L7_DAYS"] / chronic_min, np.nan)

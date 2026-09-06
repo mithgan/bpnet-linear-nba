@@ -1,16 +1,4 @@
-"""Assign a body-part confidence tier to every derived absence.
-
-An attribution date can trail the true injury, so tiers are set by how closely
-the source record lines up with the observed absence window:
-
-    high    the windows overlap directly
-    medium  within 14 days
-    lower   within 30 days
-    unknown no record matchable within 30 days -> body_part = 'Unknown'
-
-Adds body_part_confidence and body_part_source. Modifies
-injury_data/injuries_derived.csv in place.
-"""
+"""Assign a body-part confidence tier to every derived absence."""
 from __future__ import annotations
 
 import argparse
@@ -77,7 +65,7 @@ def main() -> None:
     by_pid = {pid: g.reset_index(drop=True) for pid, g in src.groupby("player_id")}
     print(f"{len(der):,} absences, {len(src):,} attribution records")
 
-    # Records i5 already matched by direct overlap are high confidence.
+
     already = der["body_part"].notna() & der["body_part_confidence"].eq("")
     der.loc[already, "body_part_confidence"] = "high"
     der.loc[already, "body_part_source"] = "overlap_match"

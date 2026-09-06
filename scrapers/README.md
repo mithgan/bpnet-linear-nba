@@ -54,6 +54,44 @@ python l1_labels_and_features.py --horizon-games 3   # next 3 team games
 
 ---
 
+## Implementation notes
+
+The scripts carry no inline comments. Four things in them are not self-evident
+and are recorded here instead.
+
+**The header patch in `common.py` is load-bearing.** `nba_api` ships a 2019-era
+Firefox user agent that `stats.nba.com` now silently blocks — requests time out
+with an empty body rather than returning an error. `patch_headers()` overwrites
+`NBAStatsHTTP.headers` at import time, which is what makes every call, including
+the session `nba_api` builds lazily on first request, send a modern Chrome UA
+plus `Origin`/`Referer`/`Sec-Fetch-*`. Remove it and nothing scrapes.
+
+**The live CDN throttles with HTTP 403, not 429.** So in `i1_live_injuries.py` a
+single 403 cannot be read as "this game predates coverage" — it is ambiguous
+between absence and throttling. Only a game that 403s on every attempt is
+recorded unavailable, and eight consecutive 403s trigger a cooldown and a fresh
+session. An earlier version without this marked 608 games unavailable; 606 of
+them returned data on retry.
+
+**Two error strings mean no data, not a transient failure.**
+`'NoneType' object has no attribute 'keys'` and
+`Expecting value: line 1 column 1 (char 0)` are what `nba_api` raises when an
+endpoint has no payload for a game — hustle before 2016-17, defensive matchups
+before 2017-18. `call_endpoint` short-circuits on both instead of burning five
+retries and three cooldowns per game.
+
+**No-leakage in `s5` is enforced by the shift, not by convention.** Every rolling
+and calendar feature groups by `PLAYER_ID`, applies `shift(1)`, and only then
+rolls, so game *G* sees strictly earlier games. Calendar windows shift before the
+time-offset roll for the same reason. ACWR returns NaN when the chronic window is
+zero, never 0 or inf.
+
+**`y_pre` marks one game, deliberately.** Labelling every game before an eventual
+same-season injury would give a single ankle sprain in game 60 roughly 40
+positives, and would teach the model "this player has been healthy a while, he
+is due". Only the immediately preceding game is positive, which yields one
+positive per event and matches `y_next`'s granularity.
+
 ## Reproduction status
 
 Three of these steps were checked against the files that produced the published

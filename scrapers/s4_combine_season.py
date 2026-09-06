@@ -1,8 +1,4 @@
-"""Stage 4. Left-join the seven box scores onto the game log, add player
-info and schedule context.
-
-Output: game_data_output/game_level_stats_combined_{year}.csv
-"""
+"""Stage 4. Join box scores, player info and schedule context."""
 from __future__ import annotations
 
 import argparse
@@ -16,7 +12,7 @@ ENDPOINTS = ["traditional", "advanced", "usage", "track", "fourfactors",
              "hustle", "defensive"]
 PLAYER_INFO = OUTPUT_ROOT / "player_info.csv"
 
-# Roster preamble columns each endpoint repeats, plus the duplicate metrics.
+
 DROP_COLS = ["teamId", "teamTricode", "position", "minutes", "fieldGoalPercentage"]
 
 
@@ -72,7 +68,7 @@ def combine(season: str, force: bool = False):
     base["GAME_ID"] = base["GAME_ID"].astype(str).str.zfill(10)
     base["PLAYER_ID"] = base["PLAYER_ID"].astype(np.int64)
     base["SEASON"] = season
-    # Canonical MIN comes from BoxScoreTraditionalV3, not LeagueGameLog.
+
     base = base.drop(columns=[c for c in ["MIN"] if c in base.columns])
 
     merged = base
@@ -93,7 +89,7 @@ def combine(season: str, force: bool = False):
         merged = merged.merge(bs, on=["GAME_ID", "PLAYER_ID"], how="left",
                               validate="m:1")
 
-    # Not exposed by BoxScoreTraditionalV3.
+
     for col in ("BASIC_BLKA", "BASIC_PFD"):
         if col not in merged.columns:
             merged[col] = np.nan

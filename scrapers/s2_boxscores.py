@@ -1,11 +1,4 @@
-"""Stage 2. The seven box-score endpoint families, one call per game.
-
-Output: game_data_output/season_{year}/boxscore_{endpoint}_{year}.csv
-Resumable via checkpoint_{endpoint}_{year}.json; failed games get three
-retry passes with escalating cooldowns before being left as NaN.
-
-    python s2_boxscores.py --seasons 2017-18 --endpoints traditional,advanced
-"""
+"""Stage 2. Seven box-score endpoint families, one call per game."""
 from __future__ import annotations
 
 import argparse
@@ -43,7 +36,7 @@ ADVANCED = {
     "pacePer40": "PACE_PER40", "possessions": "POSSESSIONS",
 }
 
-# usagePercentage is dropped here; it duplicates Advanced's USG_PCT.
+
 USAGE = {
     "percentageFieldGoalsMade": "USG_PCT_FGM",
     "percentageFieldGoalsAttempted": "USG_PCT_FGA",
@@ -61,8 +54,7 @@ USAGE = {
     "percentagePoints": "USG_PCT_PTS",
 }
 
-# `assists` -> TRACK_AST so it does not collide with Traditional's BASIC_AST.
-# Drives are season-level only (LeagueDashPtStats) and are deliberately absent.
+
 TRACK = {
     "distance": "DIST_MILES", "speed": "AVG_SPEED", "touches": "TOUCHES",
     "passes": "PASSES", "assists": "TRACK_AST",
@@ -81,7 +73,7 @@ TRACK = {
     "defendedAtRimFieldGoalPercentage": "DEF_RIM_FG_PCT",
 }
 
-# eFG% and OREB% are dropped; both already arrive via Advanced.
+
 FOURFACTORS = {
     "freeThrowAttemptRate": "FTA_RATE", "teamTurnoverPercentage": "TM_TOV_PCT",
     "oppEffectiveFieldGoalPercentage": "OPP_EFG_PCT",
@@ -152,9 +144,6 @@ def _defensive(gid):
     return boxscoredefensivev2.BoxScoreDefensiveV2(game_id=gid, timeout=DEFAULT_TIMEOUT)
 
 
-# name -> (factory, rename map, extra columns to keep, minutes target, optional)
-# `minutes` is kept only for Traditional, where it becomes the canonical MIN;
-# every other endpoint re-emits it and would collide on merge.
 ENDPOINTS = {
     "traditional": (_traditional, TRADITIONAL,
                     ("gameId", "personId", "teamId", "teamTricode", "position"),

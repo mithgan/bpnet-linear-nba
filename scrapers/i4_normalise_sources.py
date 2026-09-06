@@ -1,24 +1,4 @@
-"""Normalise both attribution sources into one schema.
-
-i1 emits one row per player per game; i2 emits paired transaction records.
-The attribution step (i7) needs a single shape:
-
-    player_id, name, team, team_id, injured_date, return_date, days_missed,
-    games_missed, body_part, injury_type, body_part_consolidated, severity_bin,
-    season_year
-
-Live feed: an injury record is a run of consecutive team games in which the
-player is INACTIVE with a medical notPlayingReason. injured_date is the first
-such game, return_date the first game he plays afterwards. The description
-("Left Knee; Soreness") splits into body_part and injury_type.
-
-ProSports: the paired records already carry dates; only the body-part
-vocabulary needs consolidating.
-
-Outputs:
-    injury_data/injuries_live.csv        (2020-21 onward)
-    injury_data/injuries_prosports_normalised.csv
-"""
+"""Normalise both attribution sources into one schema."""
 from __future__ import annotations
 
 import argparse
@@ -33,7 +13,7 @@ from common import INJURY_DIR, OUTPUT_ROOT
 INJURY_REASONS = {"INACTIVE_INJURY", "DNP_INJURY", "DND_INJURY",
                   "INACTIVE_HEALTH_AND_SAFETY_PROTOCOLS"}
 
-# Specific patterns first: "patella" must beat "knee", "lower back" beat "back".
+
 BODY_PART_KEYWORDS = [
     ("achilles", "Achilles"), ("achillies", "Achilles"),
     ("groin", "Groin/Adductor"), ("adductor", "Groin/Adductor"),
@@ -67,9 +47,7 @@ BODY_PART_KEYWORDS = [
     ("dental", "Head/Face/Neck"),
 ]
 
-# Descriptions with no anatomical site. They stay unmapped on purpose: the
-# taxonomy has 18 body parts and no illness category, so these records carry
-# no label and drop out at the attribution step.
+
 NON_ANATOMICAL = {"illness", "n/a", "na", "general", "noncovid", "non covid",
                   "notavailable", "not available", "flulike", "flu like", ""}
 
@@ -120,7 +98,7 @@ def build_live(live_glob: str, logs: pd.DataFrame) -> pd.DataFrame:
     live = live.dropna(subset=["person_id"]).drop_duplicates(["game_id", "person_id"])
     live["person_id"] = live["person_id"].astype(np.int64)
 
-    # Team schedule from the box scores, so a missed game is a real team game.
+
     sched = (logs.drop_duplicates(["TEAM_ID", "GAME_ID"])
                  [["TEAM_ID", "TEAM_ABBREVIATION", "GAME_ID", "GAME_DATE", "SEASON"]])
     tri_to_id = dict(zip(sched["TEAM_ABBREVIATION"], sched["TEAM_ID"]))
@@ -130,19 +108,16 @@ def build_live(live_glob: str, logs: pd.DataFrame) -> pd.DataFrame:
     live["is_injury"] = live["notPlayingReason"].fillna("").isin(INJURY_REASONS)
 
     rows = []
-    # The feed lists every rostered player for every game his team played, so
-    # the per-player row sequence IS that player's team schedule. A run of
-    # consecutive injury-coded rows is therefore a run of consecutive team
-    # games missed, with no calendar heuristic needed.
+
+
     for pid, seq in live.sort_values(["person_id", "game_date"]).groupby(
             "person_id", sort=False):
         seq = seq.reset_index(drop=True)
         flag = seq["is_injury"].to_numpy()
         if not flag.any():
             continue
-        # Runs stay unmerged. This file only supplies body-part labels, which
-        # i7 matches to derived absences by date proximity; finer-grained
-        # records match better, and i5 is what enforces the >=2-game rule.
+
+
         edges = np.diff(np.concatenate([[False], flag, [False]]).astype(int))
         starts = np.where(edges == 1)[0]
         ends = np.where(edges == -1)[0] - 1

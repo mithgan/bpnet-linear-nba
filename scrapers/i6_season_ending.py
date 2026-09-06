@@ -1,12 +1,4 @@
-"""Add end-of-season absences, which the stint-window detector cannot see.
-
-i5 searches between a player's first and last appearance, so an injury in late
-March that ends his season is invisible: his last appearance IS the pre-injury
-game. This detects, per (player, season, team), the gap between his last
-appearance and his team's last game, and logs it when it spans >= 2 games.
-
-Modifies injury_data/injuries_derived.csv in place.
-"""
+"""Add end-of-season absences the stint window cannot see."""
 from __future__ import annotations
 
 import argparse

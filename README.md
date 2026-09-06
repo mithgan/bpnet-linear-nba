@@ -24,29 +24,36 @@ packages.
 
 ## Data
 
-The two files the notebook consumes are published as a release asset,
-`bpnet-dataset.zip`, rather than tracked here. The game-level table is 221 MB,
-over GitHub's per-file limit, and both files are derived from third-party
-sources whose terms govern redistribution.
+Both tables the notebook reads are committed here, gzipped. `pd.read_csv` decompresses
+`.csv.gz` by extension inference, so no code change and no extra dependency.
 
-| file | rows | contents |
+| path | gzipped | contents |
 |---|---|---|
-| `game_level_stats_2015_2025.csv` | 175,349 in the modelling window | player-games, 2017-18 through 2023-24, 1,187 players, 145 modelling features |
-| `injuries_derived.csv` | 15,789 | box-score-derived absence spans with `body_part`, `body_part_confidence`, `absence_cause` |
+| `data/game_level_stats_2015_2025.csv.gz` | 64.3 MB | 10 seasons of player-games, 161 columns. The 7 modelling seasons are 175,349 rows over 1,187 players. |
+| `data/injuries_derived.csv.gz` | 0.4 MB | 15,789 absence spans with `body_part`, `body_part_confidence`, `absence_cause`. |
 
-Of the 15,789 absences, 7,032 carry a body part in the taxonomy at the
-`official`, `high`, or `medium` confidence tiers, and those are the ones the
-models see. 8,010 carry a body part at any tier; 978 fall to a lower tier and
-7,779 are unattributed.
+Of the 15,789 absences, 7,032 carry a body part in the taxonomy at the `official`,
+`high`, or `medium` confidence tiers, and those are the ones the models see. 8,010 carry
+a body part at any tier; 978 fall to a lower tier and 7,779 are unattributed.
 
-Labelling `l1_labels_and_features.py` against those two files reproduces the
-published arrays bit for bit:
+`data/provenance/` (4.5 MB) holds the inputs to the injury derivation, so the three-source
+attribution can be audited without re-scraping 86,000 games: ten season game logs, the two
+ProSports attribution files, the live-feed attribution file, and the parsed official injury
+reports.
+
+Running `scrapers/l1_labels_and_features.py` against these reproduces the published label
+arrays bit for bit:
 
 ```
 y_next positives 12,835     y_pre positives 5,123     tab_X (175349, 145)
 ```
 
-A second release asset, `bpnet-provenance.zip`, carries the intermediate injury
-sources (the live feed, the transaction log, the parsed official report PDFs,
-and the per-season game logs) so the derivation can be re-run without
-re-scraping 86,000 games.
+The raw scraped box-score archive (157 MB) is not redistributed. It is regenerable by
+`scrapers/s2_boxscores.py` and is already merged into the feature table.
+
+## Provenance and terms
+
+The feature table is derived from `stats.nba.com` and `cdn.nba.com` via `nba_api`; the
+injury records come from ProSports Transactions and from the NBA's published official
+injury reports. Those sources set their own terms of use, which this repository does not
+relicense. The code is MIT licensed; see `LICENSE`.

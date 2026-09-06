@@ -1,7 +1,4 @@
-"""Stage 1. LeagueGameLog per season -> the game-id list everything else uses.
-
-Output: game_data_output/season_{year}/game_log_{year}.csv
-"""
+"""Stage 1. LeagueGameLog per season."""
 from __future__ import annotations
 
 import argparse

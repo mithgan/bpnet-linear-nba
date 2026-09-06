@@ -1,16 +1,4 @@
-"""Injury source B. ProSportsTransactions, used for 2015-16 through 2019-20.
-
-Selenium is needed only to clear the Cloudflare challenge; solve it once in
-the visible Chrome window when prompted, then pagination proceeds unattended.
-
-Each "Placed on IL" is paired with the IMMEDIATELY-NEXT "Activated" for that
-player, then the return date is capped at the first game the player actually
-played after the onset. Records for the same (player, body part) within 7 days
-of each other collapse to one, since ProSports emits several transaction rows
-per injury cycle.
-
-Output: injury_data/injuries_prosports.csv
-"""
+"""Injury source B. ProSportsTransactions, 2015-16 to 2019-20."""
 from __future__ import annotations
 
 import argparse

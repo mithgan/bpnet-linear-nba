@@ -1,19 +1,4 @@
-"""Group fragmented absence records into clinical episodes.
-
-Three defects in the raw spans, fixed by adding columns rather than merging
-rows, so per-record analysis is unaffected:
-
-  trade splits     detection groups by (player, team), so one absence spanning
-                   a trade becomes two records
-  pass overlap     the end-of-season pass re-detects spans the primary pass
-                   already had, producing overlapping windows
-  re-aggravation   one game played between two absences is one episode
-
-Adds episode_id, episode_n_records, games_missed_corrected (an episode-level
-value repeated on every member row, not a share) and games_missed_flag.
-
-Output: injury_data/injuries_derived_corrected.csv
-"""
+"""Group fragmented absence records into clinical episodes."""
 from __future__ import annotations
 
 import argparse
@@ -71,9 +56,7 @@ def main() -> None:
             return True
         return a == b
 
-    # A player cannot be absent twice at once: if this record's window overlaps
-    # the running episode window it is the same absence and must merge even
-    # when the two rows carry different body-part labels (the trade case).
+
     eids, cur, prev_pid, run_end = [], 0, None, None
     for _, r in d.iterrows():
         overlaps = (run_end is not None and r["player_id"] == prev_pid

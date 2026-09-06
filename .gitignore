@@ -1,12 +1,15 @@
-# Datasets. Published as release assets rather than tracked; both are derived
-# from third-party sources whose terms govern redistribution.
-data/
+# The two derived tables and the provenance set ship gzipped under data/ and are
+# tracked. What stays out is the raw scraped archive: regenerable by scrapers/s2,
+# already merged into the feature table, and 157 MB.
 game_data_output/
 injury_data/
-*.csv
-!reference/*.csv
 *.npz
 *.zip
+
+# Loose uncompressed CSVs. The tracked data is committed as .csv.gz, which these
+# patterns do not match.
+*.csv
+!data/**/*.csv.gz
 
 # Run outputs
 v70_outputs/

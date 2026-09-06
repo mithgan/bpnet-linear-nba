@@ -1,15 +1,4 @@
-"""Injury source C. NBA official injury report PDFs, 2021-22 onward.
-
-League-mandated reports filed by team medical staff, one per game date, with a
-granular Reason string ("Injury/Illness - Left Knee; Soreness", "G League -
-Two-Way", "Injury/Illness - Illness; Medical"). Parsed with pdfplumber using
-word-position bands, which is what handles the multi-line Reason wrapping.
-
-For each date the latest available report that day is used (the most final
-pre-game version).
-
-Output: injury_data/official_injury_reports_2021_2025.csv
-"""
+"""Injury source C. NBA official injury report PDFs, 2021-22 onward."""
 from __future__ import annotations
 
 import argparse
@@ -57,9 +46,7 @@ def parse_report(pdf_bytes: bytes) -> list[dict]:
             if not words:
                 continue
 
-            # Header tokenization differs by era: 2023-24+ emits 'PlayerName'
-            # and 'CurrentStatus' concatenated, 2021-23 splits them. Anchor off
-            # the 'Reason' word that shares a row with 'Matchup' and 'Team'.
+
             page_hdr, header_bottom = None, -1.0
             for rw in [w for w in words if w["text"] == "Reason"]:
                 row = [w for w in words if abs(w["top"] - rw["top"]) < 3]

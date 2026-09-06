@@ -1,15 +1,4 @@
-"""Derive absences from the box score, then attach a body part.
-
-An absence is a run of >= min_games_missed consecutive team games in which the
-player did not appear, inside his (player, team) stint window. Detection is
-anchored on the box score rather than on any injury report, so every positive
-label corresponds to a real absence.
-
-absence_start is the date of the FIRST MISSED GAME, not the date of injury:
-a public box score contains no injury date.
-
-Output: injury_data/injuries_derived.csv
-"""
+"""Derive absences from the box score and attach a body part."""
 from __future__ import annotations
 
 import argparse
@@ -145,7 +134,7 @@ def attach_body_parts(derived: pd.DataFrame) -> pd.DataFrame:
     src["player_id"] = pd.to_numeric(src["player_id"], errors="coerce")
     src = src.dropna(subset=["player_id", "injured_date"])
     src["player_id"] = src["player_id"].astype(np.int64)
-    # A claimed return more than a year out is a bad pairing, not a real span.
+
     src.loc[(src["return_date"] - src["injured_date"]).dt.days > 365, "return_date"] = pd.NaT
     by_player = {pid: g for pid, g in src.groupby("player_id")}
 

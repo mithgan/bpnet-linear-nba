@@ -1,4 +1,4 @@
-"""Shared scraping primitives: header patch, retry, cooldown, checkpoints."""
+"""Shared scraping primitives: headers, retry, cooldown, checkpoints."""
 from __future__ import annotations
 
 import gc
@@ -43,9 +43,7 @@ _ENDPOINT_MODULES = (
     "nba_api.stats.endpoints.commonplayerinfo",
 )
 
-# nba_api ships a 2019-era Firefox UA that stats.nba.com now silently blocks
-# (read timeouts, empty body). Overwriting the class attribute is what makes
-# every call, including nba_api's own lazily-built session, send these.
+
 _HEADERS = {
     "Host": "stats.nba.com",
     "User-Agent": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -123,12 +121,7 @@ def rate_limit_sleep() -> None:
 
 def call_endpoint(factory, *, df_index: int = 0,
                   max_retries: int = MAX_RETRIES) -> pd.DataFrame | None:
-    """Call an nba_api endpoint factory with exponential backoff (1,2,4,8,16s).
-
-    HTTP 429 forces a 60s sleep plus a full connection reset. Two error
-    strings mean the endpoint has no data for this game rather than a
-    transient failure, so they short-circuit instead of burning retries.
-    """
+    """Call an nba_api endpoint factory with exponential backoff (1,2,4,8,16s)."""
     delay = 1.0
     for attempt in range(1, max_retries + 1):
         try:

@@ -1,22 +1,8 @@
-"""Build the modelling arrays: 145 tabular features, the per-body-part
-history block, and the two labels.
-
-    y_next[i,j]  1 iff an absence attributed to part j starts within the
-                 horizon after game i
-    y_pre[i,j]   the single game immediately preceding each within-season
-                 absence at part j
-    cnt_log/days_log  the two body-part-specific history dimensions; the
-                 remaining 18 of each part's 20-dim vector are an identity
-                 one-hot, added at train time
-
---horizon-games k denominates the horizon in the player's team's next k games
-instead of days, which holds the label's exposure constant across rows.
-
-Output: model_cache.npz
-"""
+"""Build the modelling arrays: features, history block, labels."""
 from __future__ import annotations
 
 import argparse
+import pathlib
 from collections import defaultdict
 
 import numpy as np
@@ -35,7 +21,7 @@ DAYS_CAP = 730
 SEASONS = ["2017-18", "2018-19", "2019-20", "2020-21", "2021-22", "2022-23",
            "2023-24"]
 
-# Identifiers and free-text columns; everything else becomes a feature.
+
 DROP = ["PLAYER_ID", "PLAYER_NAME", "GAME_ID", "GAME_DATE", "SEASON",
         "TEAM_ABBREVIATION", "OPPONENT_TEAM_ABBREVIATION", "MATCHUP", "WL",
         "BIRTHDATE", "DRAFT_YEAR", "DRAFT_NUMBER", "SEASON_ID", "TEAM_ID",
@@ -48,12 +34,15 @@ def main() -> None:
     p.add_argument("--horizon-games", type=int, default=0,
                    help="if >0, use the team's next k games instead of days")
     p.add_argument("--seasons", default=",".join(SEASONS))
+    p.add_argument("--injuries", default=str(INJURY_DIR / "injuries_derived.csv"))
+    p.add_argument("--games", default=str(OUTPUT_ROOT / "game_level_stats_2015_2025.csv"))
     p.add_argument("--out", default=str(OUTPUT_ROOT / "model_cache.npz"))
     args = p.parse_args()
     seasons = [s.strip() for s in args.seasons.split(",") if s.strip()]
 
-    games = pd.read_csv(OUTPUT_ROOT / "game_level_stats_2015_2025.csv",
-                        dtype={"GAME_ID": str})
+    src = pathlib.Path(args.games)
+    games = (pd.read_parquet(src) if src.suffix == ".parquet"
+             else pd.read_csv(src, dtype={"GAME_ID": str}))
     games["GAME_DATE"] = pd.to_datetime(games["GAME_DATE"])
     games = games[games["SEASON"].isin(seasons)].reset_index(drop=True)
     games["SEASON_YEAR"] = games["SEASON"].str[:4].astype(int)
@@ -61,7 +50,7 @@ def main() -> None:
     n = len(games)
     print(f"{n:,} player-games over {len(seasons)} seasons")
 
-    inj = pd.read_csv(INJURY_DIR / "injuries_derived_corrected.csv")
+    inj = pd.read_csv(args.injuries)
     inj = inj[inj.body_part.isin(BP) & inj.body_part_confidence.isin(KEEP_TIERS)].copy()
     inj["d"] = pd.to_datetime(inj["absence_start"])
     inj["b"] = inj["body_part"].map(BP)
@@ -105,9 +94,7 @@ def main() -> None:
             else:
                 break
 
-    # y_pre marks only the single game before each absence. Labelling every
-    # earlier game would give one sprain ~40 positives and teach the model
-    # "this player is due" rather than the event itself.
+
     season_end = games.groupby("SEASON_YEAR")["GAME_DATE"].max().to_dict()
     y_pre = np.zeros((n, N), np.uint8)
     rows_by_player = {p_: g[["SEASON_YEAR"]].assign(idx=g.index,

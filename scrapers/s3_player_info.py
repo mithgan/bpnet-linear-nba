@@ -1,10 +1,4 @@
-"""Stage 3. CommonPlayerInfo once per player, joined later on PLAYER_ID.
-
-The only endpoint queried outside game granularity. Every field is constant
-within a season and independent of any game outcome.
-
-Output: game_data_output/player_info.csv
-"""
+"""Stage 3. CommonPlayerInfo once per player."""
 from __future__ import annotations
 
 import argparse

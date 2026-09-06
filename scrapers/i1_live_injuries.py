@@ -1,14 +1,4 @@
-"""Injury source A. NBA live box-score feed (cdn.nba.com), 2019-20 onward.
-
-The only NBA source with a structured inactivity reason: per player it gives
-status, notPlayingReason (an enum separating injury from coach's decision and
-G-League assignment) and notPlayingDescription ("Left Knee; Soreness").
-
-nba_api's live wrapper fails against this host; a modern Chrome UA plus
-Origin/Referer/Sec-Fetch headers succeeds, so this calls the CDN directly.
-
-Output: injury_data/live_boxscore_injuries_{first}_{last}.csv
-"""
+"""Injury source A. NBA live box-score feed, 2019-20 onward."""
 from __future__ import annotations
 
 import argparse
@@ -38,8 +28,8 @@ HEADERS = {
 FIRST_LIVE_SEASON = 2019
 RATE_LIMIT = 0.5
 MAX_RETRIES = 5
-# The CDN throttles with 403, not 429, so a single 403 cannot be read as
-# "game absent". Only a game that 403s on every attempt is unavailable.
+
+
 CONSEC_403_COOLDOWN = 8
 COOLDOWN_SECONDS = 90
 

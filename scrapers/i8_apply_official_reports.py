@@ -1,14 +1,4 @@
-"""Resolve still-Unknown absences against the official injury report.
-
-Two jobs. Where the report gives an anatomical Reason, the body part is
-upgraded to the 'official' tier. Where the player is absent from the report
-entirely, that is recorded as absence_cause='not_on_injury_report': the report
-lists every player with a real designation, so no entry means the absence was
-almost certainly non-medical.
-
-Only applies to the seasons the report covers (2021-22 onward).
-Modifies injury_data/injuries_derived.csv in place.
-"""
+"""Resolve Unknown absences against the official injury report."""
 from __future__ import annotations
 
 import argparse
@@ -30,7 +20,7 @@ def normalize_name(name) -> str:
     if not isinstance(name, str):
         return ""
     n = name.lower().replace(".", " ").replace(",", " ").replace("'", "").replace("-", " ")
-    # Sorted tokens so "Last, First" and "First Last" collapse to one key.
+
     return " ".join(sorted(t for t in n.split() if t and t not in SUFFIXES))
 
 
@@ -51,7 +41,6 @@ def build_name_to_id() -> dict[str, int]:
 
 
 def match_body_part(compact: str, low: str) -> str | None:
-    # The reason slot sits after "Injury/Illness -" and before the ";".
     m = re.search(r"injury\s*illness\s*[-:]?\s*(.*?)(?:;|$)", low)
     space = re.sub(r"\s+", "", m.group(1) if m else low)
     for kw, part in BODY_PART_KEYWORDS:
@@ -130,7 +119,7 @@ def main() -> None:
     causes: Counter = Counter()
     for i in target.index:
         row = der.loc[i]
-        # +/- 2 days catches games covered by an adjacent day's snapshot.
+
         days = pd.date_range(row["absence_start"] - pd.Timedelta(days=2),
                              row["absence_end"] + pd.Timedelta(days=2), freq="D")
         hits = [h for d in days for h in idx.get((int(row["player_id"]), d.normalize()), [])]
