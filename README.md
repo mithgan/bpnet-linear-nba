@@ -1,4 +1,4 @@
-# A Linear Model Suffices — code and data
+# BPNet-Linear — code and data
 
 ## Quick start
 
