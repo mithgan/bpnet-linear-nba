@@ -1,0 +1,27 @@
+# Datasets. Published as release assets rather than tracked; both are derived
+# from third-party sources whose terms govern redistribution.
+data/
+game_data_output/
+injury_data/
+*.csv
+!reference/*.csv
+*.npz
+*.zip
+
+# Run outputs
+v70_outputs/
+checkpoint_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
