@@ -31,3 +31,6 @@ Thumbs.db
 
 # CatBoost writes training logs next to the notebook while it runs.
 catboost_info/
+
+# Architecture figures are tracked as PNG only; the renderer also emits PDF.
+figures/*.pdf
