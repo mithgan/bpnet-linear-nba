@@ -34,3 +34,7 @@ catboost_info/
 
 # Architecture figures are tracked as PNG only; the renderer also emits PDF.
 figures/*.pdf
+
+# The notebook writes its rendered figures beside itself when run from notebooks/.
+# The tracked copies live in figures/ at the repository root.
+notebooks/figures/
