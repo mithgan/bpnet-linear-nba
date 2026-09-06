@@ -98,12 +98,18 @@ scripts with comments trimmed and the seven near-identical box-score scrapers
 consolidated into one file. Logic, rename maps and column drops are unchanged.
 Verifying them end to end would mean re-scraping ~86,000 games.
 
-**Reconstructed.** `i4_normalise_sources.py` did not exist: the three files the
-attribution step consumed arrived already normalised from a preprocessing pass
-that is not in this repository, so the pipeline stopped one step short of
-`injuries_derived.csv`. `i4` closes that gap. Checked against `injuries_main.csv`
-on the one season of raw live data still on disk (2023-24), it recovers 932 of
-1,092 original records on an exact (player, date) match and reproduces the
-body-part distribution closely. It emits more records because it does not merge a
-run separated by a single played game, which is harmless since `i5` enforces the
-≥2-game rule. Treat it as a faithful rebuild, not a bit-exact one.
+**Reconstructed, and not bit-exact.** `i4_normalise_sources.py` did not exist: the
+three files the attribution step consumed arrived already normalised from a
+preprocessing pass that is not in this repository, so the pipeline stopped one step
+short of `injuries_derived.csv`. `i4` closes that gap, but it is the one script here
+that does not reproduce what actually produced the paper's data. Checked against
+`injuries_main.csv` on the one season of raw live data still on disk (2023-24), it
+recovers **932 of 1,092** original records on an exact (player, date) match and
+reproduces the body-part distribution closely. It emits **more** records, **1,398
+against 1,092**, because it does not merge a run separated by a single played game;
+`i5` then enforces the ≥2-game rule and matches attributions by date proximity.
+
+Rebuilding the pipeline from scratch therefore yields an `injuries_derived.csv` that
+differs from the committed one. That is expected, not a fault. Use the committed file
+to reproduce the paper; treat `i4` as a faithful rebuild of a step whose original code
+is gone.
