@@ -5,20 +5,21 @@ Net benefit at a risk threshold t is
 
     (TP - w * FP) / n,   w = t / (1 - t),
 
-so a model is worth using at that threshold only if its net benefit exceeds both
-defaults: acting on every unit, and acting on none (which is zero by construction).
-The curves are drawn against the better of those two.
+so a policy is worth adopting at that threshold only if its net benefit beats both defaults:
+acting on every unit, and acting on none (which is zero by construction).  Both defaults are
+drawn, as a decision curve normally shows them.
 
-Two units are shown because they answer different questions. Per cell is a
-(player-game, body part) pair, which is what the model scores. Per player-game is what a
-medical staff acts on, so a player counts once and is flagged when the risk at any body
-part crosses the threshold; that probability is combined as 1 - prod(1 - p_s).
+Two units are shown because they answer different questions.  Per cell is a (player-game, body
+part) pair, which is what the model scores.  Per player-game is what a medical staff acts on, so a
+player counts once and is flagged when the risk at any body part crosses the threshold; that
+probability is combined as 1 - prod(1 - p_s).
 
 Everything comes from revision/results/calibration_d6keep.json (original label) and
 calibration_ep_d6keep.json (episode-aware label), both written by revision/calibration.py.
-No numbers are hard-coded here.
+No numbers are hard-coded here, the panel subtitles included.
 
-    python figures/render_decision_curves.py
+    python figures/render_decision_curves.py            # with the figure title, as drawn for talks
+    python figures/render_decision_curves.py --no-title # title left to the manuscript caption
 
 writes figures/fig3_decision_curves.{pdf,png} and figures/figS_decision_curves_episode.{pdf,png}.
 """
@@ -32,6 +33,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib import font_manager, ticker  # noqa: E402
+from matplotlib.patches import Rectangle  # noqa: E402
 
 ROOT = os.environ.get(
     "BPNET_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -42,33 +44,44 @@ FONT_DIR = os.path.join(FIGURE_DIR, "fonts")
 SEASONS = ["2020-21", "2021-22", "2022-23", "2023-24"]
 INPUTS = "pre-game 35"
 HEAD = "y_next"
+TIE = 0.01          # net benefit per 1,000 below which two policies are called indistinguishable
 
 # Label in the result file -> label in the figure. Order sets the legend and the z-order.
 ARMS = [
     ("BPNet-Linear, recalibrated on hold", "BPNet-Linear",
-     dict(color="#1f3b73", lw=1.7, zorder=5)),
+     dict(color="#2b5d9e", marker="o", ms=4.2, lw=1.8, zorder=6)),
     ("CB-long, recalibrated on hold", "CB-long (multi-task tree)",
-     dict(color="#b5452b", lw=1.3, ls=(0, (5, 2)), zorder=4)),
+     dict(color="#c4573a", marker="s", ms=4.0, lw=1.5, ls=(0, (5, 2)), zorder=5)),
     ("GLM unweighted, as fitted", "Pooled logistic regression",
-     dict(color="#3b7a5a", lw=1.2, ls=(0, (4, 1.5, 1, 1.5)), zorder=3)),
+     dict(color="#4a9068", marker="^", ms=4.2, lw=1.4, ls=(0, (4, 1.5, 1, 1.5)), zorder=4)),
     ("site base rate (no inputs)", "Body-part base rate (no inputs)",
-     dict(color="#777777", lw=1.1, ls=(0, (1, 2)), zorder=2)),
+     dict(color="#8d7bb0", marker="D", ms=3.4, lw=1.3, ls=(0, (1, 2)), zorder=3)),
 ]
 UNITS = [
-    ("cell", "Per cell (player-game and body part)"),
-    ("player_game_any_site", "Per player-game (any body part)"),
+    ("cell", "Per body part and game", "Net benefit per 1,000 cells"),
+    ("player_game_any_site", "Per player-game", "Net benefit per 1,000 player-games"),
 ]
+TITLES = {"original": "Is the model worth acting on?",
+          "episode": "Is the model worth acting on? (episode-aware label)"}
 
 
 def use_paper_font():
-    """Set the paper's typeface if its file is beside this script, else a serif fallback."""
-    for name in ("Lora-Regular.ttf", "Lora-regular.ttf"):
+    """Set the paper's typeface if its files are beside this script, else a serif fallback.
+
+    Every face in the directory is registered, not just the regular one, or the bold panel
+    titles fall back to regular weight and matplotlib warns about it.
+    """
+    family = None
+    for name in sorted(os.listdir(FONT_DIR) if os.path.isdir(FONT_DIR) else []):
+        if not name.lower().endswith(".ttf"):
+            continue
         path = os.path.join(FONT_DIR, name)
-        if os.path.exists(path):
-            font_manager.fontManager.addfont(path)
+        font_manager.fontManager.addfont(path)
+        if name.lower().startswith("lora-regular"):
             family = font_manager.FontProperties(fname=path).get_name()
-            plt.rcParams["font.family"] = family
-            return family
+    if family:
+        plt.rcParams["font.family"] = family
+        return family
     plt.rcParams["font.family"] = "serif"
     plt.rcParams["font.serif"] = ["Georgia", "Cambria", "DejaVu Serif"]
     return plt.rcParams["font.serif"][0]
@@ -84,7 +97,7 @@ def load(label):
 
 
 def series(res, arm, unit):
-    """Mean over seasons of the model's net benefit and of acting on every unit."""
+    """Mean over seasons of the policy net benefit and of acting on every unit, per 1,000."""
     thresholds = None
     model, act_all = [], []
     for season in SEASONS:
@@ -98,81 +111,98 @@ def series(res, arm, unit):
             np.asarray(act_all).mean(0) * 1000.0)
 
 
-def draw(label, outstem, title):
+def subtitle(thresholds, curves, act_all):
+    """The panel's one statistic, read off the curves rather than written by hand.
+
+    The comparison is against the better default at each threshold, which is acting on everyone
+    while that is positive and acting on no one once it is not. Kept to one short line, since a
+    sentence here collides with the neighbouring panel.
+    """
+    best_default = np.maximum(act_all, 0.0)
+    margins = np.vstack([c - best_default for c in curves.values()])
+    best_at = margins.max(0)
+    ahead = best_at > TIE
+    pct = thresholds * 100.0
+    if not ahead.any():
+        return "No model beats the better default"
+    i = int(best_at.argmax())
+    gain = "best margin %+.2f at %g%%" % (best_at[i], pct[i])
+    if ahead.all():
+        return "Beats both defaults throughout; " + gain
+    return "Ties acting on all to %g%%; %s" % (pct[~ahead].max(), gain)
+
+
+def draw(label, outstem, show_title=True):
     res = load(label)
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 3.1))
+    fig, axes = plt.subplots(1, 2, figsize=(9.2, 4.7))
+    handles = labels = None
 
-    for ax, (unit, panel_title) in zip(axes, UNITS):
-        thresholds = None
-        act_all = None
-        curves = []
-        for arm, name, style in ARMS:
+    for ax, (unit, panel_name, ylabel) in zip(axes, UNITS):
+        curves, act_all, thresholds = {}, None, None
+        for arm, name, _ in ARMS:
             thresholds, model, act_all = series(res, arm, unit)
-            curves.append((name, model, style))
+            curves[name] = model
+        # Acting on everyone goes down first and wide, so that a model lying exactly on top of it
+        # reads as coinciding with it rather than hiding it. Per player-game they do coincide.
+        ax.plot(thresholds * 100, act_all, label="Act on all", color="#9aa3ad",
+                lw=4.2, solid_capstyle="round", zorder=1)
+        for arm, name, style in ARMS:
+            ax.plot(thresholds * 100, curves[name], label=name, **style)
+        ax.axhline(0.0, color="#444444", lw=1.1, zorder=2, label="Act on none")
 
-        if unit == "cell":
-            # Absolute net benefit: both defaults are visible, so plot them.
-            for name, model, style in curves:
-                ax.plot(thresholds * 100, model, label=name, **style)
-            ax.plot(thresholds * 100, act_all, label="Act on every unit",
-                    color="#222222", lw=0.9, alpha=0.65, zorder=1)
-            ax.set_ylabel("Net benefit per 1,000 cells")
-            ax.set_ylim(-0.4, 4.4)
-        else:
-            # Acting on every player dominates here, so plot the gain over the better
-            # default; a curve at zero adds nothing to that default.
-            floor = np.maximum(act_all, 0.0)
-            for name, model, style in curves:
-                ax.plot(thresholds * 100, model - floor, label=name, **style)
-            ax.set_ylabel("Net benefit per 1,000 player-games,\nminus the better default")
-            lo = min((m - floor).min() for _, m, _ in curves)
-            hi = max((m - floor).max() for _, m, _ in curves)
-            pad = max(0.35, 0.12 * (hi - lo))
-            ax.set_ylim(lo - pad, hi + pad)
-            ax.text(0.115, (hi + pad) * 0.30,
-                    "every model sits on the default\nuntil the threshold reaches 3%",
-                    fontsize=6.8, color="#666666", va="center", ha="left", linespacing=1.4)
+        ax.set_title("%s\n%s" % (panel_name, subtitle(thresholds, curves, act_all)),
+                     fontsize=9, fontweight="bold", pad=9)
+        ax.set_xlabel("Threshold probability (%)", fontsize=8.5)
+        ax.set_ylabel(ylabel, fontsize=8.5)
 
-        ax.axhline(0.0, color="black", lw=0.7, zorder=0)
-        # A log scale adds its own decade labels, which collide with the thresholds we
-        # actually evaluated, so both tick layers are set explicitly.
+        # Thresholds are spaced by decade, so a log axis spaces the seven evaluated points
+        # evenly; both tick layers are set explicitly or the decade labels collide with them.
         ax.set_xscale("log")
-        ax.xaxis.set_major_locator(ticker.FixedLocator([0.1, 0.2, 0.5, 1, 2, 3, 5]))
+        ax.set_xlim(0.09, 5.6)
+        ax.xaxis.set_major_locator(ticker.FixedLocator(list(thresholds * 100)))
         ax.xaxis.set_major_formatter(ticker.FixedFormatter(
-            ["0.1", "0.2", "0.5", "1", "2", "3", "5"]))
+            [("%g" % t) for t in thresholds * 100]))
         ax.xaxis.set_minor_locator(ticker.NullLocator())
         ax.xaxis.set_minor_formatter(ticker.NullFormatter())
-        ax.set_xlim(0.1, 5)
-        ax.set_xlabel("Risk threshold (%)")
-        ax.set_title(panel_title, fontsize=8.5, pad=6)
-        ax.grid(True, which="major", lw=0.3, alpha=0.45)
-        ax.tick_params(labelsize=7.5)
-        ax.yaxis.label.set_size(8)
-        ax.xaxis.label.set_size(8)
-        for side in ("top", "right"):
-            ax.spines[side].set_visible(False)
 
-    axes[0].legend(loc="upper right", fontsize=6.8, frameon=False, handlelength=2.6,
-                   borderaxespad=0.3)
-    fig.suptitle(title, fontsize=8.5, y=1.015)
-    fig.tight_layout()
+        span = max(act_all.max(), max(c.max() for c in curves.values()))
+        floor = min(0.0, act_all.min(), min(c.min() for c in curves.values()))
+        floor = max(floor, -0.45 * span)          # keep the act-on-all dive from flattening the rest
+        ax.set_ylim(floor - 0.06 * span, span * 1.10)
+
+        ax.grid(True, which="major", color="#c8c8c8", ls=(0, (3, 3)), lw=0.6)
+        ax.set_axisbelow(True)
+        ax.tick_params(labelsize=8, direction="out", length=3)
+        for side in ax.spines.values():
+            side.set_linewidth(0.8)
+            side.set_color("#555555")
+        handles, labels = ax.get_legend_handles_labels()
+
+    if show_title:
+        fig.suptitle(TITLES[label], fontsize=11.5, fontweight="bold", y=0.985)
+    fig.legend(handles, labels, loc="lower center", ncol=3, fontsize=8,
+               frameon=False, handlelength=2.6, columnspacing=2.0, bbox_to_anchor=(0.5, -0.015))
+    fig.tight_layout(rect=(0.012, 0.115, 0.988, 0.955 if show_title else 1.0))
+    fig.patch.set_facecolor("white")
+    fig.add_artist(Rectangle((0.004, 0.004), 0.992, 0.992, transform=fig.transFigure,
+                             fill=False, edgecolor="#3a3a3a", lw=1.1, zorder=1000))
+
     for ext in ("pdf", "png"):
         path = os.path.join(FIGURE_DIR, "%s.%s" % (outstem, ext))
-        fig.savefig(path, dpi=400, bbox_inches="tight")
+        fig.savefig(path, dpi=400, facecolor="white", bbox_inches="tight", pad_inches=0.12)
         print("wrote", path)
     plt.close(fig)
 
 
 def main():
+    show_title = "--no-title" not in sys.argv[1:]
     family = use_paper_font()
-    plt.rcParams.update({"font.size": 8, "axes.linewidth": 0.7,
-                         "xtick.major.width": 0.7, "ytick.major.width": 0.7,
+    plt.rcParams.update({"font.size": 8.5, "axes.linewidth": 0.8,
+                         "xtick.major.width": 0.8, "ytick.major.width": 0.8,
                          "pdf.fonttype": 42, "ps.fonttype": 42})
-    print("typeface:", family)
-    draw("original", "fig3_decision_curves",
-         "Decision curves, pre-game inputs, seven-day horizon, mean of four validation seasons")
-    draw("episode", "figS_decision_curves_episode",
-         "Decision curves, pre-game inputs, seven-day horizon, episode-aware label")
+    print("typeface:", family, "| figure title:", "on" if show_title else "off")
+    draw("original", "fig3_decision_curves", show_title)
+    draw("episode", "figS_decision_curves_episode", show_title)
 
 
 if __name__ == "__main__":
