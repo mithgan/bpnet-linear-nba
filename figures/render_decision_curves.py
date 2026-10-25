@@ -124,12 +124,18 @@ def subtitle(thresholds, curves, act_all):
     ahead = best_at > TIE
     pct = thresholds * 100.0
     if not ahead.any():
-        return "No model beats the better default"
+        return "Never beats the better default"
     i = int(best_at.argmax())
     gain = "best margin %+.2f at %g%%" % (best_at[i], pct[i])
     if ahead.all():
         return "Beats both defaults throughout; " + gain
-    return "Ties acting on all to %g%%; %s" % (pct[~ahead].max(), gain)
+    # Where no model is ahead it is tied with whichever default is better there, and that is not
+    # always the same one: at low thresholds it is acting on everyone, at high thresholds acting
+    # on no one. Naming a single default would be wrong in one panel or the other, so the range
+    # where a model is genuinely ahead is reported instead.
+    lo, hi = pct[ahead].min(), pct[ahead].max()
+    span = "%g%%" % lo if lo == hi else "%g%% to %g%%" % (lo, hi)
+    return "Ahead only from %s; %s" % (span, gain)
 
 
 def draw(label, outstem, show_title=True):
