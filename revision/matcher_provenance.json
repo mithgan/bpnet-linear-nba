@@ -1,0 +1,67 @@
+{
+  "all_original_enrichment": {
+    "n": 5472,
+    "no_winner": 0,
+    "control_reproduces_v1": 0.9362,
+    "win_file_share": {
+      "injuries_2017_2019": 0.4876,
+      "injuries_main": 0.3458,
+      "injuries_2015_2016": 0.1667
+    },
+    "open_ended": 0.3178,
+    "clamped": 0.3178,
+    "stale": 0.4048,
+    "tied": 0.2531,
+    "fresh_exists": 0.7399,
+    "fresh_lost": 0.1897,
+    "among_reproduced": {
+      "n": 5123,
+      "stale": 0.3961,
+      "stale_and_prosports": 0.3709,
+      "won_by_prosports_file": 0.6484
+    }
+  },
+  "kept_2017_20": {
+    "n": 1505,
+    "no_winner": 0,
+    "control_reproduces_v1": 0.9395,
+    "win_file_share": {
+      "injuries_2017_2019": 0.9621,
+      "injuries_2015_2016": 0.0379
+    },
+    "open_ended": 0.2399,
+    "clamped": 0.2399,
+    "stale": 0.4066,
+    "tied": 0.2439,
+    "fresh_exists": 0.6638,
+    "fresh_lost": 0.1674,
+    "among_reproduced": {
+      "n": 1414,
+      "stale": 0.4024,
+      "stale_and_prosports": 0.4024,
+      "won_by_prosports_file": 1.0
+    }
+  },
+  "kept_2020_24_validation": {
+    "n": 2569,
+    "no_winner": 0,
+    "control_reproduces_v1": 0.9206,
+    "win_file_share": {
+      "injuries_main": 0.5815,
+      "injuries_2017_2019": 0.404,
+      "injuries_2015_2016": 0.0144
+    },
+    "open_ended": 0.4371,
+    "clamped": 0.4371,
+    "stale": 0.4504,
+    "tied": 0.2997,
+    "fresh_exists": 0.7661,
+    "fresh_lost": 0.2262,
+    "among_reproduced": {
+      "n": 2365,
+      "stale": 0.4347,
+      "stale_and_prosports": 0.3975,
+      "won_by_prosports_file": 0.4013
+    }
+  }
+}

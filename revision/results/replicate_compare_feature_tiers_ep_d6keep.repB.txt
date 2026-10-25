@@ -1,0 +1,9 @@
+REPLICATES OF feature_tiers_ep_d6keep
+  A: /home/mithrangan/nba_data/revision/feature_tiers_ep_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/feature_tiers_ep_d6keep
+  B: /home/mithrangan/nba_data/revision/feature_tiers_ep_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/feature_tiers_ep_d6keep_repB
+
+RESULT FILES: 720 numbers compared; 0 differ; 0 only in A, 0 only in B
+
+PREDICTION STORES: A has 60 files, B has 60; 60 compared (360 arrays): 60 identical, 0 differ
+
+VERDICT  IDENTICAL: every number and every prediction agrees

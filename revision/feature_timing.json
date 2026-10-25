@@ -1,0 +1,760 @@
+{
+ "source": "game_level_stats_2015_2025.csv",
+ "bytes": 231673469,
+ "rows": 253575,
+ "n_pre_game": 35,
+ "n_same_game": 110,
+ "n_unresolved": 0,
+ "pre_game": [
+  "HOME_AWAY",
+  "DAYS_REST",
+  "IS_BACK_TO_BACK",
+  "GAME_NUMBER_IN_SEASON",
+  "AGE",
+  "PLAYER_HEIGHT_INCHES",
+  "PLAYER_WEIGHT",
+  "EXPERIENCE",
+  "MIN_L5",
+  "MIN_L10",
+  "MIN_L20",
+  "DIST_L5",
+  "DIST_L10",
+  "DIST_L20",
+  "USG_AVG_L5",
+  "USG_AVG_L10",
+  "PACE_AVG_L5",
+  "PACE_AVG_L10",
+  "TOUCHES_SUM_L10",
+  "GAMES_L7_DAYS",
+  "GAMES_L14_DAYS",
+  "PRIOR_SEASON_MIN_PER_GAME",
+  "DEF_POSS_L5",
+  "DEF_POSS_L10",
+  "DEF_MATCHUP_MIN_L10",
+  "MIN_L7_DAYS",
+  "MIN_L28_DAYS",
+  "DIST_L7_DAYS",
+  "DIST_L28_DAYS",
+  "ACWR_min_7_28",
+  "ACWR_dist_7_28",
+  "STD_GAMES_PLAYED",
+  "STD_MIN_MEAN",
+  "STD_DIST_MEAN",
+  "STD_USG_MEAN"
+ ],
+ "same_game": [
+  "MIN",
+  "PTS",
+  "BASIC_FGM",
+  "BASIC_FGA",
+  "BASIC_FG_PCT",
+  "BASIC_FG3M",
+  "BASIC_FG3A",
+  "BASIC_FG3_PCT",
+  "BASIC_FTM",
+  "BASIC_FTA",
+  "BASIC_FT_PCT",
+  "BASIC_OREB",
+  "BASIC_DREB",
+  "BASIC_REB",
+  "BASIC_AST",
+  "BASIC_STL",
+  "BASIC_BLK",
+  "BASIC_TOV",
+  "BASIC_PF",
+  "BASIC_PTS",
+  "PLUS_MINUS",
+  "ADV_OFF_RATING",
+  "ADV_DEF_RATING",
+  "ADV_NET_RATING",
+  "ADV_AST_PCT",
+  "ADV_AST_TO",
+  "ADV_AST_RATIO",
+  "ADV_OREB_PCT",
+  "ADV_DREB_PCT",
+  "ADV_REB_PCT",
+  "ADV_TOV_RATIO",
+  "EFG_PCT",
+  "TS_PCT",
+  "USG_PCT",
+  "PACE",
+  "PACE_PER40",
+  "POSSESSIONS",
+  "ADV_PIE",
+  "USG_PCT_FGM",
+  "USG_PCT_FGA",
+  "USG_PCT_FG3M",
+  "USG_PCT_FG3A",
+  "USG_PCT_FTM",
+  "USG_PCT_FTA",
+  "USG_PCT_OREB",
+  "USG_PCT_DREB",
+  "USG_PCT_REB",
+  "USG_PCT_AST",
+  "USG_PCT_TOV",
+  "USG_PCT_STL",
+  "USG_PCT_BLK",
+  "USG_PCT_BLKA",
+  "USG_PCT_PF",
+  "USG_PCT_PFD",
+  "USG_PCT_PTS",
+  "AVG_SPEED",
+  "DIST_MILES",
+  "REB_CHANCES_OFF",
+  "REB_CHANCES_DEF",
+  "REB_CHANCES",
+  "TOUCHES",
+  "SECONDARY_AST",
+  "FT_AST",
+  "PASSES",
+  "TRACK_AST",
+  "CFGM",
+  "CFGA",
+  "CFG_PCT",
+  "UCFGM",
+  "UCFGA",
+  "UCFG_PCT",
+  "DEF_RIM_FGM",
+  "DEF_RIM_FGA",
+  "DEF_RIM_FG_PCT",
+  "FTA_RATE",
+  "TM_TOV_PCT",
+  "OPP_EFG_PCT",
+  "OPP_FTA_RATE",
+  "OPP_TOV_PCT",
+  "OPP_OREB_PCT",
+  "CONTESTED_SHOTS",
+  "CONTESTED_SHOTS_2PT",
+  "CONTESTED_SHOTS_3PT",
+  "DEFLECTIONS",
+  "CHARGES_DRAWN",
+  "SCREEN_AST",
+  "SCREEN_AST_PTS",
+  "LOOSE_BALLS_OFF",
+  "LOOSE_BALLS_DEF",
+  "LOOSE_BALLS",
+  "BOX_OUTS_OFF",
+  "BOX_OUTS_DEF",
+  "BOX_OUTS",
+  "BASIC_BLKA",
+  "BASIC_PFD",
+  "DEF_MATCHUP_MIN",
+  "DEF_PARTIAL_POSS",
+  "DEF_SWITCHES_ON",
+  "DEF_PTS_ALLOWED",
+  "DEF_REB",
+  "DEF_AST_ALLOWED",
+  "DEF_TOV_FORCED",
+  "DEF_STL",
+  "DEF_BLK",
+  "DEF_FGM_ALLOWED",
+  "DEF_FGA_ALLOWED",
+  "DEF_FG_PCT_ALLOWED",
+  "DEF_FG3M_ALLOWED",
+  "DEF_FG3A_ALLOWED",
+  "DEF_FG3_PCT_ALLOWED"
+ ],
+ "unresolved": [],
+ "columns": {
+  "MIN_L5": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0009"
+  },
+  "MIN_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0008"
+  },
+  "MIN_L20": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0007"
+  },
+  "DIST_L5": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0075"
+  },
+  "DIST_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0072"
+  },
+  "DIST_L20": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0068"
+  },
+  "USG_AVG_L5": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0172"
+  },
+  "USG_AVG_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0159"
+  },
+  "PACE_AVG_L5": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0049"
+  },
+  "PACE_AVG_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0049"
+  },
+  "TOUCHES_SUM_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0245"
+  },
+  "DEF_POSS_L5": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.2059"
+  },
+  "DEF_POSS_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.2055"
+  },
+  "DEF_MATCHUP_MIN_L10": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.2039"
+  },
+  "MIN_L7_DAYS": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0010"
+  },
+  "MIN_L28_DAYS": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0007"
+  },
+  "DIST_L7_DAYS": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0075"
+  },
+  "DIST_L28_DAYS": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0066"
+  },
+  "STD_MIN_MEAN": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0002"
+  },
+  "STD_DIST_MEAN": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0009"
+  },
+  "STD_USG_MEAN": {
+   "timing": "pre-game",
+   "basis": "recomputed from earlier games only: matches 1.0000 of rows; including the target game matches 0.0057"
+  },
+  "ACWR_min_7_28": {
+   "timing": "pre-game",
+   "basis": "ratio of two recomputed pre-game windows: matches 1.0000 of rows"
+  },
+  "ACWR_dist_7_28": {
+   "timing": "pre-game",
+   "basis": "ratio of two recomputed pre-game windows: matches 1.0000 of rows"
+  },
+  "GAMES_L7_DAYS": {
+   "timing": "pre-game",
+   "basis": "games by this player in the 7 days up to and including this date, minus nothing: recomputation matches 1.0000 of rows"
+  },
+  "GAMES_L14_DAYS": {
+   "timing": "pre-game",
+   "basis": "same over 14 days: recomputation matches 1.0000 of rows"
+  },
+  "STD_GAMES_PLAYED": {
+   "timing": "pre-game",
+   "basis": "this player's game number within the season: recomputation matches 1.0000 of rows"
+  },
+  "PRIOR_SEASON_MIN_PER_GAME": {
+   "timing": "pre-game",
+   "basis": "this player's minutes per game in the previous season: recomputation matches 1.0000 of rows"
+  },
+  "DAYS_REST": {
+   "timing": "pre-game",
+   "basis": "a gap between game dates: player-based \"days since this player's previous game\" matches 0.9845, team-based matches 0.0835"
+  },
+  "IS_BACK_TO_BACK": {
+   "timing": "pre-game",
+   "basis": "a function of DAYS_REST alone on 1.0000 of rows"
+  },
+  "HOME_AWAY": {
+   "timing": "pre-game",
+   "basis": "venue, fixed by the schedule"
+  },
+  "GAME_NUMBER_IN_SEASON": {
+   "timing": "pre-game",
+   "basis": "the player's own count of games played this season, including this one: matches 1.0000 of rows (the other reading, team schedule ordinal, matches 0.2697)"
+  },
+  "AGE": {
+   "timing": "pre-game",
+   "basis": "player attribute, constant within a season"
+  },
+  "PLAYER_HEIGHT_INCHES": {
+   "timing": "pre-game",
+   "basis": "player attribute, constant within a season"
+  },
+  "PLAYER_WEIGHT": {
+   "timing": "pre-game",
+   "basis": "player attribute, constant within a season"
+  },
+  "EXPERIENCE": {
+   "timing": "pre-game",
+   "basis": "player attribute, constant within a season"
+  },
+  "MIN": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "PTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FGM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FGA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FG3M": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FG3A": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FG3_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FTM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FTA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_FT_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_OREB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_DREB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_REB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_STL": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_BLK": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_TOV": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_PF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_PTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "PLUS_MINUS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_OFF_RATING": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_DEF_RATING": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_NET_RATING": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_AST_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_AST_TO": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_AST_RATIO": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_OREB_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_DREB_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_REB_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_TOV_RATIO": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "EFG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "TS_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "PACE": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "PACE_PER40": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "POSSESSIONS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "ADV_PIE": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FGM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FGA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FG3M": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FG3A": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FTM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_FTA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_OREB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_DREB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_REB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_TOV": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_STL": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_BLK": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_BLKA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_PF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_PFD": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "USG_PCT_PTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "AVG_SPEED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DIST_MILES": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "REB_CHANCES_OFF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "REB_CHANCES_DEF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "REB_CHANCES": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "TOUCHES": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "SECONDARY_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "FT_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "PASSES": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "TRACK_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CFGM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CFGA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CFG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "UCFGM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "UCFGA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "UCFG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_RIM_FGM": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_RIM_FGA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_RIM_FG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "FTA_RATE": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "TM_TOV_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "OPP_EFG_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "OPP_FTA_RATE": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "OPP_TOV_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "OPP_OREB_PCT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CONTESTED_SHOTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CONTESTED_SHOTS_2PT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CONTESTED_SHOTS_3PT": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEFLECTIONS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "CHARGES_DRAWN": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "SCREEN_AST": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "SCREEN_AST_PTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "LOOSE_BALLS_OFF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "LOOSE_BALLS_DEF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "LOOSE_BALLS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BOX_OUTS_OFF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BOX_OUTS_DEF": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BOX_OUTS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_BLKA": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "BASIC_PFD": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_MATCHUP_MIN": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_PARTIAL_POSS": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_SWITCHES_ON": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_PTS_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_REB": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_AST_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_TOV_FORCED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_STL": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_BLK": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FGM_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FGA_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FG_PCT_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FG3M_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FG3A_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  },
+  "DEF_FG3_PCT_ALLOWED": {
+   "timing": "same-game",
+   "basis": "statistic of the target game from a per-game endpoint"
+  }
+ },
+ "features_json_comparison": {
+  "group": "same-game box score (post-hoc)",
+  "group_size": 123,
+  "pre_game_columns_inside_it": [
+   "ACWR_dist_7_28",
+   "ACWR_min_7_28",
+   "DEF_MATCHUP_MIN_L10",
+   "DIST_L28_DAYS",
+   "DIST_L7_DAYS",
+   "GAME_NUMBER_IN_SEASON",
+   "HOME_AWAY",
+   "MIN_L28_DAYS",
+   "MIN_L7_DAYS",
+   "STD_DIST_MEAN",
+   "STD_GAMES_PLAYED",
+   "STD_MIN_MEAN",
+   "STD_USG_MEAN"
+  ],
+  "same_game_columns_outside_it": []
+ }
+}

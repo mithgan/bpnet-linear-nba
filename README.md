@@ -51,6 +51,13 @@ y_next positives 12,835     y_pre positives 5,123     tab_X (175349, 145)
 The raw scraped box-score archive (157 MB) is not redistributed. It is regenerable by
 `scrapers/s2_boxscores.py` and is already merged into the feature table.
 
+## Revision (October 2026)
+
+`revision/` holds the analyses for the major revision. They use pre-game inputs, corrected
+body-part labels and an episode-aware outcome, and every number comes from two independent runs.
+It also holds the corrected label files and the verified results. Everything above describes the
+submitted version, which is unchanged. See `revision/README.md`.
+
 ## Provenance and terms
 
 The feature table is derived from `stats.nba.com` and `cdn.nba.com` via `nba_api`; the

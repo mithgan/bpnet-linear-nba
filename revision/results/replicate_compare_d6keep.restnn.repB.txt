@@ -1,0 +1,126 @@
+REPLICATES OF no_same_game_d6keep
+  A: /home/mithrangan/nba_data/revision/no_same_game_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep
+  B: /home/mithrangan/nba_data/revision/no_same_game_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep_repB
+
+PARTIAL REPLICATE: 0 numbers and 0 prediction files exist only in A (arms B did not repeat); they are not compared
+
+RESULT FILES: 2200 numbers compared; 179 differ; 0 only in A, 0 only in B
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / ens_auc / p_at_1pct_next :  A 0.054426705370101594  B 0.05563618771165941  (0.00121)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / ens_auc / y_next :  A 0.7027249788535221  B 0.7029098292073345  (0.000185)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / ens_auc / y_season :  A 0.7586616860505406  B 0.758093313353834  (0.000568)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / p_at_1pct_next :  A 0.05265279793581681  B 0.05499113046282857  (0.00234)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / y_next :  A 0.7009127848624287  B 0.7012656384833168  (0.000353)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / y_next_both_kinds_same_sites :  A 0.7160447463623987  B 0.715102095311985  (0.000943)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / y_next_earlier :  A 0.686889307228697  B 0.6858838002911775  (0.00101)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / y_next_last_game :  A 0.7639802227362805  B 0.7631295385070805  (0.000851)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / mean_auc / y_season :  A 0.7550292847103702  B 0.7548156956119456  (0.000214)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [0] / p_at_1pct_next :  A 0.050314465408805034  B 0.05684567005321722  (0.00653)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [0] / y_next :  A 0.7030566327774492  B 0.7031947017515116  (0.000138)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [0] / y_season :  A 0.7568482356744531  B 0.7595352925911621  (0.00269)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [1] / p_at_1pct_next :  A 0.054910498306724724  B 0.055152394775036286  (0.000242)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [1] / y_next :  A 0.6945976342539847  B 0.6960379921461431  (0.00144)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [1] / y_season :  A 0.7480597345661059  B 0.74719200805209  (0.000868)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [2] / p_at_1pct_next :  A 0.052733430091920656  B 0.05297532656023222  (0.000242)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [2] / y_next :  A 0.7050840875558523  B 0.7045642215522957  (0.00052)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / per_seed / [2] / y_season :  A 0.7601798838905516  B 0.7577197861925845  (0.00246)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / seed_std / p_at_1pct_next :  A 0.001877188635191552  B 0.0015841705131743684  (0.000293)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / seed_std / y_next :  A 0.004541548093261866  B 0.0037385479169599876  (0.000803)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2020-21 / seed_std / y_season :  A 0.005112464628664548  B 0.0054414749764220855  (0.000329)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / ens_auc / p_at_1pct_next :  A 0.056733033611646326  B 0.05844572896596018  (0.00171)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / ens_auc / y_next :  A 0.6953789679770708  B 0.698413618977774  (0.00303)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / ens_auc / y_season :  A 0.7602210813665291  B 0.7621256261294201  (0.0019)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / p_at_1pct_next :  A 0.056090772853778635  B 0.055377149789481196  (0.000714)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / y_next :  A 0.6925295540556959  B 0.6962521955067519  (0.00372)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / y_next_both_kinds_same_sites :  A 0.6956531980792254  B 0.6976634575315437  (0.00201)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / y_next_earlier :  A 0.6615511052703765  B 0.6623687157871729  (0.000818)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / y_next_last_game :  A 0.7482425931402304  B 0.7521058751297636  (0.00386)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / mean_auc / y_season :  A 0.756144116720267  B 0.7583642606353015  (0.00222)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [0] / p_at_1pct_next :  A 0.054378077499464786  B 0.05266538214515093  (0.00171)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [0] / y_next :  A 0.6898135256913884  B 0.6907194426594785  (0.000906)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [0] / y_season :  A 0.7493137659527276  B 0.7509645767247041  (0.00165)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [1] / p_at_1pct_next :  A 0.056518946692357096  B 0.057161207450224794  (0.000642)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [1] / y_next :  A 0.6875418641670423  B 0.6990674028211958  (0.0115)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [1] / y_season :  A 0.7560930548160225  B 0.7627213453134539  (0.00663)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [2] / p_at_1pct_next :  A 0.057375294369514024  B 0.056304859773067865  (0.00107)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [2] / y_next :  A 0.7002332723086573  B 0.6989697410395811  (0.00126)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / per_seed / [2] / y_season :  A 0.763025529392051  B 0.7614068598677466  (0.00162)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / seed_std / p_at_1pct_next :  A 0.0012605096505142136  B 0.0019491187160133696  (0.000689)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / seed_std / y_next :  A 0.005525731789308097  B 0.003912450213327986  (0.00161)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2021-22 / seed_std / y_season :  A 0.005597920425928463  B 0.0052598136519152  (0.000338)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / ens_auc / p_at_1pct_next :  A 0.070152786744136  B 0.06864643856251344  (0.00151)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / ens_auc / y_next :  A 0.6761698693803121  B 0.6736662509358295  (0.0025)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / ens_auc / y_season :  A 0.7523427763419409  B 0.7524177132230017  (7.49e-05)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / p_at_1pct_next :  A 0.06649451258876694  B 0.06778566817301485  (0.00129)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / y_next :  A 0.6745505068446357  B 0.6721073199685179  (0.00244)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / y_next_both_kinds_same_sites :  A 0.680792960985341  B 0.6784107381120631  (0.00238)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / y_next_earlier :  A 0.6453856940841023  B 0.6369545417295512  (0.00843)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / y_next_last_game :  A 0.7365740464872298  B 0.7439439213695603  (0.00737)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / mean_auc / y_season :  A 0.7493810650422567  B 0.7503399824826501  (0.000959)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [0] / p_at_1pct_next :  A 0.06240585323864859  B 0.07036797934151065  (0.00796)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [0] / y_next :  A 0.6689688100497941  B 0.6748251678108326  (0.00586)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [0] / y_season :  A 0.7503192469254631  B 0.7542787259027383  (0.00396)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [1] / p_at_1pct_next :  A 0.0675704755756402  B 0.06520335700451904  (0.00237)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [1] / y_next :  A 0.6773108657170556  B 0.6645440176447385  (0.0128)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [1] / y_season :  A 0.7483877171045942  B 0.7435819589625123  (0.00481)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [2] / p_at_1pct_next :  A 0.06950720895201205  B 0.06778566817301485  (0.00172)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [2] / y_next :  A 0.6773718447670577  B 0.6769527744499829  (0.000419)
+    DIFFERS  runs / BPNet-GAT | all 145 / 2022-23 / per_seed / [2] / y_season :  A 0.7494362310967128  B 0.7531592625826996  (0.00372)
+    ... and 119 more
+
+PREDICTION STORES: A has 100 files, B has 100; 100 compared (600 arrays): 90 identical, 10 differ
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 0 y_next  413460 of 413460 cells, largest 0.104
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 0 y_season  413457 of 413460 cells, largest 0.134
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 1 y_next  413460 of 413460 cells, largest 0.0546
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 1 y_season  413460 of 413460 cells, largest 0.0983
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 2 y_next  413459 of 413460 cells, largest 0.0849
+    DIFFERS  BPNet-GAT | all 145 | 2020-21 : seed slot 2 y_season  413459 of 413460 cells, largest 0.0913
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 0 y_next  467189 of 467190 cells, largest 0.0932
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 0 y_season  467190 of 467190 cells, largest 0.0905
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 1 y_next  467190 of 467190 cells, largest 0.509
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 1 y_season  467190 of 467190 cells, largest 0.565
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 2 y_next  467190 of 467190 cells, largest 0.676
+    DIFFERS  BPNet-GAT | all 145 | 2021-22 : seed slot 2 y_season  467190 of 467190 cells, largest 0.737
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 0 y_next  464724 of 464724 cells, largest 0.505
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 0 y_season  464724 of 464724 cells, largest 0.543
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 1 y_next  464724 of 464724 cells, largest 0.531
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 1 y_season  464724 of 464724 cells, largest 0.515
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 2 y_next  464724 of 464724 cells, largest 0.386
+    DIFFERS  BPNet-GAT | all 145 | 2022-23 : seed slot 2 y_season  464724 of 464724 cells, largest 0.523
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 0 y_next  473094 of 473094 cells, largest 0.565
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 0 y_season  473094 of 473094 cells, largest 0.649
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 1 y_next  473094 of 473094 cells, largest 0.366
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 1 y_season  473094 of 473094 cells, largest 0.484
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 2 y_next  473094 of 473094 cells, largest 0.43
+    DIFFERS  BPNet-GAT | all 145 | 2023-24 : seed slot 2 y_season  473094 of 473094 cells, largest 0.494
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 0 y_next  413459 of 413460 cells, largest 0.014
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 0 y_season  413457 of 413460 cells, largest 0.0133
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 1 y_next  411810 of 413460 cells, largest 2.45e-05
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 1 y_season  411103 of 413460 cells, largest 2.95e-05
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 2 y_next  413460 of 413460 cells, largest 0.452
+    DIFFERS  BPNet-GAT | pre-game 35 | 2020-21 : seed slot 2 y_season  413460 of 413460 cells, largest 0.504
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 0 y_next  459906 of 467190 cells, largest 1.2e-05
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 0 y_season  461753 of 467190 cells, largest 1.41e-05
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 1 y_next  467187 of 467190 cells, largest 0.0181
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 1 y_season  467184 of 467190 cells, largest 0.0181
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 2 y_next  467189 of 467190 cells, largest 0.189
+    DIFFERS  BPNet-GAT | pre-game 35 | 2021-22 : seed slot 2 y_season  467190 of 467190 cells, largest 0.214
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 0 y_next  464724 of 464724 cells, largest 0.542
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 0 y_season  464724 of 464724 cells, largest 0.569
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 1 y_next  464724 of 464724 cells, largest 0.474
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 1 y_season  464724 of 464724 cells, largest 0.499
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 2 y_next  464724 of 464724 cells, largest 0.353
+    DIFFERS  BPNet-GAT | pre-game 35 | 2022-23 : seed slot 2 y_season  464723 of 464724 cells, largest 0.371
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 0 y_next  473093 of 473094 cells, largest 0.414
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 0 y_season  473094 of 473094 cells, largest 0.445
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 1 y_next  473091 of 473094 cells, largest 0.567
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 1 y_season  473094 of 473094 cells, largest 0.573
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 2 y_next  473094 of 473094 cells, largest 0.473
+    DIFFERS  BPNet-GAT | pre-game 35 | 2023-24 : seed slot 2 y_season  473094 of 473094 cells, largest 0.51
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 0 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 1 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 2 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 0 y_season  26283 of 473094 cells, largest 0.083
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 1 y_season  26283 of 473094 cells, largest 0.083
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 2 y_season  26283 of 473094 cells, largest 0.083
+
+VERDICT  DIFFERENT: see above; the arms listed must be fitted a third time

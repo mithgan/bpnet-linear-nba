@@ -1,0 +1,9 @@
+REPLICATES OF calibration_ep_d6keep
+  A: /home/mithrangan/nba_data/revision/calibration_ep_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/calibration_ep_d6keep
+  B: /home/mithrangan/nba_data/revision/calibration_ep_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/calibration_ep_d6keep_repB
+
+RESULT FILES: 16937 numbers compared; 0 differ; 0 only in A, 0 only in B
+
+PREDICTION STORES: A has 32 files, B has 32; 32 compared (192 arrays): 32 identical, 0 differ
+
+VERDICT  IDENTICAL: every number and every prediction agrees

@@ -1,0 +1,379 @@
+{
+ "runs": {
+  "BPNet-Linear | pre-game 35": {
+   "2020-21": {
+    "per_seed": [
+     {
+      "y_next": 0.6638183141179906,
+      "y_season": 0.6676587291096069,
+      "p_at_1pct_next": 0.03942912433478471
+     },
+     {
+      "y_next": 0.6658750773867957,
+      "y_season": 0.6594200764547208,
+      "p_at_1pct_next": 0.04184808901790034
+     },
+     {
+      "y_next": 0.6578034557298293,
+      "y_season": 0.6626318437621345,
+      "p_at_1pct_next": 0.040638606676342524
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6624989490782053,
+     "y_season": 0.6632368831088207,
+     "p_at_1pct_next": 0.040638606676342524,
+     "y_next_last_game": 0.6722053738169212,
+     "y_next_earlier": 0.6712038782335327,
+     "y_next_both_kinds_same_sites": 0.6716260855020059,
+     "n_sites_both_kinds": 13
+    },
+    "seed_std": {
+     "y_next": 0.0034247444794668685,
+     "y_season": 0.0033905165634206193,
+     "p_at_1pct_next": 0.0009875381965744159
+    },
+    "ens_auc": {
+     "y_next": 0.6633751915806138,
+     "y_season": 0.6648826690152541,
+     "p_at_1pct_next": 0.03991291727140784
+    }
+   },
+   "2021-22": {
+    "per_seed": [
+     {
+      "y_next": 0.6389810162279533,
+      "y_season": 0.6394403829732499,
+      "p_at_1pct_next": 0.04303147077713552
+     },
+     {
+      "y_next": 0.6454768856607225,
+      "y_season": 0.6456523248755077,
+      "p_at_1pct_next": 0.03767929779490473
+     },
+     {
+      "y_next": 0.6365652447864468,
+      "y_season": 0.640898171076351,
+      "p_at_1pct_next": 0.04174694926140013
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6403410488917075,
+     "y_season": 0.6419969596417029,
+     "p_at_1pct_next": 0.04081923927781346,
+     "y_next_last_game": 0.6419925386780693,
+     "y_next_earlier": 0.6141535427283791,
+     "y_next_both_kinds_same_sites": 0.6255717337279815,
+     "n_sites_both_kinds": 14
+    },
+    "seed_std": {
+     "y_next": 0.0037631194863547183,
+     "y_season": 0.0026523647037775674,
+     "p_at_1pct_next": 0.00228136264370881
+    },
+    "ens_auc": {
+     "y_next": 0.6418433828764646,
+     "y_season": 0.6411274134742945,
+     "p_at_1pct_next": 0.04067651466495397
+    }
+   },
+   "2022-23": {
+    "per_seed": [
+     {
+      "y_next": 0.6441743265144219,
+      "y_season": 0.6577991974406704,
+      "p_at_1pct_next": 0.04432967505917797
+     },
+     {
+      "y_next": 0.6423765605687282,
+      "y_season": 0.6382935919887563,
+      "p_at_1pct_next": 0.03808908973531311
+     },
+     {
+      "y_next": 0.640174073778959,
+      "y_season": 0.6589525285161968,
+      "p_at_1pct_next": 0.03808908973531311
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6422416536207031,
+     "y_season": 0.6516817726485412,
+     "p_at_1pct_next": 0.04016928484326806,
+     "y_next_last_game": 0.6403836837619614,
+     "y_next_earlier": 0.6411479918416151,
+     "y_next_both_kinds_same_sites": 0.6408542796537126,
+     "n_sites_both_kinds": 15
+    },
+    "seed_std": {
+     "y_next": 0.0016358800690278188,
+     "y_season": 0.00947857511010036,
+     "p_at_1pct_next": 0.0029418401340520588
+    },
+    "ens_auc": {
+     "y_next": 0.6418972626402154,
+     "y_season": 0.6528383028480517,
+     "p_at_1pct_next": 0.040025823111684955
+    }
+   },
+   "2023-24": {
+    "per_seed": [
+     {
+      "y_next": 0.6588088215106702,
+      "y_season": 0.6388785730499434,
+      "p_at_1pct_next": 0.03763213530655391
+     },
+     {
+      "y_next": 0.6666769245268821,
+      "y_season": 0.6472331095418626,
+      "p_at_1pct_next": 0.03171247357293869
+     },
+     {
+      "y_next": 0.6553539973034368,
+      "y_season": 0.6513236804317634,
+      "p_at_1pct_next": 0.03340380549682875
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6602799144469963,
+     "y_season": 0.6458117876745232,
+     "p_at_1pct_next": 0.03424947145877378,
+     "y_next_last_game": 0.6584401013678844,
+     "y_next_earlier": 0.6342406181743079,
+     "y_next_both_kinds_same_sites": 0.6434971081982276,
+     "n_sites_both_kinds": 14
+    },
+    "seed_std": {
+     "y_next": 0.004738161109357455,
+     "y_season": 0.005179143515047652,
+     "p_at_1pct_next": 0.002489573182897209
+    },
+    "ens_auc": {
+     "y_next": 0.6614193396355472,
+     "y_season": 0.6481582417844182,
+     "p_at_1pct_next": 0.035306553911205074
+    }
+   }
+  },
+  "CB-long | pre-game 35": {
+   "2020-21": {
+    "per_seed": [
+     {
+      "y_next": 0.6813421175099625,
+      "y_season": 0.696233040657381,
+      "p_at_1pct_next": 0.06700532172230285
+     },
+     {
+      "y_next": 0.6667277894536059,
+      "y_season": 0.6834783765045063,
+      "p_at_1pct_next": 0.0660377358490566
+     },
+     {
+      "y_next": 0.6663320852721315,
+      "y_season": 0.6905782131434954,
+      "p_at_1pct_next": 0.06627963231736816
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6714673307452333,
+     "y_season": 0.6900965434351276,
+     "p_at_1pct_next": 0.06644089662957588,
+     "y_next_last_game": 0.7038828077327751,
+     "y_next_earlier": 0.6729037183497626,
+     "y_next_both_kinds_same_sites": 0.6843836439570256,
+     "n_sites_both_kinds": 13
+    },
+    "seed_std": {
+     "y_next": 0.006984397167327698,
+     "y_season": 0.005218196923211846,
+     "p_at_1pct_next": 0.0004111449373966103
+    },
+    "ens_auc": {
+     "y_next": 0.6684555872445803,
+     "y_season": 0.6924156877622522,
+     "p_at_1pct_next": 0.06845670053217223
+    }
+   },
+   "2021-22": {
+    "per_seed": [
+     {
+      "y_next": 0.637250711296714,
+      "y_season": 0.6669086690754236,
+      "p_at_1pct_next": 0.05502033825733248
+     },
+     {
+      "y_next": 0.6437555699884138,
+      "y_season": 0.6655044810725684,
+      "p_at_1pct_next": 0.05586472602739726
+     },
+     {
+      "y_next": 0.6426297427066748,
+      "y_season": 0.6669544088842942,
+      "p_at_1pct_next": 0.057803468208092484
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6412120079972675,
+     "y_season": 0.6664558530107622,
+     "p_at_1pct_next": 0.05622951083094074,
+     "y_next_last_game": 0.6621100731012363,
+     "y_next_earlier": 0.6284621492107157,
+     "y_next_both_kinds_same_sites": 0.6418795256811188,
+     "n_sites_both_kinds": 14
+    },
+    "seed_std": {
+     "y_next": 0.002838517856140105,
+     "y_season": 0.0006729806614931505,
+     "p_at_1pct_next": 0.0011651191771306893
+    },
+    "ens_auc": {
+     "y_next": 0.641582994587701,
+     "y_season": 0.6671032509555894,
+     "p_at_1pct_next": 0.05502033825733248
+    }
+   },
+   "2022-23": {
+    "per_seed": [
+     {
+      "y_next": 0.6451731737519463,
+      "y_season": 0.6668237735450745,
+      "p_at_1pct_next": 0.05616526791478373
+     },
+     {
+      "y_next": 0.6479162447374853,
+      "y_season": 0.6702891770504944,
+      "p_at_1pct_next": 0.05186141596729073
+     },
+     {
+      "y_next": 0.6439961371921751,
+      "y_season": 0.6663169689364611,
+      "p_at_1pct_next": 0.05508930492791048
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6456951852272023,
+     "y_season": 0.6678099731773433,
+     "p_at_1pct_next": 0.05437199626999498,
+     "y_next_last_game": 0.6631569346162746,
+     "y_next_earlier": 0.630476083240389,
+     "y_next_both_kinds_same_sites": 0.6431653219228884,
+     "n_sites_both_kinds": 15
+    },
+    "seed_std": {
+     "y_next": 0.0016423931273041293,
+     "y_season": 0.0017652292790292922,
+     "p_at_1pct_next": 0.0018287854219900953
+    },
+    "ens_auc": {
+     "y_next": 0.6484407385778622,
+     "y_season": 0.670414896418492,
+     "p_at_1pct_next": 0.05487411233053583
+    }
+   },
+   "2023-24": {
+    "per_seed": [
+     {
+      "y_next": 0.6642647450006929,
+      "y_season": 0.6747204620590747,
+      "p_at_1pct_next": 0.06067653276955603
+     },
+     {
+      "y_next": 0.6788368036321623,
+      "y_season": 0.6726387426584418,
+      "p_at_1pct_next": 0.056659619450317125
+     },
+     {
+      "y_next": 0.6675982049217598,
+      "y_season": 0.6679895459336395,
+      "p_at_1pct_next": 0.06004228329809725
+     }
+    ],
+    "mean_auc": {
+     "y_next": 0.6702332511848716,
+     "y_season": 0.6717829168837186,
+     "p_at_1pct_next": 0.0591261451726568,
+     "y_next_last_game": 0.6709076069904163,
+     "y_next_earlier": 0.6446422042502991,
+     "y_next_both_kinds_same_sites": 0.6549397301464687,
+     "n_sites_both_kinds": 14
+    },
+    "seed_std": {
+     "y_next": 0.0062339834667891145,
+     "y_season": 0.002813732549410867,
+     "p_at_1pct_next": 0.0017632129673286548
+    },
+    "ens_auc": {
+     "y_next": 0.6732504299582204,
+     "y_season": 0.6744967486103965,
+     "p_at_1pct_next": 0.05835095137420719
+    }
+   }
+  }
+ },
+ "meta": {
+  "script": "revision/no_same_game.py",
+  "quick": false,
+  "frozen_injuries_sha256": "0be7d366acba8bd01867b288ecf0c93a2e21df0a3a83a0d833067779fcde8f15",
+  "harness_sha256": "c2e8d8983930f1fd1ab16e98005f6a65f0faee810c3585f25ba207a35286d156",
+  "splits": [
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24"
+  ],
+  "seeds_neural": [
+   42,
+   1,
+   2
+  ],
+  "seeds_tree": [
+   42,
+   1,
+   2
+  ],
+  "n_same_game_columns": 110,
+  "n_pre_game_columns": 35,
+  "timing_facts": {
+   "rows_with_zero_or_missing_minutes": 0,
+   "rows_total": 175349,
+   "y_next": {
+    "rows_with_a_positive_site": 10349,
+    "median_minutes_positive_rows": 21.95,
+    "median_minutes_other_rows": 23.816666666666663,
+    "share_under_12_min_positive_rows": 0.23480529519760363,
+    "share_under_12_min_other_rows": 0.16856969696969698
+   },
+   "y_pre": {
+    "rows_with_a_positive_site": 4046,
+    "median_minutes_positive_rows": 16.416666666666668,
+    "median_minutes_other_rows": 23.85,
+    "share_under_12_min_positive_rows": 0.3741967375185368,
+    "share_under_12_min_other_rows": 0.1677145175507726
+   }
+  },
+  "aggregation": "mean over validation seasons of the mean of per-seed macro AUC",
+  "label": "raw",
+  "labels_source": "d6",
+  "episode_counts": {
+   "coded_rows_v1": 7032,
+   "coded_rows_d6": 5640,
+   "raw_y_next_v1": 12835,
+   "raw_y_next_d6": 10351,
+   "raw_y_season_v1": 5123,
+   "raw_y_season_d6": 4046,
+   "episode_starting_rows_d6": 4421,
+   "episode_y_next_d6": 8672,
+   "episode_y_season_d6": 3197,
+   "cells_with_prior_injury_v1": 364923,
+   "cells_with_prior_injury_d6": 376749,
+   "touched_rows": 2096
+  }
+ },
+ "expectations": {},
+ "predictions": {
+  "directory": "/home/mithrangan/nba_data/revision/predictions/no_same_game_d6",
+  "files_written": 8,
+  "fits_replaced_by_a_stored_file": 0,
+  "not_kept": [],
+  "runs_without_a_stored_file": []
+ }
+}

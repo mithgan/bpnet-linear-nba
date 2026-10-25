@@ -1,0 +1,53 @@
+18:42:46 full no_same_game DIED on signal 11: started again, 1 of 2; where it was is in no_same_game.log
+18:50:46 full no_same_game DIED on signal 11: started again, 2 of 2; where it was is in no_same_game.log
+21:34:51 COPY ep.core.repB: first against no_same_game_ep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_ep.core.repB*.txt]
+12:02:14 COPY raw.core.repB: first against no_same_game_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_raw.core.repB*.txt]
+12:12:30 COPY ep.cblong.repC: first against no_same_game_ep_repC: DIFFERENT: see above; the arms listed must be fitted a third time | second against third: IDENTICAL: every number and every prediction agrees [replicate_compare_ep.cblong.repC*.txt]
+12:16:41 COPY raw.cblong_pregame.repC: first against no_same_game_repC: DIFFERENT: see above; the arms listed must be fitted a third time | second against third: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_raw.cblong_pregame.repC*.txt]
+16:17:53 COPY glm_pregame.repB: first against glm_pregame_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_glm_pregame.repB*.txt]
+17:17:51 full feature_tiers_repB DIED on signal 11: started again, 1 of 2; where it was is in feature_tiers_repB.log
+17:25:28 COPY feature_tiers.repB: first against feature_tiers_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_feature_tiers.repB*.txt]
+19:03:52 COPY robustness.repB: first against robustness_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_robustness.repB*.txt]
+19:45:18 COPY baseline_regularisation.repB: first against baseline_regularisation_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_baseline_regularisation.repB*.txt]
+21:32:52 COPY glm_refit.repB: first against glm_refit_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_glm_refit.repB*.txt]
+23:34:00 COPY feature_tiers_ep.repB: first against feature_tiers_ep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_feature_tiers_ep.repB*.txt]
+00:57:45 COPY calibration_ep.repB: first against calibration_ep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_calibration_ep.repB*.txt]
+01:42:29 COPY calibration.repC: first against calibration_repC: DIFFERENT: see above; the arms listed must be fitted a third time | second against third: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_calibration.repC*.txt]
+02:25:45 COPY partial_pooling.repB: first against partial_pooling_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_partial_pooling.repB*.txt]
+04:20:34 full no_same_game_ep DIED on signal 11: started again, 1 of 2; where it was is in no_same_game_ep.log
+22:04:30 queue3: Windows bugchecked (0x154) at 05:44 during raw.rest.repB (EBBS-anat); queue down until 22:05; recency_check added after glm_refit.repB; CPUs now limited to 0-7 (was 0-11)
+22:07:38 COPY recency_check.repB: first against recency_check_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_recency_check.repB*.txt]
+00:29:14 COPY raw.rest.repB: first against no_same_game_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_raw.rest.repB*.txt]
+02:15:52 COPY ep.rest.repB: first against no_same_game_ep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_ep.rest.repB*.txt]
+02:15:53 queue3 finished
+22:27:15 COPY glm_pregame_d6.repB: first against glm_pregame_d6_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_glm_pregame_d6.repB*.txt]
+22:29:49 COPY recency_check_d6.repB: first against recency_check_d6_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_recency_check_d6.repB*.txt]
+22:43:18 COPY glm_pregame_d6keep.repB: first against glm_pregame_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_glm_pregame_d6keep.repB*.txt]
+22:45:52 COPY recency_check_d6keep.repB: first against recency_check_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_recency_check_d6keep.repB*.txt]
+23:14:01 COPY d6keep.core.repB: first against no_same_game_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.core.repB*.txt]
+23:21:43 COPY d6keep.ep.core.repB: first against no_same_game_ep_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.ep.core.repB*.txt]
+23:29:24 COPY d6.core.repB: first against no_same_game_d6_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6.core.repB*.txt]
+23:36:25 COPY d6.ep.core.repB: first against no_same_game_ep_d6_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6.ep.core.repB*.txt]
+23:36:25 queue3 finished
+18:39:47 COPY d6keep.core4.repB: first against no_same_game_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.core4.repB*.txt]
+18:50:53 COPY d6keep.ep.core4.repB: first against no_same_game_ep_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.ep.core4.repB*.txt]
+19:52:16 COPY paired_intervals.repB: first against paired_intervals_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_paired_intervals.repB*.txt]
+21:41:01 COPY calibration_d6keep.repB: first against calibration_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_calibration_d6keep.repB*.txt]
+22:28:54 COPY calibration_ep_d6keep.repB: first against calibration_ep_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_calibration_ep_d6keep.repB*.txt]
+22:49:55 COPY partial_pooling_d6keep.repB: first against partial_pooling_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_partial_pooling_d6keep.repB*.txt]
+02:16:04 COPY feature_tiers_d6keep.repB: first against feature_tiers_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_feature_tiers_d6keep.repB*.txt]
+03:18:20 COPY feature_tiers_ep_d6keep.repB: first against feature_tiers_ep_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_feature_tiers_ep_d6keep.repB*.txt]
+03:34:35 COPY baseline_regularisation_d6keep_pregame.repB: first against baseline_regularisation_d6keep_pregame_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_baseline_regularisation_d6keep_pregame.repB*.txt]
+06:25:54 COPY robustness_d6keep_pregame.repB: first against robustness_d6keep_pregame_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_robustness_d6keep_pregame.repB*.txt]
+07:50:10 COPY d6keep.leak.repB: first against no_same_game_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.leak.repB*.txt]
+08:19:41 COPY d6keep.ep.leak.repB: first against no_same_game_ep_d6keep_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_d6keep.ep.leak.repB*.txt]
+11:28:14 COPY glm_refit_d6keep.repB: first against glm_refit_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_glm_refit_d6keep.repB*.txt]
+12:09:12 COPY baseline_cext.repB: first against baseline_regularisation_d6keep_pregame_cext_repB: IDENTICAL: every number and every prediction agrees [replicate_compare_baseline_cext.repB*.txt]
+12:52:07 COPY d6keep.all145.repB: first against no_same_game_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.all145.repB*.txt]
+13:07:08 COPY d6keep.ep.all145.repB: first against no_same_game_ep_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.ep.all145.repB*.txt]
+16:51:59 COPY d6keep.restcpu.repB: first against no_same_game_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.restcpu.repB*.txt]
+17:10:40 full no_same_game_ep_d6keep_repB DIED on signal 11: started again, 1 of 2; where it was is in no_same_game_ep_d6keep_repB.log
+17:47:00 COPY d6keep.ep.restcpu.repB: first against no_same_game_ep_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.ep.restcpu.repB*.txt]
+18:53:04 COPY d6keep.restnn.repB: first against no_same_game_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.restnn.repB*.txt]
+19:44:46 COPY d6keep.ep.restnn.repB: first against no_same_game_ep_d6keep_repB: DIFFERENT: see above; the arms listed must be fitted a third time [replicate_compare_d6keep.ep.restnn.repB*.txt]
+19:44:46 queue3 finished

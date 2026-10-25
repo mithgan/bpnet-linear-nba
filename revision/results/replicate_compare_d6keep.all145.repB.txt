@@ -1,0 +1,30 @@
+REPLICATES OF no_same_game_d6keep
+  A: /home/mithrangan/nba_data/revision/no_same_game_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep
+  B: /home/mithrangan/nba_data/revision/no_same_game_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep_repB
+
+PARTIAL REPLICATE: 0 numbers and 0 prediction files exist only in A (arms B did not repeat); they are not compared
+
+RESULT FILES: 1320 numbers compared; 13 differ; 0 only in A, 0 only in B
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / ens_auc / y_next :  A 0.6617353583169358  B 0.6617372627626863  (1.9e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / y_next :  A 0.6617353583169358  B 0.6617372627626863  (1.9e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / y_next_both_kinds_same_sites :  A 0.6729382638343294  B 0.67294042220618  (2.16e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / y_next_earlier :  A 0.6583038196955397  B 0.6583071840756084  (3.36e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / y_next_last_game :  A 0.6959739629492305  B 0.695974352509028  (3.9e-07)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [0] / y_next :  A 0.6617353583169358  B 0.6617372627626863  (1.9e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [1] / y_next :  A 0.6617353583169358  B 0.6617372627626863  (1.9e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [2] / y_next :  A 0.6617353583169358  B 0.6617372627626863  (1.9e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / ens_auc / y_season :  A 0.7218067407599862  B 0.7218370736365421  (3.03e-05)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / mean_auc / y_season :  A 0.7218067407599862  B 0.7218370736365421  (3.03e-05)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [0] / y_season :  A 0.7218067407599862  B 0.7218370736365421  (3.03e-05)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [1] / y_season :  A 0.7218067407599862  B 0.7218370736365421  (3.03e-05)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [2] / y_season :  A 0.7218067407599862  B 0.7218370736365421  (3.03e-05)
+
+PREDICTION STORES: A has 60 files, B has 60; 60 compared (360 arrays): 58 identical, 2 differ
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 0 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 1 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 2 y_next  25818 of 464724 cells, largest 0.0102
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 0 y_season  26283 of 473094 cells, largest 0.083
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 1 y_season  26283 of 473094 cells, largest 0.083
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 2 y_season  26283 of 473094 cells, largest 0.083
+
+VERDICT  DIFFERENT: see above; the arms listed must be fitted a third time

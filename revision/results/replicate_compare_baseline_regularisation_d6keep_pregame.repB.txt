@@ -1,0 +1,9 @@
+REPLICATES OF baseline_regularisation_d6keep_pregame
+  A: /home/mithrangan/nba_data/revision/baseline_regularisation_d6keep_pregame.json  |  /home/mithrangan/nba_data/revision/predictions/baseline_regularisation_d6keep_pregame
+  B: /home/mithrangan/nba_data/revision/baseline_regularisation_d6keep_pregame_repB.json  |  /home/mithrangan/nba_data/revision/predictions/baseline_regularisation_d6keep_pregame_repB
+
+RESULT FILES: 296 numbers compared; 0 differ; 0 only in A, 0 only in B
+
+PREDICTION STORES: A has 52 files, B has 52; 52 compared (184 arrays): 52 identical, 0 differ
+
+VERDICT  IDENTICAL: every number and every prediction agrees

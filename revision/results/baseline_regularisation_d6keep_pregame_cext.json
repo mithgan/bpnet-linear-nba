@@ -1,0 +1,1086 @@
+{
+ "logistic": {
+  "paper (C=1, history in raw units) | 2020-21": {
+   "hold": {
+    "y_next": 0.6909355262907539,
+    "y_season": 0.6965946285994925
+   },
+   "val": {
+    "y_next": 0.6589876558184115,
+    "y_season": 0.7051129772863967
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 298.0
+  },
+  "paper (C=1, history in raw units) | 2021-22": {
+   "hold": {
+    "y_next": 0.6916121739794063,
+    "y_season": 0.7285287032852257
+   },
+   "val": {
+    "y_next": 0.6543619529802605,
+    "y_season": 0.7152137477222347
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 295.5
+  },
+  "paper (C=1, history in raw units) | 2022-23": {
+   "hold": {
+    "y_next": 0.6711074000202975,
+    "y_season": 0.7170197625786953
+   },
+   "val": {
+    "y_next": 0.6652814104130139,
+    "y_season": 0.7051780778850784
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 286.0
+  },
+  "paper (C=1, history in raw units) | 2023-24": {
+   "hold": {
+    "y_next": 0.6567000107667113,
+    "y_season": 0.7030337836114933
+   },
+   "val": {
+    "y_next": 0.6748921048746809,
+    "y_season": 0.6982260335646882
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 259.0
+  },
+  "C=1e-06 | 2020-21": {
+   "hold": {
+    "y_next": 0.6984831218943948,
+    "y_season": 0.7158602048764336
+   },
+   "val": {
+    "y_next": 0.7091614009065055,
+    "y_season": 0.7056180359173034
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-06 | 2021-22": {
+   "hold": {
+    "y_next": 0.6978230874726628,
+    "y_season": 0.7143345577124187
+   },
+   "val": {
+    "y_next": 0.6858799241767075,
+    "y_season": 0.7139291315555013
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-06 | 2022-23": {
+   "hold": {
+    "y_next": 0.6824718487927802,
+    "y_season": 0.7147404218331141
+   },
+   "val": {
+    "y_next": 0.6784127612704136,
+    "y_season": 0.6841978351855593
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-06 | 2023-24": {
+   "hold": {
+    "y_next": 0.6802355503042987,
+    "y_season": 0.6861646583553406
+   },
+   "val": {
+    "y_next": 0.6871585701883935,
+    "y_season": 0.7097242776065742
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-06 | 2020-21": {
+   "hold": {
+    "y_next": 0.7019700973865934,
+    "y_season": 0.721425954734883
+   },
+   "val": {
+    "y_next": 0.711607507338482,
+    "y_season": 0.7112754973308248
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-06 | 2021-22": {
+   "hold": {
+    "y_next": 0.7018008286372132,
+    "y_season": 0.7203715116573773
+   },
+   "val": {
+    "y_next": 0.6896768870442436,
+    "y_season": 0.718057903564573
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-06 | 2022-23": {
+   "hold": {
+    "y_next": 0.6869982802049919,
+    "y_season": 0.7189742621838514
+   },
+   "val": {
+    "y_next": 0.6875040093870398,
+    "y_season": 0.6901352193675945
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-06 | 2023-24": {
+   "hold": {
+    "y_next": 0.6900634648020388,
+    "y_season": 0.6947315346416002
+   },
+   "val": {
+    "y_next": 0.6945278235826896,
+    "y_season": 0.7103163199426031
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-05 | 2020-21": {
+   "hold": {
+    "y_next": 0.7089816752264229,
+    "y_season": 0.7324285446298439
+   },
+   "val": {
+    "y_next": 0.7144044085826246,
+    "y_season": 0.7222884941149916
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-05 | 2021-22": {
+   "hold": {
+    "y_next": 0.7083342087173183,
+    "y_season": 0.7285827602275406
+   },
+   "val": {
+    "y_next": 0.6930411257985153,
+    "y_season": 0.7235790316218073
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-05 | 2022-23": {
+   "hold": {
+    "y_next": 0.6901134334461352,
+    "y_season": 0.725318119594427
+   },
+   "val": {
+    "y_next": 0.6968620168140538,
+    "y_season": 0.7006326180265965
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=1e-05 | 2023-24": {
+   "hold": {
+    "y_next": 0.6964834373090154,
+    "y_season": 0.7051791200770611
+   },
+   "val": {
+    "y_next": 0.699564678496813,
+    "y_season": 0.7133224924733672
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-05 | 2020-21": {
+   "hold": {
+    "y_next": 0.7181582470912702,
+    "y_season": 0.7432652748039291
+   },
+   "val": {
+    "y_next": 0.7134618534523155,
+    "y_season": 0.730003378671471
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-05 | 2021-22": {
+   "hold": {
+    "y_next": 0.7121964004909107,
+    "y_season": 0.7329141239668722
+   },
+   "val": {
+    "y_next": 0.6905984965343239,
+    "y_season": 0.726717733735339
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-05 | 2022-23": {
+   "hold": {
+    "y_next": 0.6893790976542492,
+    "y_season": 0.7267913672534548
+   },
+   "val": {
+    "y_next": 0.6964517398541578,
+    "y_season": 0.706476691296234
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 10.0
+  },
+  "C=3e-05 | 2023-24": {
+   "hold": {
+    "y_next": 0.6940278717488035,
+    "y_season": 0.7060063871948954
+   },
+   "val": {
+    "y_next": 0.6986290231620859,
+    "y_season": 0.713017356722442
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 11.0
+  },
+  "C=0.0001 | 2020-21": {
+   "hold": {
+    "y_next": 0.7254080025492978,
+    "y_season": 0.7516858904107859
+   },
+   "val": {
+    "y_next": 0.7074353520639681,
+    "y_season": 0.7309914073669675
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 11.0
+  },
+  "C=0.0001 | 2021-22": {
+   "hold": {
+    "y_next": 0.7121985617422355,
+    "y_season": 0.7345973468881379
+   },
+   "val": {
+    "y_next": 0.6859714067175469,
+    "y_season": 0.7257762684625823
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 11.0
+  },
+  "C=0.0001 | 2022-23": {
+   "hold": {
+    "y_next": 0.6874177052088468,
+    "y_season": 0.7249185042785207
+   },
+   "val": {
+    "y_next": 0.6911768584027289,
+    "y_season": 0.707884202066538
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 12.0
+  },
+  "C=0.0001 | 2023-24": {
+   "hold": {
+    "y_next": 0.685578632188928,
+    "y_season": 0.7035418052910377
+   },
+   "val": {
+    "y_next": 0.6925966171819696,
+    "y_season": 0.7099769429811673
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 13.0
+  },
+  "C=0.0003 | 2020-21": {
+   "hold": {
+    "y_next": 0.7244468859300599,
+    "y_season": 0.7521301360355926
+   },
+   "val": {
+    "y_next": 0.6995750527706538,
+    "y_season": 0.7290159774367994
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 13.0
+  },
+  "C=0.0003 | 2021-22": {
+   "hold": {
+    "y_next": 0.7094202648661017,
+    "y_season": 0.7355211451707082
+   },
+   "val": {
+    "y_next": 0.6826714559710362,
+    "y_season": 0.724145504904869
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 15.0
+  },
+  "C=0.0003 | 2022-23": {
+   "hold": {
+    "y_next": 0.6863780631727069,
+    "y_season": 0.7235221698597847
+   },
+   "val": {
+    "y_next": 0.6862816526608014,
+    "y_season": 0.7070469025579823
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 18.0
+  },
+  "C=0.0003 | 2023-24": {
+   "hold": {
+    "y_next": 0.6772426696627275,
+    "y_season": 0.7013065061153525
+   },
+   "val": {
+    "y_next": 0.686022399205455,
+    "y_season": 0.7063109474467368
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 20.0
+  },
+  "C=0.001 | 2020-21": {
+   "hold": {
+    "y_next": 0.718492049839603,
+    "y_season": 0.7446382971620732
+   },
+   "val": {
+    "y_next": 0.6907429816073727,
+    "y_season": 0.7276629480767299
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 20.5
+  },
+  "C=0.001 | 2021-22": {
+   "hold": {
+    "y_next": 0.7071933443266197,
+    "y_season": 0.7358864317576936
+   },
+   "val": {
+    "y_next": 0.680038240637725,
+    "y_season": 0.7221610297045196
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 24.0
+  },
+  "C=0.001 | 2022-23": {
+   "hold": {
+    "y_next": 0.684629727671676,
+    "y_season": 0.7212462698628889
+   },
+   "val": {
+    "y_next": 0.6805753485576822,
+    "y_season": 0.7047604501624466
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 26.0
+  },
+  "C=0.001 | 2023-24": {
+   "hold": {
+    "y_next": 0.669942222702298,
+    "y_season": 0.699560205682462
+   },
+   "val": {
+    "y_next": 0.6807282597930857,
+    "y_season": 0.7034959459281682
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 31.0
+  },
+  "C=0.003 | 2020-21": {
+   "hold": {
+    "y_next": 0.7124725613760771,
+    "y_season": 0.7343982948711735
+   },
+   "val": {
+    "y_next": 0.6824248549768934,
+    "y_season": 0.7253532016709342
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 30.0
+  },
+  "C=0.003 | 2021-22": {
+   "hold": {
+    "y_next": 0.7063537528842567,
+    "y_season": 0.7351893191929061
+   },
+   "val": {
+    "y_next": 0.6750720961546859,
+    "y_season": 0.7205574290709309
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 35.0
+  },
+  "C=0.003 | 2022-23": {
+   "hold": {
+    "y_next": 0.6815005875948158,
+    "y_season": 0.7192673277361022
+   },
+   "val": {
+    "y_next": 0.6756580586563001,
+    "y_season": 0.7029326758869472
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 40.0
+  },
+  "C=0.003 | 2023-24": {
+   "hold": {
+    "y_next": 0.6652463791378365,
+    "y_season": 0.6995061008771183
+   },
+   "val": {
+    "y_next": 0.6784700541325421,
+    "y_season": 0.7023741845520852
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 45.0
+  },
+  "C=0.01 | 2020-21": {
+   "hold": {
+    "y_next": 0.7067705331146286,
+    "y_season": 0.7249743456975483
+   },
+   "val": {
+    "y_next": 0.6748593664934449,
+    "y_season": 0.7207797715042658
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 46.0
+  },
+  "C=0.01 | 2021-22": {
+   "hold": {
+    "y_next": 0.705360041750073,
+    "y_season": 0.7343898777418866
+   },
+   "val": {
+    "y_next": 0.6670828743368614,
+    "y_season": 0.7191017287504112
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 53.0
+  },
+  "C=0.01 | 2022-23": {
+   "hold": {
+    "y_next": 0.6769834151257248,
+    "y_season": 0.7174601775677732
+   },
+   "val": {
+    "y_next": 0.6715435345830482,
+    "y_season": 0.7028155692409508
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 63.0
+  },
+  "C=0.01 | 2023-24": {
+   "hold": {
+    "y_next": 0.6622055200297164,
+    "y_season": 0.7007827400516186
+   },
+   "val": {
+    "y_next": 0.6769628817341024,
+    "y_season": 0.7014417175481084
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 69.0
+  },
+  "C=0.03 | 2020-21": {
+   "hold": {
+    "y_next": 0.7026940325537657,
+    "y_season": 0.7164652492091471
+   },
+   "val": {
+    "y_next": 0.6701667764824668,
+    "y_season": 0.7161355776458098
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 69.0
+  },
+  "C=0.03 | 2021-22": {
+   "hold": {
+    "y_next": 0.7030888808702282,
+    "y_season": 0.7335440771450098
+   },
+   "val": {
+    "y_next": 0.6615285902260676,
+    "y_season": 0.7177881113285782
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 81.0
+  },
+  "C=0.03 | 2022-23": {
+   "hold": {
+    "y_next": 0.6732379593710122,
+    "y_season": 0.7166808222810553
+   },
+   "val": {
+    "y_next": 0.6691835101789667,
+    "y_season": 0.7037252587548127
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 91.0
+  },
+  "C=0.03 | 2023-24": {
+   "hold": {
+    "y_next": 0.6607084694388541,
+    "y_season": 0.7021872739233106
+   },
+   "val": {
+    "y_next": 0.6759998590710249,
+    "y_season": 0.7006878038817974
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 99.0
+  },
+  "C=0.1 | 2020-21": {
+   "hold": {
+    "y_next": 0.6992578475846443,
+    "y_season": 0.7084563263358395
+   },
+   "val": {
+    "y_next": 0.666038408012727,
+    "y_season": 0.7112629763134173
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 105.5
+  },
+  "C=0.1 | 2021-22": {
+   "hold": {
+    "y_next": 0.6989270230737361,
+    "y_season": 0.732113421446323
+   },
+   "val": {
+    "y_next": 0.6574054312417131,
+    "y_season": 0.716504590399559
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 118.5
+  },
+  "C=0.1 | 2022-23": {
+   "hold": {
+    "y_next": 0.671385495551474,
+    "y_season": 0.7165368456740998
+   },
+   "val": {
+    "y_next": 0.6675286603410688,
+    "y_season": 0.7047262809298445
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 117.0
+  },
+  "C=0.1 | 2023-24": {
+   "hold": {
+    "y_next": 0.6590516383097906,
+    "y_season": 0.703246729455918
+   },
+   "val": {
+    "y_next": 0.6754166747617282,
+    "y_season": 0.6995800429233366
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 124.0
+  },
+  "C=1 | 2020-21": {
+   "hold": {
+    "y_next": 0.6906845412289341,
+    "y_season": 0.6966846279375173
+   },
+   "val": {
+    "y_next": 0.6590406027660513,
+    "y_season": 0.7052870563845821
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 189.0
+  },
+  "C=1 | 2021-22": {
+   "hold": {
+    "y_next": 0.6915905818694185,
+    "y_season": 0.7283830807498095
+   },
+   "val": {
+    "y_next": 0.6543427464674947,
+    "y_season": 0.7150433257568624
+   },
+   "fits": 34,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 180.5
+  },
+  "C=1 | 2022-23": {
+   "hold": {
+    "y_next": 0.6712074143524658,
+    "y_season": 0.7170376365200554
+   },
+   "val": {
+    "y_next": 0.665112854165563,
+    "y_season": 0.7051049475793533
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 170.0
+  },
+  "C=1 | 2023-24": {
+   "hold": {
+    "y_next": 0.6566367229314354,
+    "y_season": 0.7028855108544939
+   },
+   "val": {
+    "y_next": 0.6749420868438053,
+    "y_season": 0.697875887517323
+   },
+   "fits": 35,
+   "fits_at_iteration_cap": 0,
+   "median_iterations": 154.0
+  }
+ },
+ "xgboost": {
+  "paper (depth 4, lambda 10, min child 10) | 2020-21": {
+   "hold": {
+    "y_next": 0.6788969954715736,
+    "y_season": 0.6988274196820804
+   },
+   "val": {
+    "y_next": 0.6210221133383685,
+    "y_season": 0.6554508331490677
+   }
+  },
+  "paper (depth 4, lambda 10, min child 10) | 2021-22": {
+   "hold": {
+    "y_next": 0.6918555660375153,
+    "y_season": 0.7195509867446047
+   },
+   "val": {
+    "y_next": 0.6056262035582397,
+    "y_season": 0.6597785025057924
+   }
+  },
+  "paper (depth 4, lambda 10, min child 10) | 2022-23": {
+   "hold": {
+    "y_next": 0.6648609552014136,
+    "y_season": 0.7054739264351476
+   },
+   "val": {
+    "y_next": 0.6249134797945641,
+    "y_season": 0.651011327199154
+   }
+  },
+  "paper (depth 4, lambda 10, min child 10) | 2023-24": {
+   "hold": {
+    "y_next": 0.6751241347937152,
+    "y_season": 0.7027194556009827
+   },
+   "val": {
+    "y_next": 0.65190919290803,
+    "y_season": 0.6816982263287015
+   }
+  },
+  "depth 3, lambda 30, min child 30 | 2020-21": {
+   "hold": {
+    "y_next": 0.7053390397274648,
+    "y_season": 0.7307511279474831
+   },
+   "val": {
+    "y_next": 0.6516388433030343,
+    "y_season": 0.6850852644789374
+   }
+  },
+  "depth 3, lambda 30, min child 30 | 2021-22": {
+   "hold": {
+    "y_next": 0.7107599413010198,
+    "y_season": 0.7373142906970651
+   },
+   "val": {
+    "y_next": 0.6370304965399718,
+    "y_season": 0.6768262452277484
+   }
+  },
+  "depth 3, lambda 30, min child 30 | 2022-23": {
+   "hold": {
+    "y_next": 0.6794645276458576,
+    "y_season": 0.725714104913762
+   },
+   "val": {
+    "y_next": 0.6459926033172159,
+    "y_season": 0.6762567543477953
+   }
+  },
+  "depth 3, lambda 30, min child 30 | 2023-24": {
+   "hold": {
+    "y_next": 0.6962629937099853,
+    "y_season": 0.7220954179125026
+   },
+   "val": {
+    "y_next": 0.6637968876906726,
+    "y_season": 0.687066921027644
+   }
+  },
+  "depth 2, lambda 30, min child 30 | 2020-21": {
+   "hold": {
+    "y_next": 0.7085586447088774,
+    "y_season": 0.7445998694198197
+   },
+   "val": {
+    "y_next": 0.6747826738488597,
+    "y_season": 0.6986610063388629
+   }
+  },
+  "depth 2, lambda 30, min child 30 | 2021-22": {
+   "hold": {
+    "y_next": 0.7283837505799257,
+    "y_season": 0.7480844833487089
+   },
+   "val": {
+    "y_next": 0.6571530379317744,
+    "y_season": 0.7060306022785151
+   }
+  },
+  "depth 2, lambda 30, min child 30 | 2022-23": {
+   "hold": {
+    "y_next": 0.6977617534036796,
+    "y_season": 0.7334324428577017
+   },
+   "val": {
+    "y_next": 0.6531060571961075,
+    "y_season": 0.6943832844572255
+   }
+  },
+  "depth 2, lambda 30, min child 30 | 2023-24": {
+   "hold": {
+    "y_next": 0.7146456504227962,
+    "y_season": 0.7258813575844925
+   },
+   "val": {
+    "y_next": 0.6785050299519764,
+    "y_season": 0.6965154528266856
+   }
+  },
+  "depth 2, lambda 100, min child 100 | 2020-21": {
+   "hold": {
+    "y_next": 0.7122292548360066,
+    "y_season": 0.7515259563922374
+   },
+   "val": {
+    "y_next": 0.6756197004165604,
+    "y_season": 0.718671388837777
+   }
+  },
+  "depth 2, lambda 100, min child 100 | 2021-22": {
+   "hold": {
+    "y_next": 0.7420854064877253,
+    "y_season": 0.7602851060584199
+   },
+   "val": {
+    "y_next": 0.6684439426503003,
+    "y_season": 0.7138664184058054
+   }
+  },
+  "depth 2, lambda 100, min child 100 | 2022-23": {
+   "hold": {
+    "y_next": 0.7074288508845505,
+    "y_season": 0.7354465986613908
+   },
+   "val": {
+    "y_next": 0.6726754049273103,
+    "y_season": 0.7075571883062216
+   }
+  },
+  "depth 2, lambda 100, min child 100 | 2023-24": {
+   "hold": {
+    "y_next": 0.7161068199978599,
+    "y_season": 0.7316775628438581
+   },
+   "val": {
+    "y_next": 0.6818481424533985,
+    "y_season": 0.70051023164189
+   }
+  },
+  "depth 2, lambda 300, min child 300 | 2020-21": {
+   "hold": {
+    "y_next": 0.709095694246931,
+    "y_season": 0.7513363529666478
+   },
+   "val": {
+    "y_next": 0.682513176053313,
+    "y_season": 0.7246873184865095
+   }
+  },
+  "depth 2, lambda 300, min child 300 | 2021-22": {
+   "hold": {
+    "y_next": 0.7459156173298037,
+    "y_season": 0.7636842888528067
+   },
+   "val": {
+    "y_next": 0.6759946340138353,
+    "y_season": 0.715849221406932
+   }
+  },
+  "depth 2, lambda 300, min child 300 | 2022-23": {
+   "hold": {
+    "y_next": 0.7068173242646775,
+    "y_season": 0.7364138471608941
+   },
+   "val": {
+    "y_next": 0.6763911785037534,
+    "y_season": 0.7017851138139077
+   }
+  },
+  "depth 2, lambda 300, min child 300 | 2023-24": {
+   "hold": {
+    "y_next": 0.7189356058348708,
+    "y_season": 0.7369707049501381
+   },
+   "val": {
+    "y_next": 0.6788723220002829,
+    "y_season": 0.7043393093689746
+   }
+  },
+  "depth 1, lambda 100, min child 100 | 2020-21": {
+   "hold": {
+    "y_next": 0.7127683937649971,
+    "y_season": 0.7518011019505519
+   },
+   "val": {
+    "y_next": 0.680350730029668,
+    "y_season": 0.7230744789900009
+   }
+  },
+  "depth 1, lambda 100, min child 100 | 2021-22": {
+   "hold": {
+    "y_next": 0.7455275332474063,
+    "y_season": 0.7625476583415608
+   },
+   "val": {
+    "y_next": 0.6847804654019707,
+    "y_season": 0.7129148309626677
+   }
+  },
+  "depth 1, lambda 100, min child 100 | 2022-23": {
+   "hold": {
+    "y_next": 0.7059754292189835,
+    "y_season": 0.7345821257596749
+   },
+   "val": {
+    "y_next": 0.6703760122412855,
+    "y_season": 0.694014915659699
+   }
+  },
+  "depth 1, lambda 100, min child 100 | 2023-24": {
+   "hold": {
+    "y_next": 0.7068408576015183,
+    "y_season": 0.729259841982519
+   },
+   "val": {
+    "y_next": 0.6885648376182923,
+    "y_season": 0.7155955975079316
+   }
+  },
+  "depth 1, lambda 300, min child 300 | 2020-21": {
+   "hold": {
+    "y_next": 0.7121202511824437,
+    "y_season": 0.7534885172940765
+   },
+   "val": {
+    "y_next": 0.6851944027739019,
+    "y_season": 0.723522387232265
+   }
+  },
+  "depth 1, lambda 300, min child 300 | 2021-22": {
+   "hold": {
+    "y_next": 0.746660852916167,
+    "y_season": 0.7642317701790663
+   },
+   "val": {
+    "y_next": 0.6819523833353168,
+    "y_season": 0.7118137196597605
+   }
+  },
+  "depth 1, lambda 300, min child 300 | 2022-23": {
+   "hold": {
+    "y_next": 0.7063940963608836,
+    "y_season": 0.7343850621399812
+   },
+   "val": {
+    "y_next": 0.671571181501137,
+    "y_season": 0.695370055670339
+   }
+  },
+  "depth 1, lambda 300, min child 300 | 2023-24": {
+   "hold": {
+    "y_next": 0.7078183074972286,
+    "y_season": 0.7272079135557737
+   },
+   "val": {
+    "y_next": 0.6882307753889151,
+    "y_season": 0.7182454847145915
+   }
+  }
+ },
+ "bpnet_linear": {
+  "2020-21": {
+   "y_next": 0.7132194065807954,
+   "y_season": 0.7298662577762199
+  },
+  "2021-22": {
+   "y_next": 0.6936640942537228,
+   "y_season": 0.7127164643916545
+  },
+  "2022-23": {
+   "y_next": 0.6830556922638397,
+   "y_season": 0.6937504978694995
+  },
+  "2023-24": {
+   "y_next": 0.698845880352058,
+   "y_season": 0.705606439640087
+  }
+ },
+ "meta": {
+  "script": "revision/baseline_regularisation.py",
+  "script_sha256": "24d92b83cff9b7a1ed9e1acb4a18d98a04a4b06b3e23e290fa5f63d6fd1a9c66bf7d2366bfb2c876b573cd46f77c7a4fdb03d170ec6571d4c111beebce618566",
+  "quick": false,
+  "frozen_injuries_sha256": "0be7d366acba8bd01867b288ecf0c93a2e21df0a3a83a0d833067779fcde8f15",
+  "splits": [
+   "2020-21",
+   "2021-22",
+   "2022-23",
+   "2023-24"
+  ],
+  "C_grid": [
+   1e-06,
+   3e-06,
+   1e-05,
+   3e-05,
+   0.0001,
+   0.0003,
+   0.001,
+   0.003,
+   0.01,
+   0.03,
+   0.1,
+   1.0
+  ],
+  "xgb_grid": {
+   "paper (depth 4, lambda 10, min child 10)": {},
+   "depth 3, lambda 30, min child 30": {
+    "max_depth": 3,
+    "reg_lambda": 30.0,
+    "min_child_weight": 30
+   },
+   "depth 2, lambda 30, min child 30": {
+    "max_depth": 2,
+    "reg_lambda": 30.0,
+    "min_child_weight": 30
+   },
+   "depth 2, lambda 100, min child 100": {
+    "max_depth": 2,
+    "reg_lambda": 100.0,
+    "min_child_weight": 100
+   },
+   "depth 2, lambda 300, min child 300": {
+    "max_depth": 2,
+    "reg_lambda": 300.0,
+    "min_child_weight": 300
+   },
+   "depth 1, lambda 100, min child 100": {
+    "max_depth": 1,
+    "reg_lambda": 100.0,
+    "min_child_weight": 100
+   },
+   "depth 1, lambda 300, min child 300": {
+    "max_depth": 1,
+    "reg_lambda": 300.0,
+    "min_child_weight": 300
+   }
+  },
+  "selection": "penalty chosen on the hold season by the mean of the two hold macro AUCs",
+  "paper_logistic": "L2 C=1.0 lbfgs max_iter=500 class_weight=balanced, history columns unstandardised",
+  "paper_xgboost": {
+   "n_estimators": 400,
+   "max_depth": 4,
+   "learning_rate": 0.05,
+   "subsample": 0.7,
+   "colsample_bytree": 0.7,
+   "reg_lambda": 10.0,
+   "min_child_weight": 10,
+   "tree_method": "hist",
+   "eval_metric": "auc",
+   "verbosity": 0
+  }
+ },
+ "expectations": {
+  "R1": {
+   "expected": "paper-configuration logistic regression reproduces the stored per-season values",
+   "measured": "largest difference 7.5e-02",
+   "as_expected": false
+  },
+  "R2": {
+   "expected": "more than half of the paper-configuration fits stop at the 500-iteration cap",
+   "measured": "0 of 138",
+   "as_expected": false
+  },
+  "R3": {
+   "expected": "hold chooses C <= 0.1 every season and tuning gains 0.000 to 0.030 on y_next",
+   "measured": "chosen C=0.0001, C=0.0001, C=3e-05, C=1e-05; gain +0.0340",
+   "as_expected": false
+  },
+  "R4": {
+   "expected": "BPNet-Linear minus tuned per-site logistic at least +0.010 (y_next) and +0.020 (y_pre)",
+   "measured": "-0.0002 / -0.0087   (against the paper's configuration: +0.0338 / +0.0046)",
+   "as_expected": false
+  },
+  "R5": {
+   "expected": "tuned XGBoost gains 0.000 to 0.030 on y_next over the paper's configuration",
+   "measured": "+0.0547",
+   "as_expected": false
+  }
+ },
+ "predictions": {
+  "directory": "/home/mithrangan/nba_data/revision/predictions/baseline_regularisation_d6keep_pregame_cext",
+  "files_written": 84,
+  "fits_replaced_by_a_stored_file": 0,
+  "not_kept": []
+ }
+}

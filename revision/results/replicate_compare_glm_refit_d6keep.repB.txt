@@ -1,0 +1,13 @@
+REPLICATES OF glm_refit_d6keep
+  A: /home/mithrangan/nba_data/revision/glm_refit_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/glm_refit_d6keep
+  B: /home/mithrangan/nba_data/revision/glm_refit_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/glm_refit_d6keep_repB
+
+RESULT FILES: 5397 numbers compared; 4 differ; 0 only in A, 0 only in B
+    DIFFERS  inference / design / aliased / [5] / terms / BASIC_AST :  A 1.0000000000000002  B 0.9999999999999994  (7.77e-16)
+    DIFFERS  protocol / 2021-22 / arms / y_next / collapse_check / effective_coef_hist_count :  A 0.22260642800424618  B 0.22260642800420088  (4.53e-14)
+    DIFFERS  protocol / 2021-22 / arms / y_next / collapse_check / effective_coef_hist_days :  A -0.19005472701880494  B -0.19005472701847656  (3.28e-13)
+    DIFFERS  protocol / 2021-22 / arms / y_next / collapse_check / max_abs_residual_logit :  A 2.4604496012159416e-05  B 2.4604497921743018e-05  (1.91e-12)
+
+PREDICTION STORES: A has 0 files (no such folder), B has 0 (no such folder); 0 compared (0 arrays): 0 identical, 0 differ
+
+VERDICT  DIFFERENT: see above; the arms listed must be fitted a third time

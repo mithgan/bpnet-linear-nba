@@ -1,0 +1,9 @@
+REPLICATES OF recency_check_d6keep
+  A: /home/mithrangan/nba_data/revision/recency_check_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/recency_check_d6keep
+  B: /home/mithrangan/nba_data/revision/recency_check_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/recency_check_d6keep_repB
+
+RESULT FILES: 268 numbers compared; 0 differ; 0 only in A, 0 only in B
+
+PREDICTION STORES: A has 0 files (no such folder), B has 0 (no such folder); 0 compared (0 arrays): 0 identical, 0 differ
+
+VERDICT  IDENTICAL: every number and every prediction agrees

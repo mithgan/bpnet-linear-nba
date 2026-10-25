@@ -1,0 +1,9 @@
+REPLICATES OF no_same_game_d6keep
+  A: /home/mithrangan/nba_data/revision/no_same_game_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep
+  B: /home/mithrangan/nba_data/revision/no_same_game_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_d6keep_repB
+
+RESULT FILES: 176 numbers compared; 0 differ; 0 only in A, 0 only in B
+
+PREDICTION STORES: A has 8 files, B has 8; 8 compared (48 arrays): 8 identical, 0 differ
+
+VERDICT  IDENTICAL: every number and every prediction agrees

@@ -1,0 +1,4365 @@
+{
+ "heldout": {
+  "raw y_next": {
+   "2020-21": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7509761838725867,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": [
+       0.15485083014242287,
+       -0.31472142302553435
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5731168740860363,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7554593231577367,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": [
+       0.1584069534041163,
+       -0.3146712327313463
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7568223316604471,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": [
+       0.15903873683562753,
+       -0.3135787532865522
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.752635424742556,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": [
+       0.21043969087607117,
+       -0.30067168216205387
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.752635424742556,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3053.0,
+      "hist_coef": [
+       0.21043969087607126,
+       -0.30067168216205387
+      ],
+      "stored_glm_refit": 0.752635424742556,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2021-22": {
+    "n_sites_scored": 16,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7402687730811006,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": [
+       0.22028695343337432,
+       -0.30400038442503574
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5446555586329733,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7604799860937629,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": [
+       0.2260560012829768,
+       -0.306031167875355
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.757378957307824,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": [
+       0.2264400995622417,
+       -0.30518719749998463
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7571315320314169,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": [
+       0.2655989090825556,
+       -0.2929984664402896
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7571315320314169,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4536.0,
+      "hist_coef": [
+       0.2655989090825555,
+       -0.29299846644028965
+      ],
+      "stored_glm_refit": 0.7571315320314169,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2022-23": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7229516363788759,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": [
+       0.2598665221384545,
+       -0.3008688742670783
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5515899587771859,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7153285675341748,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": [
+       0.26738852636749894,
+       -0.3025766577697833
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7223765325446964,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": [
+       0.26695560142906444,
+       -0.30182055069606495
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7100309585221178,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": [
+       0.30391285368649307,
+       -0.28997578120135376
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7100309585221178,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6511.0,
+      "hist_coef": [
+       0.303912853686493,
+       -0.28997578120135376
+      ],
+      "stored_glm_refit": 0.7100309585221178,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2023-24": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7184454051049151,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": [
+       0.2652586084999594,
+       -0.30628880720272417
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5468468624943918,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.703677262125022,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": [
+       0.27570409859818407,
+       -0.3086341757499737
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7000682002231512,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": [
+       0.2750091829455813,
+       -0.30806922173075596
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7036018915091962,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": [
+       0.31653004534730067,
+       -0.295287411680527
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7036018915091962,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 8640.0,
+      "hist_coef": [
+       0.31653004534730056,
+       -0.2952874116805271
+      ],
+      "stored_glm_refit": 0.7036018915091962,
+      "abs_difference": 0.0
+     }
+    }
+   }
+  },
+  "raw y_pre": {
+   "2020-21": {
+    "n_sites_scored": 14,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7916774303044493,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": [
+       0.1536809547117812,
+       -0.3337490918061599
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5929642022942175,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7961399643010215,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": [
+       0.15959760029422193,
+       -0.332540477249911
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7890868875584538,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": [
+       0.16026628857470407,
+       -0.33041538927612873
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7974675922867576,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": [
+       0.20994805281707998,
+       -0.32066044269955113
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7974675922867576,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1225.0,
+      "hist_coef": [
+       0.20994805281707993,
+       -0.3206604426995512
+      ],
+      "stored_glm_refit": 0.7974675922867576,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2021-22": {
+    "n_sites_scored": 14,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7578156077413857,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": [
+       0.21625699033191348,
+       -0.3241456607960382
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5718059909296305,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7724958837740338,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": [
+       0.22476510156508242,
+       -0.3237267977182672
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7724879931359029,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": [
+       0.22534083547299252,
+       -0.32225490502995924
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7719318791534929,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": [
+       0.25370753518477684,
+       -0.3119689839049549
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7719318791534929,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1839.0,
+      "hist_coef": [
+       0.25370753518477696,
+       -0.31196898390495487
+      ],
+      "stored_glm_refit": 0.7719318791534929,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2022-23": {
+    "n_sites_scored": 15,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7367716953237851,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": [
+       0.2491911750836793,
+       -0.32033995660358877
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.6045834346893814,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7431498763390063,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": [
+       0.26117549090690817,
+       -0.31877682705542704
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7451735562252022,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": [
+       0.26070681654484773,
+       -0.31772055843253766
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7431460115344224,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": [
+       0.2894616511180862,
+       -0.3076405110907569
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7431460115344224,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2596.0,
+      "hist_coef": [
+       0.28946165111808614,
+       -0.30764051109075696
+      ],
+      "stored_glm_refit": 0.7431460115344224,
+      "abs_difference": 0.0
+     }
+    }
+   },
+   "2023-24": {
+    "n_sites_scored": 14,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.7568484792192477,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": [
+       0.24909756521171658,
+       -0.3297415896456606
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5739473785730007,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.7623297400348862,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": [
+       0.2661397943572336,
+       -0.3287062375088734
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.7628161039279739,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": [
+       0.2652466462017503,
+       -0.327856981999633
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7610913939369219,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": [
+       0.3009517430174543,
+       -0.31540047799313903
+      ]
+     },
+     "control: glm_refit.py design": {
+      "macro_auc": 0.7610913939369219,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3447.0,
+      "hist_coef": [
+       0.3009517430174542,
+       -0.3154004779931391
+      ],
+      "stored_glm_refit": 0.7610913939369219,
+      "abs_difference": 0.0
+     }
+    }
+   }
+  },
+  "episode y_next": {
+   "2020-21": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6705375708542843,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 2332.0,
+      "hist_coef": [
+       0.20879602882647272,
+       -0.061034306328900216
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5413597308525955,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2332.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6888396392087908,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2332.0,
+      "hist_coef": [
+       0.2156202587584491,
+       -0.060886915087465215
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6928165050256851,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 2332.0,
+      "hist_coef": [
+       0.2144696869284572,
+       -0.06139620203066598
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6905425572896152,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2332.0,
+      "hist_coef": [
+       0.2838513764481313,
+       -0.06922684002117728
+      ]
+     }
+    }
+   },
+   "2021-22": {
+    "n_sites_scored": 15,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6404305121363375,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 3473.0,
+      "hist_coef": [
+       0.27861875438965655,
+       -0.06497395186766493
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5464926668820197,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3473.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6703839375047883,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3473.0,
+      "hist_coef": [
+       0.284645117986235,
+       -0.06818435539016353
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6601228792339014,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 3473.0,
+      "hist_coef": [
+       0.2840236799405044,
+       -0.06835967476472884
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6713075807634328,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 3473.0,
+      "hist_coef": [
+       0.3459290975726154,
+       -0.06836089673385476
+      ]
+     }
+    }
+   },
+   "2022-23": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6468752148138137,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 4890.0,
+      "hist_coef": [
+       0.3291598906998486,
+       -0.044868901536860246
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5423162697384267,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4890.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6513837750758906,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4890.0,
+      "hist_coef": [
+       0.33618385544594964,
+       -0.04886538260703865
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6581414698549967,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 4890.0,
+      "hist_coef": [
+       0.3347747054204027,
+       -0.0490907890446781
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.65089866765309,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 4890.0,
+      "hist_coef": [
+       0.3884903189144374,
+       -0.04130239197795523
+      ]
+     }
+    }
+   },
+   "2023-24": {
+    "n_sites_scored": 17,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6441161931286005,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 6427.0,
+      "hist_coef": [
+       0.34438625094585457,
+       -0.033654868182617426
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5540852844021581,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6427.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6519015346492705,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6427.0,
+      "hist_coef": [
+       0.3541165326129369,
+       -0.038229503201460575
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6477509622515893,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 6427.0,
+      "hist_coef": [
+       0.3523314881089079,
+       -0.03872309296866706
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6515336623723658,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 6427.0,
+      "hist_coef": [
+       0.4038194684866435,
+       -0.039520334182748765
+      ]
+     }
+    }
+   }
+  },
+  "episode y_pre": {
+   "2020-21": {
+    "n_sites_scored": 13,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.686441772066561,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 880.0,
+      "hist_coef": [
+       0.21618979280433198,
+       -0.04675215682817602
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5290178673377605,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 880.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.70022202148615,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 880.0,
+      "hist_coef": [
+       0.22690944607020422,
+       -0.04603255325197558
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6926442790406906,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 880.0,
+      "hist_coef": [
+       0.22576209626205956,
+       -0.04612690473868785
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.7053562197353126,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 880.0,
+      "hist_coef": [
+       0.2950458404245651,
+       -0.05803992092703534
+      ]
+     }
+    }
+   },
+   "2021-22": {
+    "n_sites_scored": 14,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6441198183517829,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 1321.0,
+      "hist_coef": [
+       0.2797666605624718,
+       -0.05914738886654627
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5396468393627915,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1321.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6742806368427198,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1321.0,
+      "hist_coef": [
+       0.2889763748147973,
+       -0.061379190860882844
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6697921834770574,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 1321.0,
+      "hist_coef": [
+       0.28864293029842625,
+       -0.060704560615164466
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6751519991167214,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1321.0,
+      "hist_coef": [
+       0.3516284956508112,
+       -0.06031001619064092
+      ]
+     }
+    }
+   },
+   "2022-23": {
+    "n_sites_scored": 14,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6412518742123583,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 1832.0,
+      "hist_coef": [
+       0.32787835607707794,
+       -0.03854083265935665
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5664560773346032,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1832.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6757988513123421,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1832.0,
+      "hist_coef": [
+       0.3396939082522636,
+       -0.040602379471788144
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6741723871076294,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 1832.0,
+      "hist_coef": [
+       0.33824244367470657,
+       -0.040255982514271725
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6758562913352941,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 1832.0,
+      "hist_coef": [
+       0.3916071921552956,
+       -0.03597190329989465
+      ]
+     }
+    }
+   },
+   "2023-24": {
+    "n_sites_scored": 13,
+    "kept_columns": [
+     "HOME_AWAY",
+     "DAYS_REST",
+     "IS_BACK_TO_BACK",
+     "GAME_NUMBER_IN_SEASON",
+     "AGE",
+     "PLAYER_HEIGHT_INCHES",
+     "PLAYER_WEIGHT",
+     "EXPERIENCE",
+     "MIN_L5",
+     "MIN_L10",
+     "MIN_L20",
+     "DIST_L5",
+     "DIST_L10",
+     "DIST_L20",
+     "USG_AVG_L5",
+     "USG_AVG_L10",
+     "PACE_AVG_L5",
+     "PACE_AVG_L10",
+     "TOUCHES_SUM_L10",
+     "GAMES_L7_DAYS",
+     "GAMES_L14_DAYS",
+     "PRIOR_SEASON_MIN_PER_GAME",
+     "DEF_POSS_L5",
+     "DEF_POSS_L10",
+     "DEF_MATCHUP_MIN_L10",
+     "MIN_L7_DAYS",
+     "MIN_L28_DAYS",
+     "DIST_L7_DAYS",
+     "DIST_L28_DAYS",
+     "ACWR_min_7_28",
+     "ACWR_dist_7_28",
+     "STD_MIN_MEAN",
+     "STD_DIST_MEAN",
+     "STD_USG_MEAN"
+    ],
+    "arms": {
+     "history only": {
+      "macro_auc": 0.6289200282851072,
+      "n_game_coef": 0,
+      "not_estimable": [],
+      "events": 2402.0,
+      "hist_coef": [
+       0.34446563948114156,
+       -0.027257187184447716
+      ]
+     },
+     "pre-game 35 only (no history)": {
+      "macro_auc": 0.5140157922777248,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2402.0,
+      "hist_coef": []
+     },
+     "history + pre-game 35": {
+      "macro_auc": 0.6355826977230468,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2402.0,
+      "hist_coef": [
+       0.3597685403229355,
+       -0.030239551452844394
+      ]
+     },
+     "history + pre-game 35, without the six workload-and-age columns": {
+      "macro_auc": 0.6315511679551111,
+      "n_game_coef": 28,
+      "not_estimable": [],
+      "events": 2402.0,
+      "hist_coef": [
+       0.3577569125898548,
+       -0.030359011056515565
+      ]
+     },
+     "history + pre-game 35, per-site history scaling (the harness)": {
+      "macro_auc": 0.6343643340307608,
+      "n_game_coef": 34,
+      "not_estimable": [],
+      "events": 2402.0,
+      "hist_coef": [
+       0.4091329450266241,
+       -0.034100934676321006
+      ]
+     }
+    }
+   }
+  }
+ },
+ "inference": {
+  "raw y_next": {
+   "n_cells": 3156282,
+   "events": 12835.0,
+   "n_clusters": 1187,
+   "sites_without_events": 0,
+   "n_game_columns_fitted": 34,
+   "aliased": [
+    "STD_GAMES_PLAYED"
+   ],
+   "not_estimable": [],
+   "loglik": {
+    "model": -68461.35745750186,
+    "history_only": -68765.41004191496,
+    "without_workload_and_age": -68484.50463589854
+   },
+   "coefficients": [
+    {
+     "name": "HOME_AWAY",
+     "beta_per_sd": 0.00013219695715520504,
+     "se_model": 0.009082843646746077,
+     "se_clustered": 0.009100372996960428,
+     "z_clustered": 0.014526542725156376,
+     "odds_ratio_per_sd": 1.000132205695558,
+     "or_ci95_clustered": [
+      0.9824512703106804,
+      1.018131340553052
+     ],
+     "raw_sd": 0.49999983373318835,
+     "workload_and_age": false
+    },
+    {
+     "name": "DAYS_REST",
+     "beta_per_sd": 0.03550886318413482,
+     "se_model": 0.012815332979322743,
+     "se_clustered": 0.014309481576403356,
+     "z_clustered": 2.481491939071343,
+     "odds_ratio_per_sd": 1.0361468316475266,
+     "or_ci95_clustered": [
+      1.0074901914868466,
+      1.065618569595002
+     ],
+     "raw_sd": 16.124129619894646,
+     "workload_and_age": true
+    },
+    {
+     "name": "IS_BACK_TO_BACK",
+     "beta_per_sd": -0.03195971014668816,
+     "se_model": 0.009843154224256018,
+     "se_clustered": 0.00740073455455502,
+     "z_clustered": -4.318451082266899,
+     "odds_ratio_per_sd": 0.9685456038534066,
+     "or_ci95_clustered": [
+      0.9545978278452288,
+      0.9826971729668058
+     ],
+     "raw_sd": 0.35625702809122417,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "beta_per_sd": -0.07866536054850719,
+     "se_model": 0.011313085739871656,
+     "se_clustered": 0.02002575495181278,
+     "z_clustered": -3.9282094851253637,
+     "odds_ratio_per_sd": 0.9243491964029736,
+     "or_ci95_clustered": [
+      0.8887708481959675,
+      0.9613517799612048
+     ],
+     "raw_sd": 19.920206372469618,
+     "workload_and_age": false
+    },
+    {
+     "name": "AGE",
+     "beta_per_sd": -0.05660000944037689,
+     "se_model": 0.021842944482651977,
+     "se_clustered": 0.0447334063041427,
+     "z_clustered": -1.2652738549698872,
+     "odds_ratio_per_sd": 0.9449719736509805,
+     "or_ci95_clustered": [
+      0.8656475098406464,
+      1.0315654129822578
+     ],
+     "raw_sd": 4.222149225792979,
+     "workload_and_age": true
+    },
+    {
+     "name": "PLAYER_HEIGHT_INCHES",
+     "beta_per_sd": 0.002079311428831824,
+     "se_model": 0.015047898691330316,
+     "se_clustered": 0.028805656300050005,
+     "z_clustered": 0.07218413658668192,
+     "odds_ratio_per_sd": 1.0020814746959497,
+     "or_ci95_clustered": [
+      0.9470723638649806,
+      1.060285697526666
+     ],
+     "raw_sd": 3.2438300333806547,
+     "workload_and_age": false
+    },
+    {
+     "name": "PLAYER_WEIGHT",
+     "beta_per_sd": -0.02584616236542638,
+     "se_model": 0.015134924408682955,
+     "se_clustered": 0.02974790768457011,
+     "z_clustered": -0.868839672338787,
+     "odds_ratio_per_sd": 0.9744849905441239,
+     "or_ci95_clustered": [
+      0.919291456695443,
+      1.0329923006239643
+     ],
+     "raw_sd": 24.504899567367417,
+     "workload_and_age": false
+    },
+    {
+     "name": "EXPERIENCE",
+     "beta_per_sd": -0.0025191428508029774,
+     "se_model": 0.022012250392424233,
+     "se_clustered": 0.04449092827157972,
+     "z_clustered": -0.056621494508402426,
+     "odds_ratio_per_sd": 0.9974840275267782,
+     "or_ci95_clustered": [
+      0.914185876470017,
+      1.0883720814119089
+     ],
+     "raw_sd": 3.874201665145812,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L5",
+     "beta_per_sd": -0.1279590046833296,
+     "se_model": 0.16767532638160654,
+     "se_clustered": 0.20804885318953864,
+     "z_clustered": -0.6150430666722069,
+     "odds_ratio_per_sd": 0.8798894497519033,
+     "or_ci95_clustered": [
+      0.585239123625615,
+      1.3228873677966484
+     ],
+     "raw_sd": 46.664613500246574,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L10",
+     "beta_per_sd": -0.013969903863807196,
+     "se_model": 0.22457340005261603,
+     "se_clustered": 0.3285200409576397,
+     "z_clustered": -0.04252374930638863,
+     "odds_ratio_per_sd": 0.9861272224354504,
+     "or_ci95_clustered": [
+      0.51795382369569,
+      1.8774779803529198
+     ],
+     "raw_sd": 91.47237082131035,
+     "workload_and_age": true
+    },
+    {
+     "name": "MIN_L20",
+     "beta_per_sd": 0.07323541280543994,
+     "se_model": 0.20989672443159815,
+     "se_clustered": 0.31252861454948716,
+     "z_clustered": 0.2343318640151061,
+     "odds_ratio_per_sd": 1.075983807468692,
+     "or_ci95_clustered": [
+      0.5831442642426723,
+      1.9853426071820817
+     ],
+     "raw_sd": 182.87434299074116,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L5",
+     "beta_per_sd": 0.12316502621246428,
+     "se_model": 0.15531145068964222,
+     "se_clustered": 0.19369844400411437,
+     "z_clustered": 0.635859657240448,
+     "odds_ratio_per_sd": 1.131071061920116,
+     "or_ci95_clustered": [
+      0.7737674335172032,
+      1.6533672673426822
+     ],
+     "raw_sd": 3.368182845837522,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L10",
+     "beta_per_sd": -0.2133387052390223,
+     "se_model": 0.21070561755568373,
+     "se_clustered": 0.3139891836137582,
+     "z_clustered": -0.679446033088365,
+     "odds_ratio_per_sd": 0.8078824568499685,
+     "or_ci95_clustered": [
+      0.43659141205082747,
+      1.4949310638523454
+     ],
+     "raw_sd": 6.575115515450908,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L20",
+     "beta_per_sd": -0.13618903257921672,
+     "se_model": 0.20032521685141047,
+     "se_clustered": 0.2990096319340221,
+     "z_clustered": -0.4554670419756494,
+     "odds_ratio_per_sd": 0.8726776523884479,
+     "or_ci95_clustered": [
+      0.4856593090108839,
+      1.5681080766870372
+     ],
+     "raw_sd": 13.116898006254015,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L5",
+     "beta_per_sd": -0.022493547274950714,
+     "se_model": 0.027358797334523004,
+     "se_clustered": 0.037657362820108585,
+     "z_clustered": -0.5973213626881866,
+     "odds_ratio_per_sd": 0.9777575463735922,
+     "or_ci95_clustered": [
+      0.9081897209742106,
+      1.052654304945227
+     ],
+     "raw_sd": 0.06447541580518998,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L10",
+     "beta_per_sd": 0.02989151202087798,
+     "se_model": 0.032442440642210635,
+     "se_clustered": 0.04576615297640756,
+     "z_clustered": 0.6531357799788644,
+     "odds_ratio_per_sd": 1.0303427480873721,
+     "or_ci95_clustered": [
+      0.9419433466141862,
+      1.12703824741921
+     ],
+     "raw_sd": 0.06093842007508329,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L5",
+     "beta_per_sd": 0.06030984004929546,
+     "se_model": 0.042767475163778296,
+     "se_clustered": 0.060095834795867796,
+     "z_clustered": 1.003561066322726,
+     "odds_ratio_per_sd": 1.0621655970071582,
+     "or_ci95_clustered": [
+      0.9441426649308675,
+      1.1949420329905143
+     ],
+     "raw_sd": 10.943831808286022,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L10",
+     "beta_per_sd": -0.06486867415753604,
+     "se_model": 0.043022361041714544,
+     "se_clustered": 0.06019747772010464,
+     "z_clustered": -1.077597876428489,
+     "odds_ratio_per_sd": 0.9371905326323869,
+     "or_ci95_clustered": [
+      0.8328883074586512,
+      1.054554478181796
+     ],
+     "raw_sd": 10.685956234622033,
+     "workload_and_age": false
+    },
+    {
+     "name": "TOUCHES_SUM_L10",
+     "beta_per_sd": 0.03278409341352445,
+     "se_model": 0.0212140912575375,
+     "se_clustered": 0.04179025874873182,
+     "z_clustered": 0.7844912760804412,
+     "odds_ratio_per_sd": 1.0333274129605114,
+     "or_ci95_clustered": [
+      0.9520622918327256,
+      1.1215290759181402
+     ],
+     "raw_sd": 209.33810699982214,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "beta_per_sd": -0.09316764795568745,
+     "se_model": 0.023423093973153737,
+     "se_clustered": 0.030060774204361783,
+     "z_clustered": -3.099309662562481,
+     "odds_ratio_per_sd": 0.9110407533727927,
+     "or_ci95_clustered": [
+      0.8589137535158213,
+      0.9663313119723808
+     ],
+     "raw_sd": 0.9827036231249539,
+     "workload_and_age": true
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "beta_per_sd": -0.08450517604263558,
+     "se_model": 0.01907287439809983,
+     "se_clustered": 0.026387425144627347,
+     "z_clustered": -3.2024790436910586,
+     "odds_ratio_per_sd": 0.9189668987526728,
+     "or_ci95_clustered": [
+      0.8726466757204946,
+      0.9677458065211211
+     ],
+     "raw_sd": 1.9608235321852903,
+     "workload_and_age": false
+    },
+    {
+     "name": "PRIOR_SEASON_MIN_PER_GAME",
+     "beta_per_sd": -0.024293168425294494,
+     "se_model": 0.01530498662063758,
+     "se_clustered": 0.02674160399978476,
+     "z_clustered": -0.9084409605904726,
+     "odds_ratio_per_sd": 0.9759995355644105,
+     "or_ci95_clustered": [
+      0.9261614455699861,
+      1.0285194854291342
+     ],
+     "raw_sd": 11.036015910106668,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "beta_per_sd": -0.27073099550116086,
+     "se_model": 0.06952603992725116,
+     "se_clustered": 0.10233540408844119,
+     "z_clustered": -2.645526227337583,
+     "odds_ratio_per_sd": 0.7628216712687307,
+     "or_ci95_clustered": [
+      0.6241850578488866,
+      0.9322506119620939
+     ],
+     "raw_sd": 97.86104160791035,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "beta_per_sd": 0.5306527546825373,
+     "se_model": 0.10459845375454571,
+     "se_clustered": 0.16815644805309604,
+     "z_clustered": 3.1557086322076784,
+     "odds_ratio_per_sd": 1.7000416566649912,
+     "or_ci95_clustered": [
+      1.2227056101645262,
+      2.3637264852390367
+     ],
+     "raw_sd": 192.0088344265471,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "beta_per_sd": -0.24224511407238125,
+     "se_model": 0.08776600153339074,
+     "se_clustered": 0.14114097684834004,
+     "z_clustered": -1.7163344018277589,
+     "odds_ratio_per_sd": 0.7848637728166191,
+     "or_ci95_clustered": [
+      0.5951859336666064,
+      1.034989415971306
+     ],
+     "raw_sd": 37.83075250440223,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L7_DAYS",
+     "beta_per_sd": -0.025530194125378505,
+     "se_model": 0.1514397222465127,
+     "se_clustered": 0.19171475676034394,
+     "z_clustered": -0.13316760043303774,
+     "odds_ratio_per_sd": 0.97479294550097,
+     "or_ci95_clustered": [
+      0.669455142643002,
+      1.419395006582507
+     ],
+     "raw_sd": 40.26604249640798,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L28_DAYS",
+     "beta_per_sd": 0.47863317135769695,
+     "se_model": 0.2274025203910572,
+     "se_clustered": 0.36496725406546043,
+     "z_clustered": 1.3114414129653655,
+     "odds_ratio_per_sd": 1.613867014316028,
+     "or_ci95_clustered": [
+      0.7892259321356875,
+      3.300153522387733
+     ],
+     "raw_sd": 140.9874199573574,
+     "workload_and_age": true
+    },
+    {
+     "name": "DIST_L7_DAYS",
+     "beta_per_sd": 0.15743639494822076,
+     "se_model": 0.1498219789779621,
+     "se_clustered": 0.19001632894042622,
+     "z_clustered": 0.8285413986583232,
+     "odds_ratio_per_sd": 1.1705063054997726,
+     "or_ci95_clustered": [
+      0.8065449810834819,
+      1.6987087432795214
+     ],
+     "raw_sd": 2.9413639731609864,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L28_DAYS",
+     "beta_per_sd": -0.2334152827311054,
+     "se_model": 0.22635232830561117,
+     "se_clustered": 0.36202153760669553,
+     "z_clustered": -0.6447552382496384,
+     "odds_ratio_per_sd": 0.7918246741226936,
+     "or_ci95_clustered": [
+      0.389466472204619,
+      1.6098595368181066
+     ],
+     "raw_sd": 10.267542433018884,
+     "workload_and_age": false
+    },
+    {
+     "name": "ACWR_min_7_28",
+     "beta_per_sd": 0.0967197700078469,
+     "se_model": 0.0788096111971531,
+     "se_clustered": 0.08070616631806951,
+     "z_clustered": 1.1984185895618742,
+     "odds_ratio_per_sd": 1.101551642557029,
+     "or_ci95_clustered": [
+      0.940386501915624,
+      1.290337556683648
+     ],
+     "raw_sd": 0.9634872222076865,
+     "workload_and_age": true
+    },
+    {
+     "name": "ACWR_dist_7_28",
+     "beta_per_sd": 0.007947685809105062,
+     "se_model": 0.07845733594385843,
+     "se_clustered": 0.07967088306736941,
+     "z_clustered": 0.09975646689373993,
+     "odds_ratio_per_sd": 1.0079793525006784,
+     "or_ci95_clustered": [
+      0.8622523989227353,
+      1.1783352256683377
+     ],
+     "raw_sd": 0.9664952540266178,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_MIN_MEAN",
+     "beta_per_sd": -0.2764311696109682,
+     "se_model": 0.16802517684066365,
+     "se_clustered": 0.26254504530673617,
+     "z_clustered": -1.052890445096797,
+     "odds_ratio_per_sd": 0.7584858242093574,
+     "or_ci95_clustered": [
+      0.4533823551472791,
+      1.2689085470467076
+     ],
+     "raw_sd": 9.264779486078394,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_DIST_MEAN",
+     "beta_per_sd": 0.25561976648600093,
+     "se_model": 0.16136569296592743,
+     "se_clustered": 0.2505909795452301,
+     "z_clustered": 1.020067709340125,
+     "odds_ratio_per_sd": 1.2912616536281136,
+     "or_ci95_clustered": [
+      0.7901451996197432,
+      2.1101902016652443
+     ],
+     "raw_sd": 0.6712052808549481,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_USG_MEAN",
+     "beta_per_sd": 0.003452254579676578,
+     "se_model": 0.022467926965223747,
+     "se_clustered": 0.03185575226030519,
+     "z_clustered": 0.10837146621015016,
+     "odds_ratio_per_sd": 1.0034582204738043,
+     "or_ci95_clustered": [
+      0.9427208911511905,
+      1.0681087156208635
+     ],
+     "raw_sd": 0.06424213657287997,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(prior injuries at site)",
+     "beta_per_sd": 0.302019343541926,
+     "se_model": 0.005791720695331758,
+     "se_clustered": 0.012888235333787355,
+     "z_clustered": 23.433723525373754,
+     "odds_ratio_per_sd": 1.352587390287326,
+     "or_ci95_clustered": [
+      1.318847701953988,
+      1.3871902310279844
+     ],
+     "raw_sd": 0.35071159044700384,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(days since last, cap 730)",
+     "beta_per_sd": -0.3032800723852666,
+     "se_model": 0.0037415993034546347,
+     "se_clustered": 0.007479294010127479,
+     "z_clustered": -40.54929141368216,
+     "odds_ratio_per_sd": 0.7383922641251585,
+     "or_ci95_clustered": [
+      0.7276468179772703,
+      0.7492963924936851
+     ],
+     "raw_sd": 0.468408556348516,
+     "workload_and_age": false
+    }
+   ],
+   "tests": {
+    "history pair (2 df), clustered Wald": {
+     "stat": 4606.942050224952,
+     "df": 2,
+     "p_chi2": 0.0,
+     "log10p_chi2": -Infinity,
+     "F": 2301.5288067101887,
+     "df1": 2,
+     "df2": 1185,
+     "p_F": 0.0,
+     "log10p_F": -Infinity
+    },
+    "pre-game block | history: clustered score, sign-flip  [as glm_refit.py headline]": {
+     "stat": 165.5022199308922,
+     "df": 34,
+     "n_clusters": 1187,
+     "p_chi2": 3.2902146092064137e-19,
+     "log10p_chi2": -18.482775773614044,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 7.826004548405763e-06
+    },
+    "workload-and-age six | history + other pre-game: clustered Wald F": {
+     "stat": 28.03935737861872,
+     "df": 6,
+     "p_chi2": 9.237258226590861e-05,
+     "log10p_chi2": -4.034456915550469,
+     "F": 4.653524601482393,
+     "df1": 6,
+     "df2": 1181,
+     "p_F": 0.00010968807563502445,
+     "log10p_F": -3.959840582702321
+    },
+    "workload-and-age six | history + other pre-game: clustered score, sign-flip (ANTI-CONSERVATIVE: game columns in the null)": {
+     "stat": 26.031427531356147,
+     "df": 6,
+     "n_clusters": 1187,
+     "p_chi2": 0.0002196610176769065,
+     "log10p_chi2": -3.658247008668718,
+     "p_flip": 0.00018,
+     "n_flip": 99999,
+     "nuisance_score_max": 1.4025920961557858e-05
+    }
+   },
+   "history_contrasts_vs_never_injured_at_site": {
+    "1 prior injury, 30 days ago": {
+     "log_odds": 2.643189981003003,
+     "se_clustered": 0.04231814058121975,
+     "odds_ratio": 14.057976835939593,
+     "ci95": [
+      12.939005423124158,
+      15.27371743477457
+     ]
+    },
+    "1 prior injury, 365 days ago": {
+     "log_odds": 1.0448178622104907,
+     "se_clustered": 0.021526658718860888,
+     "odds_ratio": 2.842880680490813,
+     "ci95": [
+      2.725428357356577,
+      2.9653946109765656
+     ]
+    },
+    "1 prior injury, 730+ days ago": {
+     "log_odds": 0.5969115975829657,
+     "se_clustered": 0.02547233902676698,
+     "odds_ratio": 1.816500045237837,
+     "ci95": [
+      1.7280365349867504,
+      1.9094922749271412
+     ]
+    },
+    "3 prior injuries, 30 days ago": {
+     "log_odds": 3.240101694653041,
+     "se_clustered": 0.04829821553245413,
+     "odds_ratio": 25.536318522362293,
+     "ci95": [
+      23.229829153900088,
+      28.07181918365771
+     ]
+    }
+   },
+   "history_coefficient_correlation_clustered": 0.5463625147887362,
+   "largest_abs_z_game_columns": [
+    {
+     "name": "IS_BACK_TO_BACK",
+     "z_clustered": -4.318451082266899,
+     "odds_ratio_per_sd": 0.9685456038534066
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "z_clustered": -3.9282094851253637,
+     "odds_ratio_per_sd": 0.9243491964029736
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "z_clustered": -3.2024790436910586,
+     "odds_ratio_per_sd": 0.9189668987526728
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "z_clustered": 3.1557086322076784,
+     "odds_ratio_per_sd": 1.7000416566649912
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "z_clustered": -3.099309662562481,
+     "odds_ratio_per_sd": 0.9110407533727927
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "z_clustered": -2.645526227337583,
+     "odds_ratio_per_sd": 0.7628216712687307
+    },
+    {
+     "name": "DAYS_REST",
+     "z_clustered": 2.481491939071343,
+     "odds_ratio_per_sd": 1.0361468316475266
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "z_clustered": -1.7163344018277589,
+     "odds_ratio_per_sd": 0.7848637728166191
+    }
+   ]
+  },
+  "raw y_pre": {
+   "n_cells": 3156282,
+   "events": 5123.0,
+   "n_clusters": 1187,
+   "sites_without_events": 0,
+   "n_game_columns_fitted": 34,
+   "aliased": [
+    "STD_GAMES_PLAYED"
+   ],
+   "not_estimable": [],
+   "loglik": {
+    "model": -31189.977862948424,
+    "history_only": -31532.15524154551,
+    "without_workload_and_age": -31215.45437937093
+   },
+   "coefficients": [
+    {
+     "name": "HOME_AWAY",
+     "beta_per_sd": 0.011913937371756361,
+     "se_model": 0.014225134621060944,
+     "se_clustered": 0.014378250275825242,
+     "z_clustered": 0.8286082898270151,
+     "odds_ratio_per_sd": 1.0119851910129143,
+     "or_ci95_clustered": [
+      0.9838641669570218,
+      1.0409099764217562
+     ],
+     "raw_sd": 0.49999983373318835,
+     "workload_and_age": false
+    },
+    {
+     "name": "DAYS_REST",
+     "beta_per_sd": 0.04469302349727816,
+     "se_model": 0.018322002270496126,
+     "se_clustered": 0.01701754076759501,
+     "z_clustered": 2.6262915486815297,
+     "odds_ratio_per_sd": 1.0457068032154841,
+     "or_ci95_clustered": [
+      1.0114031696608041,
+      1.0811739087765337
+     ],
+     "raw_sd": 16.124129619894646,
+     "workload_and_age": true
+    },
+    {
+     "name": "IS_BACK_TO_BACK",
+     "beta_per_sd": -0.023432580664686547,
+     "se_model": 0.015732256955276903,
+     "se_clustered": 0.016625860794451087,
+     "z_clustered": -1.4094055612751921,
+     "odds_ratio_per_sd": 0.9768398303409154,
+     "or_ci95_clustered": [
+      0.945520917586325,
+      1.0091961334671895
+     ],
+     "raw_sd": 0.35625702809122417,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "beta_per_sd": -0.06544820842953648,
+     "se_model": 0.01812533223529065,
+     "se_clustered": 0.018772755437685876,
+     "z_clustered": -3.486340012620135,
+     "odds_ratio_per_sd": 0.936647555951327,
+     "or_ci95_clustered": [
+      0.9028103145050052,
+      0.9717530138660488
+     ],
+     "raw_sd": 19.920206372469618,
+     "workload_and_age": false
+    },
+    {
+     "name": "AGE",
+     "beta_per_sd": -0.023383593746441785,
+     "se_model": 0.0329955867707226,
+     "se_clustered": 0.04844853313464611,
+     "z_clustered": -0.4826481264449244,
+     "odds_ratio_per_sd": 0.9768876838859117,
+     "or_ci95_clustered": [
+      0.8883915320527724,
+      1.0741992831954335
+     ],
+     "raw_sd": 4.222149225792979,
+     "workload_and_age": true
+    },
+    {
+     "name": "PLAYER_HEIGHT_INCHES",
+     "beta_per_sd": -0.00392798528122093,
+     "se_model": 0.023389642805518678,
+     "se_clustered": 0.028144845730631807,
+     "z_clustered": -0.13956321945463204,
+     "odds_ratio_per_sd": 0.9960797191620161,
+     "or_ci95_clustered": [
+      0.9426201544920652,
+      1.0525711785364047
+     ],
+     "raw_sd": 3.2438300333806547,
+     "workload_and_age": false
+    },
+    {
+     "name": "PLAYER_WEIGHT",
+     "beta_per_sd": -0.026763660377197157,
+     "se_model": 0.02362414113443574,
+     "se_clustered": 0.028900710659604038,
+     "z_clustered": -0.9260554417648303,
+     "odds_ratio_per_sd": 0.9735913125393871,
+     "or_ci95_clustered": [
+      0.9199747515619724,
+      1.0303326718943269
+     ],
+     "raw_sd": 24.504899567367417,
+     "workload_and_age": false
+    },
+    {
+     "name": "EXPERIENCE",
+     "beta_per_sd": -0.04116082026299897,
+     "se_model": 0.03353429379668691,
+     "se_clustered": 0.047792286292313226,
+     "z_clustered": -0.8612440093626398,
+     "odds_ratio_per_sd": 0.959674782386127,
+     "or_ci95_clustered": [
+      0.8738612215065745,
+      1.0539152731369157
+     ],
+     "raw_sd": 3.874201665145812,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L5",
+     "beta_per_sd": -0.3038915560497131,
+     "se_model": 0.271905859012469,
+     "se_clustered": 0.26019940602583885,
+     "z_clustered": -1.167917946820891,
+     "odds_ratio_per_sd": 0.7379408873365233,
+     "or_ci95_clustered": [
+      0.4431343012184214,
+      1.2288752003754335
+     ],
+     "raw_sd": 46.664613500246574,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L10",
+     "beta_per_sd": -0.15051552195699774,
+     "se_model": 0.36067983878744225,
+     "se_clustered": 0.31617633772216297,
+     "z_clustered": -0.47604929275024327,
+     "odds_ratio_per_sd": 0.8602643769171152,
+     "or_ci95_clustered": [
+      0.4629106871199573,
+      1.5986988824926758
+     ],
+     "raw_sd": 91.47237082131035,
+     "workload_and_age": true
+    },
+    {
+     "name": "MIN_L20",
+     "beta_per_sd": 0.2781626480983811,
+     "se_model": 0.33388522143004395,
+     "se_clustered": 0.30692925252151965,
+     "z_clustered": 0.9062761069959545,
+     "odds_ratio_per_sd": 1.3207009892452946,
+     "or_ci95_clustered": [
+      0.7236707994868111,
+      2.410282554208944
+     ],
+     "raw_sd": 182.87434299074116,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L5",
+     "beta_per_sd": 0.2363444707563157,
+     "se_model": 0.25291294850919077,
+     "se_clustered": 0.25715779402170497,
+     "z_clustered": 0.9190639998115999,
+     "odds_ratio_per_sd": 1.2666105453199434,
+     "or_ci95_clustered": [
+      0.7651489138082661,
+      2.096719010592096
+     ],
+     "raw_sd": 3.368182845837522,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L10",
+     "beta_per_sd": -0.16222854721041866,
+     "se_model": 0.33846424653842216,
+     "se_clustered": 0.3064512195364029,
+     "z_clustered": -0.5293780441005808,
+     "odds_ratio_per_sd": 0.8502468607845178,
+     "or_ci95_clustered": [
+      0.4663247787520361,
+      1.5502494339000867
+     ],
+     "raw_sd": 6.575115515450908,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L20",
+     "beta_per_sd": -0.3031329816458084,
+     "se_model": 0.31864382386310475,
+     "se_clustered": 0.2901111307010201,
+     "z_clustered": -1.0448857336611748,
+     "odds_ratio_per_sd": 0.7385008827775019,
+     "or_ci95_clustered": [
+      0.41821869151867014,
+      1.304063077340489
+     ],
+     "raw_sd": 13.116898006254015,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L5",
+     "beta_per_sd": -0.027695838498062373,
+     "se_model": 0.040775867935617556,
+     "se_clustered": 0.04058800024189318,
+     "z_clustered": -0.6823651900316076,
+     "odds_ratio_per_sd": 0.9726841748917958,
+     "or_ci95_clustered": [
+      0.8983025797190098,
+      1.05322474347216
+     ],
+     "raw_sd": 0.06447541580518998,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L10",
+     "beta_per_sd": 0.038359299804079046,
+     "se_model": 0.04816361768909895,
+     "se_clustered": 0.049136253135939924,
+     "z_clustered": 0.7806720569017451,
+     "odds_ratio_per_sd": 1.0391045158631975,
+     "or_ci95_clustered": [
+      0.9436992484494028,
+      1.144154980160696
+     ],
+     "raw_sd": 0.06093842007508329,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L5",
+     "beta_per_sd": 0.04262350507368212,
+     "se_model": 0.06344827964378318,
+     "se_clustered": 0.07043300326808234,
+     "z_clustered": 0.6051638166194389,
+     "odds_ratio_per_sd": 1.0435449315088043,
+     "or_ci95_clustered": [
+      0.9089863682590797,
+      1.198022392968749
+     ],
+     "raw_sd": 10.943831808286022,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L10",
+     "beta_per_sd": -0.039608146818897905,
+     "se_model": 0.0639046843625489,
+     "se_clustered": 0.0697557005514018,
+     "z_clustered": -0.5678123293982451,
+     "odds_ratio_per_sd": 0.9611660013241484,
+     "or_ci95_clustered": [
+      0.8383418552166986,
+      1.1019849198184841
+     ],
+     "raw_sd": 10.685956234622033,
+     "workload_and_age": false
+    },
+    {
+     "name": "TOUCHES_SUM_L10",
+     "beta_per_sd": 0.0870152025500689,
+     "se_model": 0.03432509813791714,
+     "se_clustered": 0.0400104755109923,
+     "z_clustered": 2.174810507467294,
+     "odds_ratio_per_sd": 1.0909132642557344,
+     "or_ci95_clustered": [
+      1.0086317107695622,
+      1.1799071330219135
+     ],
+     "raw_sd": 209.33810699982214,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "beta_per_sd": -0.18871374007037553,
+     "se_model": 0.03516616897098919,
+     "se_clustered": 0.03453250616477988,
+     "z_clustered": -5.464814490146879,
+     "odds_ratio_per_sd": 0.8280235027214987,
+     "or_ci95_clustered": [
+      0.7738343455365702,
+      0.8860073541757504
+     ],
+     "raw_sd": 0.9827036231249539,
+     "workload_and_age": true
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "beta_per_sd": -0.08476708889882636,
+     "se_model": 0.029828935217577932,
+     "se_clustered": 0.031065800269703056,
+     "z_clustered": -2.7286304605999647,
+     "odds_ratio_per_sd": 0.9187262410245279,
+     "or_ci95_clustered": [
+      0.8644549749274433,
+      0.9764047063502684
+     ],
+     "raw_sd": 1.9608235321852903,
+     "workload_and_age": false
+    },
+    {
+     "name": "PRIOR_SEASON_MIN_PER_GAME",
+     "beta_per_sd": -0.03832210525116674,
+     "se_model": 0.02415113576903766,
+     "se_clustered": 0.025142076774853684,
+     "z_clustered": -1.5242219485024924,
+     "odds_ratio_per_sd": 0.9624028959338073,
+     "or_ci95_clustered": [
+      0.9161267269029718,
+      1.0110166060026715
+     ],
+     "raw_sd": 11.036015910106668,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "beta_per_sd": -0.33483360001852175,
+     "se_model": 0.11333749617865077,
+     "se_clustered": 0.11814772171506777,
+     "z_clustered": -2.8340250252647854,
+     "odds_ratio_per_sd": 0.7154571285009106,
+     "or_ci95_clustered": [
+      0.5675632202100466,
+      0.9018887843601457
+     ],
+     "raw_sd": 97.86104160791035,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "beta_per_sd": 0.5829596303211814,
+     "se_model": 0.17111584825289836,
+     "se_clustered": 0.17882853755689723,
+     "z_clustered": 3.259880320475714,
+     "odds_ratio_per_sd": 1.7913322742901994,
+     "or_ci95_clustered": [
+      1.26169454790088,
+      2.5433028320938655
+     ],
+     "raw_sd": 192.0088344265471,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "beta_per_sd": -0.29903668746903317,
+     "se_model": 0.14386810678500986,
+     "se_clustered": 0.14853362639260165,
+     "z_clustered": -2.0132591840087732,
+     "odds_ratio_per_sd": 0.741532203996193,
+     "or_ci95_clustered": [
+      0.5542371611066269,
+      0.9921204281314239
+     ],
+     "raw_sd": 37.83075250440223,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L7_DAYS",
+     "beta_per_sd": 0.10549067179444066,
+     "se_model": 0.2430045802868469,
+     "se_clustered": 0.2351113789484281,
+     "z_clustered": 0.44868382069070395,
+     "odds_ratio_per_sd": 1.1112557384525465,
+     "or_ci95_clustered": [
+      0.7009437547197137,
+      1.7617523630515965
+     ],
+     "raw_sd": 40.26604249640798,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L28_DAYS",
+     "beta_per_sd": 0.5873342839534615,
+     "se_model": 0.36728103934757683,
+     "se_clustered": 0.35129141574592515,
+     "z_clustered": 1.6719289388450547,
+     "odds_ratio_per_sd": 1.7991858984483164,
+     "or_ci95_clustered": [
+      0.9037550742095468,
+      3.5817999694292406
+     ],
+     "raw_sd": 140.9874199573574,
+     "workload_and_age": true
+    },
+    {
+     "name": "DIST_L7_DAYS",
+     "beta_per_sd": 0.10684846226575127,
+     "se_model": 0.24058334623916589,
+     "se_clustered": 0.23412456689970046,
+     "z_clustered": 0.4563744150417389,
+     "odds_ratio_per_sd": 1.1127656157219243,
+     "or_ci95_clustered": [
+      0.7032550231600482,
+      1.7607372500077978
+     ],
+     "raw_sd": 2.9413639731609864,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L28_DAYS",
+     "beta_per_sd": -0.27446328347222215,
+     "se_model": 0.36541994004095435,
+     "se_clustered": 0.3491356454267406,
+     "z_clustered": -0.7861222051296192,
+     "odds_ratio_per_sd": 0.7599799075600498,
+     "or_ci95_clustered": [
+      0.38336446041436284,
+      1.5065806028829871
+     ],
+     "raw_sd": 10.267542433018884,
+     "workload_and_age": false
+    },
+    {
+     "name": "ACWR_min_7_28",
+     "beta_per_sd": 0.1390547661066737,
+     "se_model": 0.10154490014150364,
+     "se_clustered": 0.09799878935082207,
+     "z_clustered": 1.4189437137725949,
+     "odds_ratio_per_sd": 1.1491870347799777,
+     "or_ci95_clustered": [
+      0.9483583317947983,
+      1.392544143527544
+     ],
+     "raw_sd": 0.9634872222076865,
+     "workload_and_age": true
+    },
+    {
+     "name": "ACWR_dist_7_28",
+     "beta_per_sd": -0.011334698576910605,
+     "se_model": 0.10082598386146008,
+     "se_clustered": 0.09674348625665492,
+     "z_clustered": -0.11716239527321043,
+     "odds_ratio_per_sd": 0.9887292971002214,
+     "or_ci95_clustered": [
+      0.8179517482080412,
+      1.1951629482863515
+     ],
+     "raw_sd": 0.9664952540266178,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_MIN_MEAN",
+     "beta_per_sd": -0.24295559214180915,
+     "se_model": 0.26622745404351295,
+     "se_clustered": 0.26245374393138515,
+     "z_clustered": -0.9257082352969843,
+     "odds_ratio_per_sd": 0.784306342363049,
+     "or_ci95_clustered": [
+      0.46890038573571347,
+      1.3118701911616977
+     ],
+     "raw_sd": 9.264779486078394,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_DIST_MEAN",
+     "beta_per_sd": 0.12484341361379533,
+     "se_model": 0.2556704444868383,
+     "se_clustered": 0.24979125080876438,
+     "z_clustered": 0.49979097830521363,
+     "odds_ratio_per_sd": 1.1329710313368035,
+     "or_ci95_clustered": [
+      0.6943720007348094,
+      1.8486104803909196
+     ],
+     "raw_sd": 0.6712052808549481,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_USG_MEAN",
+     "beta_per_sd": 0.023217604005538458,
+     "se_model": 0.03284518121335783,
+     "se_clustered": 0.03412662119949014,
+     "z_clustered": 0.6803370269156717,
+     "odds_ratio_per_sd": 1.0234892306733183,
+     "or_ci95_clustered": [
+      0.9572692553532929,
+      1.0942900332860432
+     ],
+     "raw_sd": 0.06424213657287997,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(prior injuries at site)",
+     "beta_per_sd": 0.2851046501627489,
+     "se_model": 0.008981425989930736,
+     "se_clustered": 0.011833614772509778,
+     "z_clustered": 24.092777705174644,
+     "odds_ratio_per_sd": 1.3299011952159365,
+     "or_ci95_clustered": [
+      1.2994105846233002,
+      1.3611072666069635
+     ],
+     "raw_sd": 0.35071159044700384,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(days since last, cap 730)",
+     "beta_per_sd": -0.3286582523783244,
+     "se_model": 0.005649413849372041,
+     "se_clustered": 0.007240692816952976,
+     "z_clustered": -45.39044269476829,
+     "odds_ratio_per_sd": 0.7198889950653627,
+     "or_ci95_clustered": [
+      0.7097446579657195,
+      0.7301783245563347
+     ],
+     "raw_sd": 0.468408556348516,
+     "workload_and_age": false
+    }
+   ],
+   "tests": {
+    "history pair (2 df), clustered Wald": {
+     "stat": 5536.64752896571,
+     "df": 2,
+     "p_chi2": 0.0,
+     "log10p_chi2": -Infinity,
+     "F": 2765.989596047372,
+     "df1": 2,
+     "df2": 1185,
+     "p_F": 0.0,
+     "log10p_F": -Infinity
+    },
+    "pre-game block | history: clustered score, sign-flip  [as glm_refit.py headline]": {
+     "stat": 190.83279049075801,
+     "df": 34,
+     "n_clusters": 1187,
+     "p_chi2": 9.844161138362449e-24,
+     "log10p_chi2": -23.006821285976052,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 1.2282516991035664e-05
+    },
+    "workload-and-age six | history + other pre-game: clustered Wald F": {
+     "stat": 54.04695396729518,
+     "df": 6,
+     "p_chi2": 7.218048133665302e-10,
+     "log10p_chi2": -9.141580226167402,
+     "F": 8.969850004971276,
+     "df1": 6,
+     "df2": 1181,
+     "p_F": 1.337414859764864e-09,
+     "log10p_F": -8.873733855745037
+    },
+    "workload-and-age six | history + other pre-game: clustered score, sign-flip (ANTI-CONSERVATIVE: game columns in the null)": {
+     "stat": 47.310707025458434,
+     "df": 6,
+     "n_clusters": 1187,
+     "p_chi2": 1.6222464059045476e-08,
+     "log10p_chi2": -7.789883179349854,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 4.2509948116276064e-05
+    }
+   },
+   "history_contrasts_vs_never_injured_at_site": {
+    "1 prior injury, 30 days ago": {
+     "log_odds": 2.7809903078746094,
+     "se_clustered": 0.040888470512736516,
+     "odds_ratio": 16.134991648053152,
+     "ci95": [
+      14.89236857648549,
+      17.481299508918227
+     ]
+    },
+    "1 prior injury, 365 days ago": {
+     "log_odds": 1.0488679726317667,
+     "se_clustered": 0.019625131014987373,
+     "odds_ratio": 2.854418009117824,
+     "ci95": [
+      2.7467069347132944,
+      2.966352932598772
+     ]
+    },
+    "1 prior injury, 730+ days ago": {
+     "log_odds": 0.5634813496202079,
+     "se_clustered": 0.023387984530479834,
+     "odds_ratio": 1.7567778245579935,
+     "ci95": [
+      1.6780642550307858,
+      1.8391836400818247
+     ]
+    },
+    "3 prior injuries, 30 days ago": {
+     "log_odds": 3.3444717832742694,
+     "se_clustered": 0.04528804809954947,
+     "odds_ratio": 28.34559909202191,
+     "ci95": [
+      25.937951601957515,
+      30.97673248125715
+     ]
+    }
+   },
+   "history_coefficient_correlation_clustered": 0.552185563417628,
+   "largest_abs_z_game_columns": [
+    {
+     "name": "GAMES_L7_DAYS",
+     "z_clustered": -5.464814490146879,
+     "odds_ratio_per_sd": 0.8280235027214987
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "z_clustered": -3.486340012620135,
+     "odds_ratio_per_sd": 0.936647555951327
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "z_clustered": 3.259880320475714,
+     "odds_ratio_per_sd": 1.7913322742901994
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "z_clustered": -2.8340250252647854,
+     "odds_ratio_per_sd": 0.7154571285009106
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "z_clustered": -2.7286304605999647,
+     "odds_ratio_per_sd": 0.9187262410245279
+    },
+    {
+     "name": "DAYS_REST",
+     "z_clustered": 2.6262915486815297,
+     "odds_ratio_per_sd": 1.0457068032154841
+    },
+    {
+     "name": "TOUCHES_SUM_L10",
+     "z_clustered": 2.174810507467294,
+     "odds_ratio_per_sd": 1.0909132642557344
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "z_clustered": -2.0132591840087732,
+     "odds_ratio_per_sd": 0.741532203996193
+    }
+   ]
+  },
+  "episode y_next": {
+   "n_cells": 3156282,
+   "events": 9573.0,
+   "n_clusters": 1187,
+   "sites_without_events": 0,
+   "n_game_columns_fitted": 34,
+   "aliased": [
+    "STD_GAMES_PLAYED"
+   ],
+   "not_estimable": [],
+   "loglik": {
+    "model": -58877.57018678802,
+    "history_only": -59112.20921681404,
+    "without_workload_and_age": -58909.895887437524
+   },
+   "coefficients": [
+    {
+     "name": "HOME_AWAY",
+     "beta_per_sd": -0.0006086143695060722,
+     "se_model": 0.010307087406475901,
+     "se_clustered": 0.010114875506941323,
+     "z_clustered": -0.0601702284015667,
+     "odds_ratio_per_sd": 0.999391570798652,
+     "or_ci95_clustered": [
+      0.9797735843744696,
+      1.01940236776343
+     ],
+     "raw_sd": 0.49999983373318835,
+     "workload_and_age": false
+    },
+    {
+     "name": "DAYS_REST",
+     "beta_per_sd": 0.07342189496836803,
+     "se_model": 0.014158994898626029,
+     "se_clustered": 0.015710587988475962,
+     "z_clustered": 4.6734021045058585,
+     "odds_ratio_per_sd": 1.0761844779665373,
+     "or_ci95_clustered": [
+      1.0435508144444796,
+      1.1098386533603024
+     ],
+     "raw_sd": 16.124129619894646,
+     "workload_and_age": true
+    },
+    {
+     "name": "IS_BACK_TO_BACK",
+     "beta_per_sd": -0.03533764809935984,
+     "se_model": 0.010974105369448343,
+     "se_clustered": 0.008466359566334274,
+     "z_clustered": -4.1738893585239225,
+     "odds_ratio_per_sd": 0.965279436460362,
+     "or_ci95_clustered": [
+      0.949393696019687,
+      0.9814309852273473
+     ],
+     "raw_sd": 0.35625702809122417,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "beta_per_sd": -0.05302825763362502,
+     "se_model": 0.012458169422192014,
+     "se_clustered": 0.02126696868078626,
+     "z_clustered": -2.493456327959595,
+     "odds_ratio_per_sd": 0.9483532138860024,
+     "or_ci95_clustered": [
+      0.909635311628319,
+      0.9887191128035252
+     ],
+     "raw_sd": 19.920206372469618,
+     "workload_and_age": false
+    },
+    {
+     "name": "AGE",
+     "beta_per_sd": -0.1258565753327921,
+     "se_model": 0.02597210378624174,
+     "se_clustered": 0.052059486536667844,
+     "z_clustered": -2.417553143635899,
+     "odds_ratio_per_sd": 0.8817413011675437,
+     "or_ci95_clustered": [
+      0.7962093151735078,
+      0.9764614748512574
+     ],
+     "raw_sd": 4.222149225792979,
+     "workload_and_age": true
+    },
+    {
+     "name": "PLAYER_HEIGHT_INCHES",
+     "beta_per_sd": 0.028414185404149278,
+     "se_model": 0.017112059499336956,
+     "se_clustered": 0.03451592161223449,
+     "z_clustered": 0.8232196643440517,
+     "odds_ratio_per_sd": 1.0288217191261901,
+     "or_ci95_clustered": [
+      0.9615227810869447,
+      1.1008310469245741
+     ],
+     "raw_sd": 3.2438300333806547,
+     "workload_and_age": false
+    },
+    {
+     "name": "PLAYER_WEIGHT",
+     "beta_per_sd": -0.05214727822296499,
+     "se_model": 0.01719194891679757,
+     "se_clustered": 0.035262539224000355,
+     "z_clustered": -1.4788293574579723,
+     "odds_ratio_per_sd": 0.949189061669753,
+     "or_ci95_clustered": [
+      0.8858019774541848,
+      1.0171120608500848
+     ],
+     "raw_sd": 24.504899567367417,
+     "workload_and_age": false
+    },
+    {
+     "name": "EXPERIENCE",
+     "beta_per_sd": 0.016960808029670617,
+     "se_model": 0.026074849837306027,
+     "se_clustered": 0.052687223965787955,
+     "z_clustered": 0.3219150062011995,
+     "odds_ratio_per_sd": 1.0171054591771103,
+     "or_ci95_clustered": [
+      0.9173133518786519,
+      1.1277536874059706
+     ],
+     "raw_sd": 3.874201665145812,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L5",
+     "beta_per_sd": 0.16406472379991716,
+     "se_model": 0.17914308403075993,
+     "se_clustered": 0.21563877391733102,
+     "z_clustered": 0.7608312773231325,
+     "odds_ratio_per_sd": 1.1782905760682352,
+     "or_ci95_clustered": [
+      0.7721416409308602,
+      1.798075130331602
+     ],
+     "raw_sd": 46.664613500246574,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L10",
+     "beta_per_sd": 0.20570927320239576,
+     "se_model": 0.2432037958625326,
+     "se_clustered": 0.36342284171066525,
+     "z_clustered": 0.5660328674832408,
+     "odds_ratio_per_sd": 1.2283960244346193,
+     "or_ci95_clustered": [
+      0.6025410419305705,
+      2.504322009355591
+     ],
+     "raw_sd": 91.47237082131035,
+     "workload_and_age": true
+    },
+    {
+     "name": "MIN_L20",
+     "beta_per_sd": -0.04247746525369275,
+     "se_model": 0.23193509328863562,
+     "se_clustered": 0.34576552637743757,
+     "z_clustered": -0.12285049264085501,
+     "odds_ratio_per_sd": 0.958412062850295,
+     "or_ci95_clustered": [
+      0.48666567191828847,
+      1.887442930988532
+     ],
+     "raw_sd": 182.87434299074116,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L5",
+     "beta_per_sd": -0.001523860665587388,
+     "se_model": 0.1648596464789994,
+     "se_clustered": 0.1995995474863986,
+     "z_clustered": -0.007634589781278082,
+     "odds_ratio_per_sd": 0.9984772998205288,
+     "or_ci95_clustered": [
+      0.6752049708146759,
+      1.4765248500081463
+     ],
+     "raw_sd": 3.368182845837522,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L10",
+     "beta_per_sd": -0.40936259505114847,
+     "se_model": 0.22774533730183952,
+     "se_clustered": 0.3444498306076796,
+     "z_clustered": -1.1884534660067898,
+     "odds_ratio_per_sd": 0.6640733989343052,
+     "or_ci95_clustered": [
+      0.33807609927986915,
+      1.3044207505692194
+     ],
+     "raw_sd": 6.575115515450908,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L20",
+     "beta_per_sd": -0.014688060578978899,
+     "se_model": 0.2216424811688989,
+     "se_clustered": 0.3329228892337074,
+     "z_clustered": -0.0441185062786959,
+     "odds_ratio_per_sd": 0.9854192827848783,
+     "or_ci95_clustered": [
+      0.5131346854788988,
+      1.8923904198329535
+     ],
+     "raw_sd": 13.116898006254015,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L5",
+     "beta_per_sd": -0.016154270973584208,
+     "se_model": 0.03273663612117048,
+     "se_clustered": 0.04505372137957775,
+     "z_clustered": -0.358555752531171,
+     "odds_ratio_per_sd": 0.9839755094857726,
+     "or_ci95_clustered": [
+      0.9008112210825032,
+      1.074817653918978
+     ],
+     "raw_sd": 0.06447541580518998,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L10",
+     "beta_per_sd": 0.04523056337689915,
+     "se_model": 0.03817596605508883,
+     "se_clustered": 0.05524044070754454,
+     "z_clustered": 0.8187943976833937,
+     "odds_ratio_per_sd": 1.0462690634297087,
+     "or_ci95_clustered": [
+      0.9389052590825726,
+      1.1659099174284289
+     ],
+     "raw_sd": 0.06093842007508329,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L5",
+     "beta_per_sd": 0.04714183014532277,
+     "se_model": 0.051778612487265945,
+     "se_clustered": 0.06965567670344909,
+     "z_clustered": 0.6767837508208212,
+     "odds_ratio_per_sd": 1.048270674918919,
+     "or_ci95_clustered": [
+      0.9144949839426457,
+      1.2016155661755754
+     ],
+     "raw_sd": 10.943831808286022,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L10",
+     "beta_per_sd": -0.0922502383771985,
+     "se_model": 0.05170765591325567,
+     "se_clustered": 0.07082978716817939,
+     "z_clustered": -1.3024215102913983,
+     "odds_ratio_per_sd": 0.9118769343879201,
+     "or_ci95_clustered": [
+      0.7936786510734599,
+      1.0476778509086402
+     ],
+     "raw_sd": 10.685956234622033,
+     "workload_and_age": false
+    },
+    {
+     "name": "TOUCHES_SUM_L10",
+     "beta_per_sd": 0.016867373449480794,
+     "se_model": 0.023138282089025273,
+     "se_clustered": 0.0462884589238452,
+     "z_clustered": 0.3643969542652386,
+     "odds_ratio_per_sd": 1.017010430795061,
+     "or_ci95_clustered": [
+      0.9288035689739839,
+      1.1135941450876647
+     ],
+     "raw_sd": 209.33810699982214,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "beta_per_sd": -0.018679936085565174,
+     "se_model": 0.02874124954364446,
+     "se_clustered": 0.03619123596113903,
+     "z_clustered": -0.5161452928997252,
+     "odds_ratio_per_sd": 0.9814934526120633,
+     "or_ci95_clustered": [
+      0.914283337255926,
+      1.0536442678826745
+     ],
+     "raw_sd": 0.9827036231249539,
+     "workload_and_age": true
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "beta_per_sd": 0.009004955626000457,
+     "se_model": 0.02271875468681023,
+     "se_clustered": 0.030635583386909613,
+     "z_clustered": 0.2939377883643703,
+     "odds_ratio_per_sd": 1.0090456222141988,
+     "or_ci95_clustered": [
+      0.950239911534793,
+      1.071490531338684
+     ],
+     "raw_sd": 1.9608235321852903,
+     "workload_and_age": false
+    },
+    {
+     "name": "PRIOR_SEASON_MIN_PER_GAME",
+     "beta_per_sd": -0.0268652484859814,
+     "se_model": 0.017089290575896608,
+     "se_clustered": 0.027875494648308116,
+     "z_clustered": -0.9637586283195145,
+     "odds_ratio_per_sd": 0.9734924122628485,
+     "or_ci95_clustered": [
+      0.921731587187204,
+      1.0281599219414232
+     ],
+     "raw_sd": 11.036015910106668,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "beta_per_sd": -0.24584501457367985,
+     "se_model": 0.0744971313976108,
+     "se_clustered": 0.10845520394913694,
+     "z_clustered": -2.266788550681032,
+     "odds_ratio_per_sd": 0.7820434208664162,
+     "or_ci95_clustered": [
+      0.6322836233914257,
+      0.9672746367207908
+     ],
+     "raw_sd": 97.86104160791035,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "beta_per_sd": 0.4341772602952719,
+     "se_model": 0.11358319888934199,
+     "se_clustered": 0.18567891849239931,
+     "z_clustered": 2.338322863039752,
+     "odds_ratio_per_sd": 1.5436924792502564,
+     "or_ci95_clustered": [
+      1.0727726729832088,
+      2.2213340538094615
+     ],
+     "raw_sd": 192.0088344265471,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "beta_per_sd": -0.16861638797003228,
+     "se_model": 0.0949955908556259,
+     "se_clustered": 0.15286651916249872,
+     "z_clustered": -1.103030205003826,
+     "odds_ratio_per_sd": 0.8448329293069351,
+     "or_ci95_clustered": [
+      0.626106518174666,
+      1.139970049380995
+     ],
+     "raw_sd": 37.83075250440223,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L7_DAYS",
+     "beta_per_sd": -0.3562696059593257,
+     "se_model": 0.16807541403335333,
+     "se_clustered": 0.2040746904936272,
+     "z_clustered": -1.7457804546833369,
+     "odds_ratio_per_sd": 0.7002837940979622,
+     "or_ci95_clustered": [
+      0.46942065228860325,
+      1.0446864446320465
+     ],
+     "raw_sd": 40.26604249640798,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L28_DAYS",
+     "beta_per_sd": 0.5818496515747871,
+     "se_model": 0.24811167458532102,
+     "se_clustered": 0.4032372950079035,
+     "z_clustered": 1.4429460240362508,
+     "odds_ratio_per_sd": 1.7893450366378179,
+     "or_ci95_clustered": [
+      0.8118047311327474,
+      3.943997290669692
+     ],
+     "raw_sd": 140.9874199573574,
+     "workload_and_age": true
+    },
+    {
+     "name": "DIST_L7_DAYS",
+     "beta_per_sd": 0.3438284039684669,
+     "se_model": 0.16609718372483945,
+     "se_clustered": 0.2017715169386966,
+     "z_clustered": 1.704048267986858,
+     "odds_ratio_per_sd": 1.4103366065778558,
+     "or_ci95_clustered": [
+      0.9496671072370406,
+      2.0944700818800364
+     ],
+     "raw_sd": 2.9413639731609864,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L28_DAYS",
+     "beta_per_sd": -0.3232408545952352,
+     "se_model": 0.2472285343926265,
+     "se_clustered": 0.3986952841205425,
+     "z_clustered": -0.8107466214661967,
+     "odds_ratio_per_sd": 0.7237995029357753,
+     "or_ci95_clustered": [
+      0.331315690144772,
+      1.5812282244199116
+     ],
+     "raw_sd": 10.267542433018884,
+     "workload_and_age": false
+    },
+    {
+     "name": "ACWR_min_7_28",
+     "beta_per_sd": 0.04600318770641829,
+     "se_model": 0.10840786651386912,
+     "se_clustered": 0.10372053536275937,
+     "z_clustered": 0.4435301798773364,
+     "odds_ratio_per_sd": 1.0470777487280774,
+     "or_ci95_clustered": [
+      0.8544570323956406,
+      1.2831210585365092
+     ],
+     "raw_sd": 0.9634872222076865,
+     "workload_and_age": true
+    },
+    {
+     "name": "ACWR_dist_7_28",
+     "beta_per_sd": 0.06719896643134901,
+     "se_model": 0.10804434359741585,
+     "se_clustered": 0.10358951661400868,
+     "z_clustered": 0.6487043151455494,
+     "odds_ratio_per_sd": 1.0695082532467968,
+     "or_ci95_clustered": [
+      0.8729853660327574,
+      1.3102715672785894
+     ],
+     "raw_sd": 0.9664952540266178,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_MIN_MEAN",
+     "beta_per_sd": -0.3814328108482766,
+     "se_model": 0.18684311186310948,
+     "se_clustered": 0.29278258654123374,
+     "z_clustered": -1.3027851668171457,
+     "odds_ratio_per_sd": 0.6828822667969666,
+     "or_ci95_clustered": [
+      0.38470184223837983,
+      1.212180808889405
+     ],
+     "raw_sd": 9.264779486078394,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_DIST_MEAN",
+     "beta_per_sd": 0.38708176775799374,
+     "se_model": 0.17973650660276505,
+     "se_clustered": 0.28162337306551893,
+     "z_clustered": 1.3744660592071674,
+     "odds_ratio_per_sd": 1.4726769038388117,
+     "or_ci95_clustered": [
+      0.8479784608529106,
+      2.557585319937109
+     ],
+     "raw_sd": 0.6712052808549481,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_USG_MEAN",
+     "beta_per_sd": -0.002427216286710322,
+     "se_model": 0.02580715398921532,
+     "se_clustered": 0.038166336512150977,
+     "z_clustered": -0.06359573667589426,
+     "odds_ratio_per_sd": 0.9975757270209112,
+     "or_ci95_clustered": [
+      0.9256739280807615,
+      1.0750625041418214
+     ],
+     "raw_sd": 0.06424213657287997,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(prior injuries at site)",
+     "beta_per_sd": 0.3913163401128097,
+     "se_model": 0.00672992871875291,
+     "se_clustered": 0.015957096350221116,
+     "z_clustered": 24.52302922313227,
+     "odds_ratio_per_sd": 1.4789262831293264,
+     "or_ci95_clustered": [
+      1.4333873670552437,
+      1.5259119769027705
+     ],
+     "raw_sd": 0.35071159044700384,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(days since last, cap 730)",
+     "beta_per_sd": -0.013747233663933229,
+     "se_model": 0.006224773933830752,
+     "se_clustered": 0.010539821166372478,
+     "z_clustered": -1.3043137494395132,
+     "odds_ratio_per_sd": 0.9863468280300747,
+     "or_ci95_clustered": [
+      0.966179848864488,
+      1.0069347506143667
+     ],
+     "raw_sd": 0.468408556348516,
+     "workload_and_age": false
+    }
+   ],
+   "tests": {
+    "history pair (2 df), clustered Wald": {
+     "stat": 820.4487999565716,
+     "df": 2,
+     "p_chi2": 6.947151140142772e-179,
+     "log10p_chi2": -178.15819325264198,
+     "F": 409.8785109395183,
+     "df1": 2,
+     "df2": 1185,
+     "p_F": 5.087912879465262e-136,
+     "log10p_F": -135.29346033373767
+    },
+    "pre-game block | history: clustered score, sign-flip  [as glm_refit.py headline]": {
+     "stat": 154.0284818255177,
+     "df": 34,
+     "n_clusters": 1187,
+     "p_chi2": 3.2885647527135266e-17,
+     "log10p_chi2": -16.482993602346824,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 0.00023319716430592052
+    },
+    "workload-and-age six | history + other pre-game: clustered Wald F": {
+     "stat": 37.91166190084024,
+     "df": 6,
+     "p_chi2": 1.1689233554475348e-06,
+     "log10p_chi2": -5.932213963942904,
+     "F": 6.2919719933800335,
+     "df1": 6,
+     "df2": 1181,
+     "p_F": 1.5925918930053585e-06,
+     "log10p_F": -5.797895499354457
+    },
+    "workload-and-age six | history + other pre-game: clustered score, sign-flip (ANTI-CONSERVATIVE: game columns in the null)": {
+     "stat": 32.05390048131362,
+     "df": 6,
+     "n_clusters": 1187,
+     "p_chi2": 1.593393733954368e-05,
+     "log10p_chi2": -4.797676895036895,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 0.0008199754476834187
+    }
+   },
+   "history_contrasts_vs_never_injured_at_site": {
+    "1 prior injury, 30 days ago": {
+     "log_odds": 0.8661532436622281,
+     "se_clustered": 0.06254006323379611,
+     "odds_ratio": 2.37774662664536,
+     "ci95": [
+      2.1034413040724567,
+      2.687823524990854
+     ]
+    },
+    "1 prior injury, 365 days ago": {
+     "log_odds": 0.7937014177768682,
+     "se_clustered": 0.02771973238652238,
+     "odds_ratio": 2.211567229406918,
+     "ci95": [
+      2.0946170458034596,
+      2.3350471724584265
+     ]
+    },
+    "1 prior injury, 730+ days ago": {
+     "log_odds": 0.7733984943736053,
+     "se_clustered": 0.03153764324146507,
+     "odds_ratio": 2.1671186937831113,
+     "ci95": [
+      2.0372171076462973,
+      2.305303354913516
+     ]
+    },
+    "3 prior injuries, 30 days ago": {
+     "log_odds": 1.6395517432969808,
+     "se_clustered": 0.06895352117667347,
+     "odds_ratio": 5.152859190792843,
+     "ci95": [
+      4.501464740898304,
+      5.898515120844779
+     ]
+    }
+   },
+   "history_coefficient_correlation_clustered": 0.4772105767676301,
+   "largest_abs_z_game_columns": [
+    {
+     "name": "DAYS_REST",
+     "z_clustered": 4.6734021045058585,
+     "odds_ratio_per_sd": 1.0761844779665373
+    },
+    {
+     "name": "IS_BACK_TO_BACK",
+     "z_clustered": -4.1738893585239225,
+     "odds_ratio_per_sd": 0.965279436460362
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "z_clustered": -2.493456327959595,
+     "odds_ratio_per_sd": 0.9483532138860024
+    },
+    {
+     "name": "AGE",
+     "z_clustered": -2.417553143635899,
+     "odds_ratio_per_sd": 0.8817413011675437
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "z_clustered": 2.338322863039752,
+     "odds_ratio_per_sd": 1.5436924792502564
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "z_clustered": -2.266788550681032,
+     "odds_ratio_per_sd": 0.7820434208664162
+    },
+    {
+     "name": "MIN_L7_DAYS",
+     "z_clustered": -1.7457804546833369,
+     "odds_ratio_per_sd": 0.7002837940979622
+    },
+    {
+     "name": "DIST_L7_DAYS",
+     "z_clustered": 1.704048267986858,
+     "odds_ratio_per_sd": 1.4103366065778558
+    }
+   ]
+  },
+  "episode y_pre": {
+   "n_cells": 3156282,
+   "events": 3564.0,
+   "n_clusters": 1187,
+   "sites_without_events": 0,
+   "n_game_columns_fitted": 34,
+   "aliased": [
+    "STD_GAMES_PLAYED"
+   ],
+   "not_estimable": [],
+   "loglik": {
+    "model": -25424.616836333,
+    "history_only": -25559.735942277384,
+    "without_workload_and_age": -25443.86887052153
+   },
+   "coefficients": [
+    {
+     "name": "HOME_AWAY",
+     "beta_per_sd": 0.01062272773087463,
+     "se_model": 0.01683106771924557,
+     "se_clustered": 0.017090581164211874,
+     "z_clustered": 0.6215545058888284,
+     "odds_ratio_per_sd": 1.0106793492170343,
+     "or_ci95_clustered": [
+      0.977384833601603,
+      1.045108039143296
+     ],
+     "raw_sd": 0.49999983373318835,
+     "workload_and_age": false
+    },
+    {
+     "name": "DAYS_REST",
+     "beta_per_sd": 0.07154399401366601,
+     "se_model": 0.021228833144557153,
+     "se_clustered": 0.019827435251102428,
+     "z_clustered": 3.608333256803251,
+     "odds_ratio_per_sd": 1.0741654065093935,
+     "or_ci95_clustered": [
+      1.0332221506836377,
+      1.1167311112891365
+     ],
+     "raw_sd": 16.124129619894646,
+     "workload_and_age": true
+    },
+    {
+     "name": "IS_BACK_TO_BACK",
+     "beta_per_sd": -0.02477569134973432,
+     "se_model": 0.01807815912093266,
+     "se_clustered": 0.01855288110431228,
+     "z_clustered": -1.3354093744488913,
+     "odds_ratio_per_sd": 0.9755287070161773,
+     "or_ci95_clustered": [
+      0.9406921561845274,
+      1.0116553560652595
+     ],
+     "raw_sd": 0.35625702809122417,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAME_NUMBER_IN_SEASON",
+     "beta_per_sd": -0.03252277444805328,
+     "se_model": 0.02060854576597809,
+     "se_clustered": 0.019695658536510903,
+     "z_clustered": -1.6512661603959096,
+     "odds_ratio_per_sd": 0.9680004039053508,
+     "or_ci95_clustered": [
+      0.9313442883492657,
+      1.0060992413683287
+     ],
+     "raw_sd": 19.920206372469618,
+     "workload_and_age": false
+    },
+    {
+     "name": "AGE",
+     "beta_per_sd": -0.10285173623791877,
+     "se_model": 0.04132277422179512,
+     "se_clustered": 0.051639019514442726,
+     "z_clustered": -1.9917445607028335,
+     "odds_ratio_per_sd": 0.902260736136312,
+     "or_ci95_clustered": [
+      0.8154100083713335,
+      0.9983620848599081
+     ],
+     "raw_sd": 4.222149225792979,
+     "workload_and_age": true
+    },
+    {
+     "name": "PLAYER_HEIGHT_INCHES",
+     "beta_per_sd": 0.03851145218710763,
+     "se_model": 0.02774967492227499,
+     "se_clustered": 0.03348006103917327,
+     "z_clustered": 1.1502802262530942,
+     "odds_ratio_per_sd": 1.0392626301199275,
+     "or_ci95_clustered": [
+      0.9732546959833583,
+      1.1097473444733907
+     ],
+     "raw_sd": 3.2438300333806547,
+     "workload_and_age": false
+    },
+    {
+     "name": "PLAYER_WEIGHT",
+     "beta_per_sd": -0.06711431523210731,
+     "se_model": 0.027956917826713047,
+     "se_clustered": 0.033793031598693214,
+     "z_clustered": -1.9860400815505006,
+     "odds_ratio_per_sd": 0.9350883003905898,
+     "or_ci95_clustered": [
+      0.8751599081366029,
+      0.9991204137642913
+     ],
+     "raw_sd": 24.504899567367417,
+     "workload_and_age": false
+    },
+    {
+     "name": "EXPERIENCE",
+     "beta_per_sd": -0.010413231254432675,
+     "se_model": 0.04169172395563464,
+     "se_clustered": 0.05162931316152771,
+     "z_clustered": -0.20169222902217954,
+     "odds_ratio_per_sd": 0.9896407987332639,
+     "or_ci95_clustered": [
+      0.8943959676337682,
+      1.0950283162708163
+     ],
+     "raw_sd": 3.874201665145812,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L5",
+     "beta_per_sd": -0.06908118778826439,
+     "se_model": 0.30422188436355163,
+     "se_clustered": 0.27580695542317163,
+     "z_clustered": -0.2504693461492763,
+     "odds_ratio_per_sd": 0.9332509084252264,
+     "or_ci95_clustered": [
+      0.5435341067838582,
+      1.6023966982128226
+     ],
+     "raw_sd": 46.664613500246574,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L10",
+     "beta_per_sd": 0.05979761224500456,
+     "se_model": 0.40149894743869785,
+     "se_clustered": 0.3512361005370287,
+     "z_clustered": 0.17024904943875624,
+     "odds_ratio_per_sd": 1.061621665575904,
+     "or_ci95_clustered": [
+      0.5333245412003657,
+      2.1132358887582803
+     ],
+     "raw_sd": 91.47237082131035,
+     "workload_and_age": true
+    },
+    {
+     "name": "MIN_L20",
+     "beta_per_sd": 0.1991806605208981,
+     "se_model": 0.37900715997010254,
+     "se_clustered": 0.3350125002322032,
+     "z_clustered": 0.5945469508834519,
+     "odds_ratio_per_sd": 1.2204024245229077,
+     "or_ci95_clustered": [
+      0.6328993716993793,
+      2.353268377850172
+     ],
+     "raw_sd": 182.87434299074116,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L5",
+     "beta_per_sd": 0.1645759919956013,
+     "se_model": 0.28193568786013024,
+     "se_clustered": 0.27158932949421305,
+     "z_clustered": 0.6059737041293003,
+     "odds_ratio_per_sd": 1.1788931525910331,
+     "or_ci95_clustered": [
+      0.6922977829024856,
+      2.0075018287640325
+     ],
+     "raw_sd": 3.368182845837522,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L10",
+     "beta_per_sd": -0.3493886525280613,
+     "se_model": 0.37617810170920296,
+     "se_clustered": 0.3426029900612721,
+     "z_clustered": -1.0198061974461332,
+     "odds_ratio_per_sd": 0.7051190307147907,
+     "or_ci95_clustered": [
+      0.3602739686096495,
+      1.3800409987846376
+     ],
+     "raw_sd": 6.575115515450908,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L20",
+     "beta_per_sd": -0.21003689873031253,
+     "se_model": 0.36238768311414826,
+     "se_clustered": 0.32434677141703927,
+     "z_clustered": -0.6475689516275495,
+     "odds_ratio_per_sd": 0.8105543369925045,
+     "or_ci95_clustered": [
+      0.4292324906043894,
+      1.5306351396937796
+     ],
+     "raw_sd": 13.116898006254015,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L5",
+     "beta_per_sd": -0.049257906007596074,
+     "se_model": 0.05158941071424804,
+     "se_clustered": 0.0472175157156824,
+     "z_clustered": -1.043212571881159,
+     "odds_ratio_per_sd": 0.95193558812952,
+     "or_ci95_clustered": [
+      0.867791121416614,
+      1.0442390358502531
+     ],
+     "raw_sd": 0.06447541580518998,
+     "workload_and_age": false
+    },
+    {
+     "name": "USG_AVG_L10",
+     "beta_per_sd": 0.09232923543896397,
+     "se_model": 0.059646158995391864,
+     "se_clustered": 0.05532168124206931,
+     "z_clustered": 1.6689520883315512,
+     "odds_ratio_per_sd": 1.0967258436615677,
+     "or_ci95_clustered": [
+      0.9840276725693455,
+      1.222331047880581
+     ],
+     "raw_sd": 0.06093842007508329,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L5",
+     "beta_per_sd": 0.037855088389663255,
+     "se_model": 0.0813529101539662,
+     "se_clustered": 0.07990646878297608,
+     "z_clustered": 0.47374247625028587,
+     "odds_ratio_per_sd": 1.0385807195686607,
+     "or_ci95_clustered": [
+      0.8880194878755528,
+      1.2146691888938805
+     ],
+     "raw_sd": 10.943831808286022,
+     "workload_and_age": false
+    },
+    {
+     "name": "PACE_AVG_L10",
+     "beta_per_sd": -0.08645864689256277,
+     "se_model": 0.08120483890001418,
+     "se_clustered": 0.08030206834318152,
+     "z_clustered": -1.0766677456310378,
+     "odds_ratio_per_sd": 0.9171734759737872,
+     "or_ci95_clustered": [
+      0.7836046170369527,
+      1.0735097353186858
+     ],
+     "raw_sd": 10.685956234622033,
+     "workload_and_age": false
+    },
+    {
+     "name": "TOUCHES_SUM_L10",
+     "beta_per_sd": 0.07309308436329445,
+     "se_model": 0.03843052126735592,
+     "se_clustered": 0.04505453135230551,
+     "z_clustered": 1.622324817713461,
+     "odds_ratio_per_sd": 1.0758306752673936,
+     "or_ci95_clustered": [
+      0.9849013480525178,
+      1.1751548966146605
+     ],
+     "raw_sd": 209.33810699982214,
+     "workload_and_age": false
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "beta_per_sd": -0.13259376859211702,
+     "se_model": 0.04537733353055703,
+     "se_clustered": 0.04392420226994378,
+     "z_clustered": -3.01869497315487,
+     "odds_ratio_per_sd": 0.8758208057718302,
+     "or_ci95_clustered": [
+      0.803574639587898,
+      0.9545623343914823
+     ],
+     "raw_sd": 0.9827036231249539,
+     "workload_and_age": true
+    },
+    {
+     "name": "GAMES_L14_DAYS",
+     "beta_per_sd": 0.00623149987659748,
+     "se_model": 0.03731482469174048,
+     "se_clustered": 0.03672280973419616,
+     "z_clustered": 0.1696901713594842,
+     "odds_ratio_per_sd": 1.0062509560647028,
+     "or_ci95_clustered": [
+      0.93636941408252,
+      1.0813477793625326
+     ],
+     "raw_sd": 1.9608235321852903,
+     "workload_and_age": false
+    },
+    {
+     "name": "PRIOR_SEASON_MIN_PER_GAME",
+     "beta_per_sd": -0.03181499811101129,
+     "se_model": 0.028027961127420408,
+     "se_clustered": 0.0260498216331389,
+     "z_clustered": -1.2213134722787622,
+     "odds_ratio_per_sd": 0.9686857742013097,
+     "or_ci95_clustered": [
+      0.9204683627718683,
+      1.0194289853855139
+     ],
+     "raw_sd": 11.036015910106668,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "beta_per_sd": -0.3159360715769927,
+     "se_model": 0.12466197932752808,
+     "se_clustered": 0.13106566266958633,
+     "z_clustered": -2.410517485220066,
+     "odds_ratio_per_sd": 0.7291060592783591,
+     "or_ci95_clustered": [
+      0.5639302133080225,
+      0.9426621116078722
+     ],
+     "raw_sd": 97.86104160791035,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "beta_per_sd": 0.5198901535757886,
+     "se_model": 0.19088370713701736,
+     "se_clustered": 0.19592560953817104,
+     "z_clustered": 2.653507904358473,
+     "odds_ratio_per_sd": 1.6818428951236428,
+     "or_ci95_clustered": [
+      1.1455397907442122,
+      2.4692250297479834
+     ],
+     "raw_sd": 192.0088344265471,
+     "workload_and_age": false
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "beta_per_sd": -0.2617608246675853,
+     "se_model": 0.1595926906446871,
+     "se_clustered": 0.15489265259828028,
+     "z_clustered": -1.6899499122561452,
+     "odds_ratio_per_sd": 0.7696950937741001,
+     "or_ci95_clustered": [
+      0.5681610147500886,
+      1.0427159238310413
+     ],
+     "raw_sd": 37.83075250440223,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L7_DAYS",
+     "beta_per_sd": -0.18607591716561478,
+     "se_model": 0.2802380993275764,
+     "se_clustered": 0.266658875951882,
+     "z_clustered": -0.6978050758722608,
+     "odds_ratio_per_sd": 0.8302105653564624,
+     "or_ci95_clustered": [
+      0.49227030446695513,
+      1.4001445477720553
+     ],
+     "raw_sd": 40.26604249640798,
+     "workload_and_age": false
+    },
+    {
+     "name": "MIN_L28_DAYS",
+     "beta_per_sd": 0.6598271569311126,
+     "se_model": 0.4092910236414455,
+     "se_clustered": 0.3954386004483903,
+     "z_clustered": 1.6685957217705365,
+     "odds_ratio_per_sd": 1.9344579478563244,
+     "or_ci95_clustered": [
+      0.8911589254150404,
+      4.199169693869898
+     ],
+     "raw_sd": 140.9874199573574,
+     "workload_and_age": true
+    },
+    {
+     "name": "DIST_L7_DAYS",
+     "beta_per_sd": 0.28465450304263196,
+     "se_model": 0.2769909531304226,
+     "se_clustered": 0.26403318088933264,
+     "z_clustered": 1.0781012525919709,
+     "odds_ratio_per_sd": 1.3293026787432098,
+     "or_ci95_clustered": [
+      0.7922719843794799,
+      2.230352261032998
+     ],
+     "raw_sd": 2.9413639731609864,
+     "workload_and_age": false
+    },
+    {
+     "name": "DIST_L28_DAYS",
+     "beta_per_sd": -0.32872762556903384,
+     "se_model": 0.40787901970586427,
+     "se_clustered": 0.39441417835157344,
+     "z_clustered": -0.8334579323261857,
+     "odds_ratio_per_sd": 0.7198390558010616,
+     "or_ci95_clustered": [
+      0.3322792945281587,
+      1.5594359166807854
+     ],
+     "raw_sd": 10.267542433018884,
+     "workload_and_age": false
+    },
+    {
+     "name": "ACWR_min_7_28",
+     "beta_per_sd": 0.1106161875646602,
+     "se_model": 0.1426533640682933,
+     "se_clustered": 0.13518128961796616,
+     "z_clustered": 0.8182803099250715,
+     "odds_ratio_per_sd": 1.1169661190863247,
+     "or_ci95_clustered": [
+      0.8569813349984777,
+      1.4558232020175585
+     ],
+     "raw_sd": 0.9634872222076865,
+     "workload_and_age": true
+    },
+    {
+     "name": "ACWR_dist_7_28",
+     "beta_per_sd": 0.021366986699412775,
+     "se_model": 0.141828706403351,
+     "se_clustered": 0.1349750757258903,
+     "z_clustered": 0.15830320216159924,
+     "odds_ratio_per_sd": 1.0215968953247434,
+     "or_ci95_clustered": [
+      0.7841270942766997,
+      1.3309834899913204
+     ],
+     "raw_sd": 0.9664952540266178,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_MIN_MEAN",
+     "beta_per_sd": -0.3248100157072144,
+     "se_model": 0.3052890594079702,
+     "se_clustered": 0.286115405860332,
+     "z_clustered": -1.1352412664761269,
+     "odds_ratio_per_sd": 0.7226646355306605,
+     "or_ci95_clustered": [
+      0.4124681818079601,
+      1.2661441499742458
+     ],
+     "raw_sd": 9.264779486078394,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_DIST_MEAN",
+     "beta_per_sd": 0.22022499220838107,
+     "se_model": 0.29379912278933723,
+     "se_clustered": 0.27753520868058956,
+     "z_clustered": 0.7935028973633186,
+     "odds_ratio_per_sd": 1.2463571196843062,
+     "or_ci95_clustered": [
+      0.7234354059856304,
+      2.1472629856584806
+     ],
+     "raw_sd": 0.6712052808549481,
+     "workload_and_age": false
+    },
+    {
+     "name": "STD_USG_MEAN",
+     "beta_per_sd": 0.005884280585021306,
+     "se_model": 0.039455708256906065,
+     "se_clustered": 0.0426494468848249,
+     "z_clustered": 0.13796850873381414,
+     "odds_ratio_per_sd": 1.0059016269710002,
+     "or_ci95_clustered": [
+      0.9252339677831404,
+      1.0936023950431348
+     ],
+     "raw_sd": 0.06424213657287997,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(prior injuries at site)",
+     "beta_per_sd": 0.3936677655064967,
+     "se_model": 0.01093881375703391,
+     "se_clustered": 0.01503322558373067,
+     "z_clustered": 26.186513553853253,
+     "odds_ratio_per_sd": 1.482407959794088,
+     "or_ci95_clustered": [
+      1.4393658625448311,
+      1.5267371670018506
+     ],
+     "raw_sd": 0.35071159044700384,
+     "workload_and_age": false
+    },
+    {
+     "name": "history: log1p(days since last, cap 730)",
+     "beta_per_sd": -0.005275655566109605,
+     "se_model": 0.010238356274068397,
+     "se_clustered": 0.010306097263081421,
+     "z_clustered": -0.5118965435158562,
+     "odds_ratio_per_sd": 0.9947382362644757,
+     "or_ci95_clustered": [
+      0.974846158876224,
+      1.015036218460596
+     ],
+     "raw_sd": 0.468408556348516,
+     "workload_and_age": false
+    }
+   ],
+   "tests": {
+    "history pair (2 df), clustered Wald": {
+     "stat": 950.3833958163394,
+     "df": 2,
+     "p_chi2": 4.235139814453668e-207,
+     "log10p_chi2": -206.37313224775514,
+     "F": 474.7910303719908,
+     "df1": 2,
+     "df2": 1185,
+     "p_F": 3.632920092221799e-152,
+     "log10p_F": -151.43974415454267
+    },
+    "pre-game block | history: clustered score, sign-flip  [as glm_refit.py headline]": {
+     "stat": 155.06896077758782,
+     "df": 34,
+     "n_clusters": 1187,
+     "p_chi2": 2.1732848890741043e-17,
+     "log10p_chi2": -16.66288333965137,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 8.298561478170541e-05
+    },
+    "workload-and-age six | history + other pre-game: clustered Wald F": {
+     "stat": 41.088346801712056,
+     "df": 6,
+     "p_chi2": 2.781910799974425e-07,
+     "log10p_chi2": -6.555656799469765,
+     "F": 6.81918740483726,
+     "df1": 6,
+     "df2": 1181,
+     "p_F": 3.994381657048471e-07,
+     "log10p_F": -6.3985504413102765
+    },
+    "workload-and-age six | history + other pre-game: clustered score, sign-flip (ANTI-CONSERVATIVE: game columns in the null)": {
+     "stat": 33.504709999088455,
+     "df": 6,
+     "n_clusters": 1187,
+     "p_chi2": 8.383058732472581e-06,
+     "log10p_chi2": -5.07659749112395,
+     "p_flip": 1e-05,
+     "n_flip": 99999,
+     "nuisance_score_max": 0.00034330990337139156
+    }
+   },
+   "history_contrasts_vs_never_injured_at_site": {
+    "1 prior injury, 30 days ago": {
+     "log_odds": 0.8136415385530437,
+     "se_clustered": 0.05996855348455569,
+     "odds_ratio": 2.256108752914465,
+     "ci95": [
+      2.0059207328384066,
+      2.5375014185006215
+     ]
+    },
+    "1 prior injury, 365 days ago": {
+     "log_odds": 0.7858373353328925,
+     "se_clustered": 0.02549493942998402,
+     "odds_ratio": 2.1942434893249785,
+     "ci95": [
+      2.087291419712615,
+      2.306675744926869
+     ]
+    },
+    "1 prior injury, 730+ days ago": {
+     "log_odds": 0.7780458600820037,
+     "se_clustered": 0.029711703069598947,
+     "odds_ratio": 2.177213525905932,
+     "ci95": [
+      2.0540447993771926,
+      2.307767941003544
+     ]
+    },
+    "3 prior injuries, 30 days ago": {
+     "log_odds": 1.591687400654072,
+     "se_clustered": 0.06420787155922345,
+     "odds_ratio": 4.9120305026776485,
+     "ci95": [
+      4.331179784258211,
+      5.570778601001431
+     ]
+    }
+   },
+   "history_coefficient_correlation_clustered": 0.5135218556614259,
+   "largest_abs_z_game_columns": [
+    {
+     "name": "DAYS_REST",
+     "z_clustered": 3.608333256803251,
+     "odds_ratio_per_sd": 1.0741654065093935
+    },
+    {
+     "name": "GAMES_L7_DAYS",
+     "z_clustered": -3.01869497315487,
+     "odds_ratio_per_sd": 0.8758208057718302
+    },
+    {
+     "name": "DEF_POSS_L10",
+     "z_clustered": 2.653507904358473,
+     "odds_ratio_per_sd": 1.6818428951236428
+    },
+    {
+     "name": "DEF_POSS_L5",
+     "z_clustered": -2.410517485220066,
+     "odds_ratio_per_sd": 0.7291060592783591
+    },
+    {
+     "name": "AGE",
+     "z_clustered": -1.9917445607028335,
+     "odds_ratio_per_sd": 0.902260736136312
+    },
+    {
+     "name": "PLAYER_WEIGHT",
+     "z_clustered": -1.9860400815505006,
+     "odds_ratio_per_sd": 0.9350883003905898
+    },
+    {
+     "name": "DEF_MATCHUP_MIN_L10",
+     "z_clustered": -1.6899499122561452,
+     "odds_ratio_per_sd": 0.7696950937741001
+    },
+    {
+     "name": "USG_AVG_L10",
+     "z_clustered": 1.6689520883315512,
+     "odds_ratio_per_sd": 1.0967258436615677
+    }
+   ]
+  }
+ },
+ "meta": {
+  "script": "revision/glm_pregame.py",
+  "script_sha256": "d9d0b40d73c09a2f4490487ae979b9c2dcc2c79b8d35c454435f8b19ddc76f183e14f21c1a743d35756c844ab3bbc91d1dfe793733dd475e3eda8613a65c8d66d827bf6c2bb54161a175f958e9b8f87e43184b64e6ba4b5c351cb7ef643eb26717613d71b20391b0a2deba1b87bedc79a57c5c0f07acfa5ded78b5a5fb402eb2",
+  "quick": false,
+  "frozen_injuries_sha256": "0be7d366acba8bd01867b288ecf0c93a2e21df0a3a83a0d833067779fcde8f15",
+  "episode_counts": {
+   "coded_rows": 7032,
+   "episode_starting_rows": 4902,
+   "raw_y_next": 12835,
+   "raw_y_season": 5123,
+   "episode_y_next": 9573,
+   "episode_y_season": 3564,
+   "episode_last_game": 3490,
+   "episode_earlier": 6083
+  },
+  "n_flip": 99999,
+  "workload_columns": [
+   "MIN_L10",
+   "MIN_L28_DAYS",
+   "GAMES_L7_DAYS",
+   "ACWR_min_7_28",
+   "DAYS_REST",
+   "AGE"
+  ],
+  "never_injured_days_input": 6.5944132804870605,
+  "inputs": "35 pre-game columns (feature_timing.json) + 2 history inputs on one common scale; unweighted"
+ },
+ "summary": {
+  "raw y_next": {
+   "mean_macro_auc": {
+    "history only": 0.7331604996093696,
+    "pre-game 35 only (no history)": 0.5540523134976468,
+    "history + pre-game 35": 0.733736284727674,
+    "history + pre-game 35, without the six workload-and-age columns": 0.7341615054340297,
+    "history + pre-game 35, per-site history scaling (the harness)": 0.7308499517013217,
+    "control: glm_refit.py design": 0.7308499517013217
+   },
+   "history_only_minus_pregame_only": {
+    "mean": 0.17910818611172274,
+    "per_season": [
+     0.1778593097865504,
+     0.1956132144481273,
+     0.17136167760169008,
+     0.1715985426105232
+    ],
+    "seasons_at_or_above_0.005": 4
+   },
+   "model_minus_history_only": {
+    "mean": 0.0005757851183045282,
+    "per_season": [
+     0.004483139285149984,
+     0.020211213012662266,
+     -0.0076230688447010975,
+     -0.01476814297989304
+    ],
+    "seasons_at_or_above_0.005": 1
+   },
+   "model_minus_without_workload_and_age": {
+    "mean": -0.0004252207063555613,
+    "per_season": [
+     -0.0013630085027104277,
+     0.003101028785938875,
+     -0.0070479650105215175,
+     0.0036090619018708248
+    ],
+    "seasons_at_or_above_0.005": 0
+   },
+   "per_site_scaling_minus_model": {
+    "mean": -0.0028863330263523834,
+    "per_season": [
+     -0.0028238984151807145,
+     -0.0033484540623459624,
+     -0.005297609012057003,
+     -7.53706158258538e-05
+    ],
+    "seasons_at_or_above_0.005": 0
+   }
+  },
+  "raw y_pre": {
+   "mean_macro_auc": {
+    "history only": 0.760778303147217,
+    "pre-game 35 only (no history)": 0.5858252516215574,
+    "history + pre-game 35": 0.7685288661122369,
+    "history + pre-game 35, without the six workload-and-age columns": 0.7673911352118832,
+    "history + pre-game 35, per-site history scaling (the harness)": 0.7684092192278986,
+    "control: glm_refit.py design": 0.7684092192278986
+   },
+   "history_only_minus_pregame_only": {
+    "mean": 0.1749530515256594,
+    "per_season": [
+     0.19871322801023172,
+     0.1860096168117552,
+     0.1321882606344037,
+     0.18290110064624698
+    ],
+    "seasons_at_or_above_0.005": 4
+   },
+   "model_minus_history_only": {
+    "mean": 0.007750562965020025,
+    "per_season": [
+     0.00446253399657226,
+     0.014680276032648099,
+     0.0063781810152212515,
+     0.005481260815638489
+    ],
+    "seasons_at_or_above_0.005": 3
+   },
+   "model_minus_without_workload_and_age": {
+    "mean": 0.0011377309003537395,
+    "per_season": [
+     0.007053076742567721,
+     7.890638130891858e-06,
+     -0.002023679886195895,
+     -0.00048636389308776007
+    ],
+    "seasons_at_or_above_0.005": 1
+   },
+   "per_site_scaling_minus_model": {
+    "mean": -0.00011964688433824255,
+    "per_season": [
+     0.0013276279857360462,
+     -0.0005640046205408478,
+     -3.864804583919579e-06,
+     -0.001238346097964249
+    ],
+    "seasons_at_or_above_0.005": 0
+   }
+  },
+  "episode y_next": {
+   "mean_macro_auc": {
+    "history only": 0.650489872733259,
+    "pre-game 35 only (no history)": 0.5460634879688,
+    "history + pre-game 35": 0.665627221609685,
+    "history + pre-game 35, without the six workload-and-age columns": 0.6647079540915432,
+    "history + pre-game 35, per-site history scaling (the harness)": 0.666070617019626
+   },
+   "history_only_minus_pregame_only": {
+    "mean": 0.10442638476445901,
+    "per_season": [
+     0.12917784000168886,
+     0.09393784525431781,
+     0.10455894507538699,
+     0.09003090872644237
+    ],
+    "seasons_at_or_above_0.005": 4
+   },
+   "model_minus_history_only": {
+    "mean": 0.015137348876426038,
+    "per_season": [
+     0.01830206835450643,
+     0.029953425368450803,
+     0.0045085602620769105,
+     0.007785341520670008
+    ],
+    "seasons_at_or_above_0.005": 3
+   },
+   "model_minus_without_workload_and_age": {
+    "mean": 0.0009192675181418919,
+    "per_season": [
+     -0.003976865816894382,
+     0.010261058270886858,
+     -0.006757694779106038,
+     0.004150572397681129
+    ],
+    "seasons_at_or_above_0.005": 1
+   },
+   "per_site_scaling_minus_model": {
+    "mean": 0.0004433954099408999,
+    "per_season": [
+     0.001702918080824456,
+     0.0009236432586444687,
+     -0.0004851074228006125,
+     -0.0003678722769047127
+    ],
+    "seasons_at_or_above_0.005": 0
+   }
+  },
+  "episode y_pre": {
+   "mean_macro_auc": {
+    "history only": 0.6501833732289524,
+    "pre-game 35 only (no history)": 0.53728414407822,
+    "history + pre-game 35": 0.6714710518410647,
+    "history + pre-game 35, without the six workload-and-age columns": 0.6670400043951221,
+    "history + pre-game 35, per-site history scaling (the harness)": 0.6726822110545223
+   },
+   "history_only_minus_pregame_only": {
+    "mean": 0.11289922915073236,
+    "per_season": [
+     0.15742390472880052,
+     0.10447297898899144,
+     0.07479579687775506,
+     0.11490423600738242
+    ],
+    "seasons_at_or_above_0.005": 4
+   },
+   "model_minus_history_only": {
+    "mean": 0.02128767861211231,
+    "per_season": [
+     0.013780249419588997,
+     0.03016081849093688,
+     0.03454697709998378,
+     0.0066626694379395834
+    ],
+    "seasons_at_or_above_0.005": 4
+   },
+   "model_minus_without_workload_and_age": {
+    "mean": 0.004431047445942526,
+    "per_season": [
+     0.00757774244545939,
+     0.004488453365662393,
+     0.0016264642047126854,
+     0.004031529767935638
+    ],
+    "seasons_at_or_above_0.005": 1
+   },
+   "per_site_scaling_minus_model": {
+    "mean": 0.0012111592134575744,
+    "per_season": [
+     0.005134198249162614,
+     0.0008713622740016413,
+     5.7440022952048864e-05,
+     -0.0012183636922860064
+    ],
+    "seasons_at_or_above_0.005": 1
+   }
+  }
+ },
+ "expectations": {
+  "GP1": {
+   "expected": "glm_refit.py's pre-game arm reproduced to within 1e-6 macro AUC, every split and raw target",
+   "measured": "largest difference 0.00e+00 over 8 cells",
+   "as_expected": true
+  },
+  "GP2": {
+   "expected": "history pair clustered Wald log10 p < -10 on every target",
+   "measured": "raw y_next -inf; raw y_pre -inf; episode y_next -135.3; episode y_pre -151.4",
+   "as_expected": true
+  },
+  "GP3": {
+   "expected": "count coefficient > 0 and days coefficient < 0 on every target",
+   "measured": "raw y_next +0.302 / -0.303; raw y_pre +0.285 / -0.329; episode y_next +0.391 / -0.014; episode y_pre +0.394 / -0.005",
+   "as_expected": true
+  },
+  "GP4": {
+   "expected": "history-only minus pre-game-only > +0.10 (raw targets) and > +0.04 (episode targets)",
+   "measured": "raw y_next +0.1791; raw y_pre +0.1750; episode y_next +0.1044; episode y_pre +0.1129",
+   "as_expected": true
+  },
+  "GP5": {
+   "expected": "THE MODEL minus history-only within [-0.010, +0.020] on every target",
+   "measured": "raw y_next +0.0006; raw y_pre +0.0078; episode y_next +0.0151; episode y_pre +0.0213",
+   "as_expected": false
+  },
+  "GP6": {
+   "expected": "|THE MODEL minus the model without the six workload-and-age columns| < 0.005 on every target",
+   "measured": "raw y_next -0.0004; raw y_pre +0.0011; episode y_next +0.0009; episode y_pre +0.0044",
+   "as_expected": true
+  }
+ }
+}

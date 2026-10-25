@@ -1,0 +1,240 @@
+{
+ "meta": {
+  "script": "revision/paired_intervals_d6keep.py",
+  "B": 1000,
+  "quick": false,
+  "frozen_injuries_sha256": "0be7d366acba8bd01867b288ecf0c93a2e21df0a3a83a0d833067779fcde8f15",
+  "labels": "d6keep (corrected, primary from 10-23)",
+  "inputs": "pre-game 35",
+  "base": "BPNet-Linear",
+  "d6_counts": {
+   "coded_rows_v1": 7032,
+   "coded_rows_d6": 7032,
+   "raw_y_next_v1": 12835,
+   "raw_y_next_d6": 12836,
+   "raw_y_season_v1": 5123,
+   "raw_y_season_d6": 5123,
+   "episode_starting_rows_d6": 5073,
+   "episode_y_next_d6": 10000,
+   "episode_y_season_d6": 3716,
+   "cells_with_prior_injury_v1": 364923,
+   "cells_with_prior_injury_d6": 399125,
+   "touched_rows": 704
+  }
+ },
+ "results": {
+  "raw": {
+   "y_next": {
+    "CB-long minus BPNet-Linear": {
+     "point": 0.004932617370469183,
+     "ci95": [
+      -0.007200876578833146,
+      0.015608435223923274
+     ],
+     "bootstrap_sd": 0.0057976842246654425,
+     "share_above_zero": 0.815,
+     "per_season_point": [
+      0.012341623417750247,
+      -0.0019911556593028568,
+      0.006429483809574421,
+      0.002950517913854922
+     ]
+    },
+    "BPNet-PLR minus BPNet-Linear": {
+     "point": 0.004353208156405497,
+     "ci95": [
+      -0.004915330450979433,
+      0.013681259496699998
+     ],
+     "bootstrap_sd": 0.00481102956056129,
+     "share_above_zero": 0.807,
+     "per_season_point": [
+      0.010661986972823168,
+      0.003818118109593094,
+      -0.0010604120280542917,
+      0.003993139571260018
+     ]
+    },
+    "BPNet-MLP minus BPNet-Linear": {
+     "point": 0.005122606041253974,
+     "ci95": [
+      -0.0020860049898853107,
+      0.013337804501263937
+     ],
+     "bootstrap_sd": 0.003966083410973442,
+     "share_above_zero": 0.916,
+     "per_season_point": [
+      0.005790188717185507,
+      0.005260570491927963,
+      0.00839263744426677,
+      0.0010470275116356564
+     ]
+    }
+   },
+   "y_season": {
+    "CB-long minus BPNet-Linear": {
+     "point": 0.01570529844887536,
+     "ci95": [
+      0.006671956767739795,
+      0.026367382528722134
+     ],
+     "bootstrap_sd": 0.005038610578004061,
+     "share_above_zero": 1.0,
+     "per_season_point": [
+      0.026142681825914282,
+      0.014821940875677786,
+      0.01976519234753016,
+      0.0020913787463792133
+     ]
+    },
+    "BPNet-PLR minus BPNet-Linear": {
+     "point": 0.01649877417214271,
+     "ci95": [
+      0.0075825388314689135,
+      0.027410979155365153
+     ],
+     "bootstrap_sd": 0.00500041092095511,
+     "share_above_zero": 0.999,
+     "per_season_point": [
+      0.024004576574357617,
+      0.01678238221370465,
+      0.008986046978427753,
+      0.016222090922080823
+     ]
+    },
+    "BPNet-MLP minus BPNet-Linear": {
+     "point": 0.014880824961381933,
+     "ci95": [
+      0.00632636421267788,
+      0.026437199355935255
+     ],
+     "bootstrap_sd": 0.005372166766483089,
+     "share_above_zero": 0.999,
+     "per_season_point": [
+      0.01901211052030971,
+      0.015606108014910136,
+      0.013068026545694611,
+      0.011837054764613275
+     ]
+    }
+   }
+  },
+  "episode": {
+   "y_next": {
+    "CB-long minus BPNet-Linear": {
+     "point": 0.010170386059903225,
+     "ci95": [
+      -0.0017380172982614846,
+      0.02280560252850897
+     ],
+     "bootstrap_sd": 0.006500095922044463,
+     "share_above_zero": 0.958,
+     "per_season_point": [
+      0.01889818586597314,
+      0.008872070235587004,
+      0.005676514004678723,
+      0.007234774133374033
+     ]
+    },
+    "BPNet-PLR minus BPNet-Linear": {
+     "point": 0.0032209878112298695,
+     "ci95": [
+      -0.005665055459025275,
+      0.014309119537971716
+     ],
+     "bootstrap_sd": 0.005093017984291948,
+     "share_above_zero": 0.776,
+     "per_season_point": [
+      0.00407023987465327,
+      0.004168309776759638,
+      0.0003279497145604049,
+      0.004317451878946166
+     ]
+    },
+    "BPNet-MLP minus BPNet-Linear": {
+     "point": -0.0003955155229773688,
+     "ci95": [
+      -0.007545151805861799,
+      0.008770324866830667
+     ],
+     "bootstrap_sd": 0.0042313997014132325,
+     "share_above_zero": 0.515,
+     "per_season_point": [
+      -0.001932762217886408,
+      -0.006575939713987067,
+      0.011450864767852953,
+      -0.0045242249278889535
+     ]
+    }
+   },
+   "y_season": {
+    "CB-long minus BPNet-Linear": {
+     "point": 0.030378837493248795,
+     "ci95": [
+      0.0169140782445629,
+      0.046238578913794084
+     ],
+     "bootstrap_sd": 0.007078185640523808,
+     "share_above_zero": 1.0,
+     "per_season_point": [
+      0.04182856606327778,
+      0.024649457729136737,
+      0.039656583157020586,
+      0.015380743023560073
+     ]
+    },
+    "BPNet-PLR minus BPNet-Linear": {
+     "point": 0.01666379269873272,
+     "ci95": [
+      0.006115358867188482,
+      0.02747223849741288
+     ],
+     "bootstrap_sd": 0.005487106257570557,
+     "share_above_zero": 0.999,
+     "per_season_point": [
+      0.019883122947325305,
+      0.021056991729086927,
+      0.018838117364656237,
+      0.006876938753862416
+     ]
+    },
+    "BPNet-MLP minus BPNet-Linear": {
+     "point": 0.014900849918629527,
+     "ci95": [
+      0.0046508033880302245,
+      0.025105086522732332
+     ],
+     "bootstrap_sd": 0.005621859973487874,
+     "share_above_zero": 0.997,
+     "per_season_point": [
+      0.019805097450951492,
+      0.017732680409129564,
+      0.02134412661217655,
+      0.0007214952022605026
+     ]
+    }
+   }
+  }
+ },
+ "controls": {
+  "PI1_max_abs_dev_vs_harness_macro": 2.220446049250313e-16,
+  "PI2_max_abs_dev_vs_stored_means": 1.1102230246251565e-16
+ },
+ "expectations": {
+  "PI1": {
+   "as_expected": true,
+   "expected": "weighted AUC with unit weights equals the harness macro AUC to 1e-9",
+   "measured": "2.22e-16"
+  },
+  "PI2": {
+   "as_expected": true,
+   "expected": "point estimates equal the stored season means to 1e-9",
+   "measured": "1.11e-16"
+  },
+  "PI3": {
+   "as_expected": true,
+   "expected": "CB-long minus BPNet-Linear, pre-injury: interval excludes 0 on both labels",
+   "measured": "(+0.0067, +0.0264); (+0.0169, +0.0462)"
+  }
+ }
+}

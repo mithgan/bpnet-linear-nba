@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "script": "revision/d6_corrected_labels.py",
+  "v1_rows": 15789,
+  "rule": "admissible = onset in [max(start-7, previous absence end + 1), end] and a usable return date"
+ },
+ "states_all_rows": {
+  "not a matcher row": 10317,
+  "not reproduced (kept)": 349,
+  "unchanged": 3027,
+  "changed body part": 704,
+  "became unattributed": 1392
+ },
+ "states_retained_validation_matcher_rows": {
+  "not a matcher row": 0,
+  "not reproduced (kept)": 204,
+  "unchanged": 1392,
+  "changed body part": 385,
+  "became unattributed": 588
+ },
+ "D1_control_reproduced_share": 0.920591669910471,
+ "D3_affected_share": 0.3787465940054496,
+ "retained_attributed_injuries": {
+  "window_2017_24_v1": 5123,
+  "window_2017_24_d6": 4046,
+  "all_seasons_v1": 7032,
+  "all_seasons_d6": 5640
+ },
+ "report_check": {
+  "first_report_game_date": "2018-12-17",
+  "coverage_of_attributed_rows_from_first_report": 0.6468678380443086,
+  "coverage_by_season": {
+   "2018-19": 0.6319444444444444,
+   "2019-20": 0.5798045602605864,
+   "2020-21": 0.5667107001321003,
+   "2021-22": 0.6263219741480611,
+   "2022-23": 0.6750298685782556,
+   "2023-24": 0.6912991656734208,
+   "2024-25": 0.7185430463576159
+  },
+  "v1_label_by_source": {
+   "official report rows (D4 control)": {
+    "n_scored": 129,
+    "agree": 0.9844961240310077
+   },
+   "matcher rows, stale winner (D5)": {
+    "n_scored": 856,
+    "agree": 0.23948598130841123
+   },
+   "matcher rows, winner not stale": {
+    "n_scored": 1924,
+    "agree": 0.9506237006237006
+   },
+   "matcher rows not reproduced (kept)": {
+    "n_scored": 257,
+    "agree": 0.914396887159533
+   },
+   "second-stage tolerance matches": {
+    "n_scored": 221,
+    "agree": 0.6334841628959276
+   }
+  },
+  "changed rows: v1 label": {
+   "n_scored": 551,
+   "agree": 0.012704174228675136
+  },
+  "changed rows: corrected label": {
+   "n_scored": 551,
+   "agree": 0.9455535390199638
+  },
+  "became-unattributed rows: v1 label (what was removed)": {
+   "n_scored": 279,
+   "agree": 0.5161290322580645
+  },
+  "whole file, retained, attributed: v1": {
+   "n_scored": 3387,
+   "agree": 0.7487452022438736
+  },
+  "whole file, retained, attributed: corrected": {
+   "n_scored": 3108,
+   "agree": 0.935006435006435
+  },
+  "by_season": {
+   "2018-19": {
+    "v1": {
+     "n_scored": 273,
+     "agree": 0.7472527472527473
+    },
+    "corrected": {
+     "n_scored": 224,
+     "agree": 0.9241071428571429
+    }
+   },
+   "2019-20": {
+    "v1": {
+     "n_scored": 356,
+     "agree": 0.6039325842696629
+    },
+    "corrected": {
+     "n_scored": 256,
+     "agree": 0.875
+    }
+   },
+   "2020-21": {
+    "v1": {
+     "n_scored": 429,
+     "agree": 0.752913752913753
+    },
+    "corrected": {
+     "n_scored": 400,
+     "agree": 0.9675
+    }
+   },
+   "2021-22": {
+    "v1": {
+     "n_scored": 533,
+     "agree": 0.7523452157598499
+    },
+    "corrected": {
+     "n_scored": 507,
+     "agree": 0.9349112426035503
+    }
+   },
+   "2022-23": {
+    "v1": {
+     "n_scored": 565,
+     "agree": 0.7805309734513274
+    },
+    "corrected": {
+     "n_scored": 545,
+     "agree": 0.9614678899082569
+    }
+   },
+   "2023-24": {
+    "v1": {
+     "n_scored": 580,
+     "agree": 0.8017241379310345
+    },
+    "corrected": {
+     "n_scored": 555,
+     "agree": 0.9495495495495495
+    }
+   },
+   "2024-25": {
+    "v1": {
+     "n_scored": 651,
+     "agree": 0.7480798771121352
+    },
+    "corrected": {
+     "n_scored": 621,
+     "agree": 0.9066022544283414
+    }
+   }
+  }
+ },
+ "expectations": {
+  "D1": {
+   "as_expected": true,
+   "expected": "reproduced share >= 0.90",
+   "measured": 0.9206
+  },
+  "D2": {
+   "as_expected": true,
+   "expected": "states partition every row",
+   "measured": {
+    "not a matcher row": 10317,
+    "not reproduced (kept)": 349,
+    "unchanged": 3027,
+    "changed body part": 704,
+    "became unattributed": 1392
+   }
+  },
+  "D3": {
+   "as_expected": true,
+   "expected": "affected share in [0.30, 0.50]",
+   "measured": 0.3787
+  },
+  "D4": {
+   "as_expected": true,
+   "expected": "official-report rows agree >= 0.95",
+   "measured": {
+    "n_scored": 129,
+    "agree": 0.9844961240310077
+   }
+  },
+  "D5": {
+   "as_expected": true,
+   "expected": "stale-won v1 labels agree < 0.60",
+   "measured": {
+    "n_scored": 856,
+    "agree": 0.23948598130841123
+   }
+  },
+  "D6": {
+   "as_expected": true,
+   "expected": "corrected beats v1 on changed rows by >= 0.20",
+   "measured": {
+    "v1": {
+     "n_scored": 551,
+     "agree": 0.012704174228675136
+    },
+    "corrected": {
+     "n_scored": 551,
+     "agree": 0.9455535390199638
+    }
+   }
+  }
+ }
+}

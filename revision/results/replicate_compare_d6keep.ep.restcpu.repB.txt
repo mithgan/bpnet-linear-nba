@@ -1,0 +1,35 @@
+REPLICATES OF no_same_game_ep_d6keep
+  A: /home/mithrangan/nba_data/revision/no_same_game_ep_d6keep.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_ep_d6keep
+  B: /home/mithrangan/nba_data/revision/no_same_game_ep_d6keep_repB.json  |  /home/mithrangan/nba_data/revision/predictions/no_same_game_ep_d6keep_repB
+
+PARTIAL REPLICATE: 440 numbers and 21 prediction files exist only in A (arms B did not repeat); they are not compared
+
+RESULT FILES: 1672 numbers compared; 18 differ; 0 only in A, 0 only in B
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / ens_auc / p_at_1pct_next :  A 0.008177318700236712  B 0.00796212610286206  (0.000215)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / ens_auc / y_next :  A 0.5865733059584566  B 0.5865709304250069  (2.38e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / p_at_1pct_next :  A 0.008177318700236712  B 0.00796212610286206  (0.000215)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / mean_auc / y_next :  A 0.5865733059584566  B 0.5865709304250069  (2.38e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [0] / p_at_1pct_next :  A 0.008177318700236712  B 0.00796212610286206  (0.000215)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [0] / y_next :  A 0.5865733059584566  B 0.5865709304250069  (2.38e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [1] / p_at_1pct_next :  A 0.008177318700236712  B 0.00796212610286206  (0.000215)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [1] / y_next :  A 0.5865733059584566  B 0.5865709304250069  (2.38e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [2] / p_at_1pct_next :  A 0.008177318700236712  B 0.00796212610286206  (0.000215)
+    DIFFERS  runs / LogisticRegression | all 145 / 2022-23 / per_seed / [2] / y_next :  A 0.5865733059584566  B 0.5865709304250069  (2.38e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / ens_auc / y_next :  A 0.5924620013210856  B 0.5924548971211591  (7.1e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / mean_auc / y_next :  A 0.5924620013210856  B 0.5924548971211591  (7.1e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / mean_auc / y_next_both_kinds_same_sites :  A 0.5772903344655664  B 0.577295037176075  (4.7e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / mean_auc / y_next_earlier :  A 0.5602295746880385  B 0.5602372171236345  (7.64e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / mean_auc / y_next_last_game :  A 0.6081883434750436  B 0.6081877546803945  (5.89e-07)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [0] / y_next :  A 0.5924620013210856  B 0.5924548971211591  (7.1e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [1] / y_next :  A 0.5924620013210856  B 0.5924548971211591  (7.1e-06)
+    DIFFERS  runs / LogisticRegression | all 145 / 2023-24 / per_seed / [2] / y_next :  A 0.5924620013210856  B 0.5924548971211591  (7.1e-06)
+
+PREDICTION STORES: A has 97 files, B has 76; 76 compared (456 arrays): 74 identical, 2 differ
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 0 y_next  25818 of 464724 cells, largest 0.0355
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 1 y_next  25818 of 464724 cells, largest 0.0355
+    DIFFERS  LogisticRegression | all 145 | 2022-23 : seed slot 2 y_next  25818 of 464724 cells, largest 0.0355
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 0 y_next  52566 of 473094 cells, largest 0.0256
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 1 y_next  52566 of 473094 cells, largest 0.0256
+    DIFFERS  LogisticRegression | all 145 | 2023-24 : seed slot 2 y_next  52566 of 473094 cells, largest 0.0256
+
+VERDICT  DIFFERENT: see above; the arms listed must be fitted a third time
