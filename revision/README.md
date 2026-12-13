@@ -18,9 +18,9 @@ data-preparation scripts do not.
 | Table 5, regression row | `results/glm_pregame_d6keep.json` |
 | Table 5, intervals | `results/paired_intervals_d6keep.json` |
 | Section 3.2, the five further variants | `../reference/v70_table2.json` (submitted inputs and labels) |
-| Table 6 | `results/robustness_d6keep_pregame.json` |
-| Table 7 and every regression coefficient | `results/glm_pregame_d6keep.json`, under `inference`, then the label, then `coefficients` |
-| Table 8 | `results/recency_check_d6keep.json` |
+| Table 6 and every regression coefficient | `results/glm_pregame_d6keep.json`, under `inference`, then the label, then `coefficients` |
+| Table 7 | `results/recency_check_d6keep.json` |
+| Table 8 | `results/robustness_d6keep_pregame.json` |
 | Section 3.3, partial pooling | `results/partial_pooling_d6keep.json` |
 | Section 3.4, calibration, and Figure 3 | `results/calibration_d6keep.json`, `results/calibration_ep_d6keep.json`; drawn by `../figures/render_decision_curves.py` |
 | Section 3.4, without the 1,392 unconfirmed labels | `results/no_same_game_d6.json`, `results/no_same_game_ep_d6.json`, `results/glm_pregame_d6.json` |
@@ -82,7 +82,7 @@ run writes its own result file.
 | `recency_check.py` | The history effect in delay bands |
 | `feature_tiers.py` | Table 4 tiers |
 | `calibration.py` | Calibration, PR-AUC and decision curves |
-| `robustness.py` | Table 6 for BPNet-Linear, BPNet-MLP and CB-long: healthy-only, player holdout, never-seen players, label permutation |
+| `robustness.py` | Table 8 for BPNet-Linear, BPNet-MLP and CB-long: healthy-only, player holdout, never-seen players, label permutation |
 | `partial_pooling.py` | Site-specific deviations shrunk toward the shared coefficients |
 | `baseline_regularisation.py` | Per-site logistic regression and XGBoost tuned on the held-out season (`_cext`: wider grid) |
 | `paired_intervals_d6keep.py` | Player-and-seed bootstrap intervals for model differences, from stored predictions |
