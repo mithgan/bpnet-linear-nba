@@ -1,9 +1,29 @@
 # Revision analyses (October 2026)
 
-This folder holds the code, corrected labels and verified results for the major revision of
-Convergence submission 100266. Nothing outside `revision/` changes. `reference/v70_run.py` and
-`data/injuries_derived.csv.gz` are the submitted versions, frozen, and every script here
-checks that it reproduces them before doing anything else.
+This folder holds the code, corrected labels and results for *Interpretable Per-Body-Part Injury
+Prediction in the NBA: How Close a Linear Model Comes*. `reference/v70_run.py` and
+`data/injuries_derived.csv.gz` are the originally submitted versions, kept unchanged. The scripts
+that fit models check these files before fitting anything; the helper, comparison and
+data-preparation scripts do not.
+
+## Where each number in the paper comes from
+
+| In the paper | File |
+|---|---|
+| Section 2.2, the label correction and its 74.9% to 90.1% agreement | `d6/d6keep.json`, written by `d6_corrected_labels.py` |
+| Section 2.5, the 21 graph variants | `graph_variants.md` |
+| Table 4 | `results/feature_tiers_d6keep.json`, `results/feature_tiers_ep_d6keep.json`; regression rows from `results/glm_pregame_d6keep.json` |
+| Table 5 | `results/no_same_game_d6keep.json`, `results/no_same_game_ep_d6keep.json` |
+| Table 5, tuned rows | `results/baseline_regularisation_d6keep_pregame_cext.json` |
+| Table 5, regression row | `results/glm_pregame_d6keep.json` |
+| Table 5, intervals | `results/paired_intervals_d6keep.json` |
+| Section 3.2, the five further variants | `../reference/v70_table2.json` (submitted inputs and labels) |
+| Table 6 | `results/robustness_d6keep_pregame.json` |
+| Table 7 and every regression coefficient | `results/glm_pregame_d6keep.json`, under `inference`, then the label, then `coefficients` |
+| Table 8 | `results/recency_check_d6keep.json` |
+| Section 3.3, partial pooling | `results/partial_pooling_d6keep.json` |
+| Section 3.4, calibration, and Figure 3 | `results/calibration_d6keep.json`, `results/calibration_ep_d6keep.json`; drawn by `../figures/render_decision_curves.py` |
+| Section 3.4, without the 1,392 unconfirmed labels | `results/no_same_game_d6.json`, `results/no_same_game_ep_d6.json`, `results/glm_pregame_d6.json` |
 
 ## What changed relative to the submitted analysis
 
@@ -75,14 +95,20 @@ prediction.
 
 ## Results (`results/`)
 
-These are copies of every verified result file, together with the copy comparisons
+These are the result files, together with the comparisons of the two copies
 (`replicate_compare_*.txt`) and the queue's verdict lines (`status_copy_verdicts.txt`).
 
-Every number is identical across the two copies, with two exceptions:
+On the corrected labels, the two copies are identical except for:
 - BPNet-GAT, whose message passing uses a GPU `scatter_add` that is not deterministic. Its copies
-  differ by up to 0.010 in a single season and about 0.002 in the four-season mean.
+  differ by up to 0.010 in a single season and about 0.002 in the four-season mean. The paper
+  reports the first.
 - Per-site logistic regression on all 145 inputs, which differs by at most 0.00003 (solver
   rounding).
+- `glm_refit_d6keep.json`, where 4 of 5,397 numbers differ by at most 2e-12.
+
+Three files are on the original labels and are kept for comparison: `no_same_game.json`,
+`no_same_game_ep.json` and `glm_pregame.json`. Copies of the first two differ more widely, including
+some CatBoost fits. No number in the paper's tables comes from them.
 
 Headline numbers, on corrected labels and pre-game inputs, macro AUC 7-day / pre-injury:
 - BPNet-Linear 0.697 / 0.710
@@ -95,8 +121,11 @@ Headline numbers, on corrected labels and pre-game inputs, macro AUC 7-day / pre
 
 The scripts were run inside WSL with the paths fixed at the top of each file:
 - `ROOT` is the Windows checkout as WSL sees it;
-- `DATA` is `~/nba_data`, holding `game_level_stats_2015_2025.csv`, `injuries_derived.csv` and
-  `freeze/features.json`.
+- `DATA` is `~/nba_data`, holding `game_level_stats_2015_2025.csv`, `injuries_derived.csv`,
+  `freeze/features.json` and `v64b_outputs/v64b_results.json`. The two JSON files are in `inputs/`.
+- `d6_corrected_labels.py` and `matcher_provenance.py` read an `injury_data/` folder: the three
+  `injuries_*.csv` source files from `data/provenance/`, `injuries_derived.csv`, and
+  `official_only/report_reasons.csv`, which is `data/provenance/official_report_reasons.csv.gz`.
 
 To run elsewhere:
 1. Edit those two paths.

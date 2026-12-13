@@ -1,0 +1,496 @@
+{
+ "groups": {
+  "injury history": [
+   "hist_count",
+   "hist_days"
+  ],
+  "body-part identity": [
+   "is_Abdomen/Core",
+   "is_Achilles",
+   "is_Ankle",
+   "is_Arm/Elbow",
+   "is_Back",
+   "is_Calf",
+   "is_Foot",
+   "is_Groin/Adductor",
+   "is_Hamstring",
+   "is_Hand/Wrist",
+   "is_Head/Face/Neck",
+   "is_Heel",
+   "is_Hip",
+   "is_Knee",
+   "is_Leg/Shin",
+   "is_Quadriceps",
+   "is_Shoulder",
+   "is_Other"
+  ],
+  "minutes load (lagged)": [
+   "MIN_L5",
+   "MIN_L10",
+   "MIN_L20",
+   "PRIOR_SEASON_MIN_PER_GAME"
+  ],
+  "usage & possession (lag)": [
+   "USG_AVG_L5",
+   "USG_AVG_L10",
+   "PACE_AVG_L5",
+   "PACE_AVG_L10",
+   "TOUCHES_SUM_L10",
+   "DEF_POSS_L5",
+   "DEF_POSS_L10"
+  ],
+  "distance & speed (lagged)": [
+   "DIST_L5",
+   "DIST_L10",
+   "DIST_L20"
+  ],
+  "schedule & rest": [
+   "DAYS_REST",
+   "IS_BACK_TO_BACK",
+   "GAMES_L7_DAYS",
+   "GAMES_L14_DAYS"
+  ],
+  "age & body": [
+   "AGE",
+   "PLAYER_HEIGHT_INCHES",
+   "PLAYER_WEIGHT",
+   "EXPERIENCE"
+  ],
+  "same-game box score (post-hoc)": [
+   "HOME_AWAY",
+   "GAME_NUMBER_IN_SEASON",
+   "MIN",
+   "PTS",
+   "BASIC_FGM",
+   "BASIC_FGA",
+   "BASIC_FG_PCT",
+   "BASIC_FG3M",
+   "BASIC_FG3A",
+   "BASIC_FG3_PCT",
+   "BASIC_FTM",
+   "BASIC_FTA",
+   "BASIC_FT_PCT",
+   "BASIC_OREB",
+   "BASIC_DREB",
+   "BASIC_REB",
+   "BASIC_AST",
+   "BASIC_STL",
+   "BASIC_BLK",
+   "BASIC_TOV",
+   "BASIC_PF",
+   "BASIC_PTS",
+   "PLUS_MINUS",
+   "ADV_OFF_RATING",
+   "ADV_DEF_RATING",
+   "ADV_NET_RATING",
+   "ADV_AST_PCT",
+   "ADV_AST_TO",
+   "ADV_AST_RATIO",
+   "ADV_OREB_PCT",
+   "ADV_DREB_PCT",
+   "ADV_REB_PCT",
+   "ADV_TOV_RATIO",
+   "EFG_PCT",
+   "TS_PCT",
+   "USG_PCT",
+   "PACE",
+   "PACE_PER40",
+   "POSSESSIONS",
+   "ADV_PIE",
+   "USG_PCT_FGM",
+   "USG_PCT_FGA",
+   "USG_PCT_FG3M",
+   "USG_PCT_FG3A",
+   "USG_PCT_FTM",
+   "USG_PCT_FTA",
+   "USG_PCT_OREB",
+   "USG_PCT_DREB",
+   "USG_PCT_REB",
+   "USG_PCT_AST",
+   "USG_PCT_TOV",
+   "USG_PCT_STL",
+   "USG_PCT_BLK",
+   "USG_PCT_BLKA",
+   "USG_PCT_PF",
+   "USG_PCT_PFD",
+   "USG_PCT_PTS",
+   "AVG_SPEED",
+   "DIST_MILES",
+   "REB_CHANCES_OFF",
+   "REB_CHANCES_DEF",
+   "REB_CHANCES",
+   "TOUCHES",
+   "SECONDARY_AST",
+   "FT_AST",
+   "PASSES",
+   "TRACK_AST",
+   "CFGM",
+   "CFGA",
+   "CFG_PCT",
+   "UCFGM",
+   "UCFGA",
+   "UCFG_PCT",
+   "DEF_RIM_FGM",
+   "DEF_RIM_FGA",
+   "DEF_RIM_FG_PCT",
+   "FTA_RATE",
+   "TM_TOV_PCT",
+   "OPP_EFG_PCT",
+   "OPP_FTA_RATE",
+   "OPP_TOV_PCT",
+   "OPP_OREB_PCT",
+   "CONTESTED_SHOTS",
+   "CONTESTED_SHOTS_2PT",
+   "CONTESTED_SHOTS_3PT",
+   "DEFLECTIONS",
+   "CHARGES_DRAWN",
+   "SCREEN_AST",
+   "SCREEN_AST_PTS",
+   "LOOSE_BALLS_OFF",
+   "LOOSE_BALLS_DEF",
+   "LOOSE_BALLS",
+   "BOX_OUTS_OFF",
+   "BOX_OUTS_DEF",
+   "BOX_OUTS",
+   "BASIC_BLKA",
+   "BASIC_PFD",
+   "DEF_MATCHUP_MIN",
+   "DEF_PARTIAL_POSS",
+   "DEF_SWITCHES_ON",
+   "DEF_PTS_ALLOWED",
+   "DEF_REB",
+   "DEF_AST_ALLOWED",
+   "DEF_TOV_FORCED",
+   "DEF_STL",
+   "DEF_BLK",
+   "DEF_FGM_ALLOWED",
+   "DEF_FGA_ALLOWED",
+   "DEF_FG_PCT_ALLOWED",
+   "DEF_FG3M_ALLOWED",
+   "DEF_FG3A_ALLOWED",
+   "DEF_FG3_PCT_ALLOWED",
+   "DEF_MATCHUP_MIN_L10",
+   "MIN_L7_DAYS",
+   "MIN_L28_DAYS",
+   "DIST_L7_DAYS",
+   "DIST_L28_DAYS",
+   "ACWR_min_7_28",
+   "ACWR_dist_7_28",
+   "STD_GAMES_PLAYED",
+   "STD_MIN_MEAN",
+   "STD_DIST_MEAN",
+   "STD_USG_MEAN"
+  ]
+ },
+ "panel": [
+  {
+   "group": "injury history",
+   "cols": 2,
+   "shap": 23.377223349270718,
+   "shap_rank": 2.5,
+   "shap_per_split": [
+    17.351058852879678,
+    28.868094293342907,
+    22.223488280328187,
+    25.06625197053211
+   ],
+   "rank_per_split": [
+    3,
+    2,
+    3,
+    2
+   ],
+   "perm": 0.1419901264411792,
+   "perm_per_split": [
+    0.1654851179968243,
+    0.13650989668920133,
+    0.1377506606164005,
+    0.12821483046229065
+   ],
+   "abl": 0.11215029450568281,
+   "abl_per_split": [
+    0.14329226065262146,
+    0.11429302001518993,
+    0.11165371325697993,
+    0.07936218409793994
+   ],
+   "univ": 0.6746631747833478,
+   "univ_best": "hist_count"
+  },
+  {
+   "group": "body-part identity",
+   "cols": 18,
+   "shap": 36.615473939504284,
+   "shap_rank": 1.0,
+   "shap_per_split": [
+    36.32453661935667,
+    37.564607544947634,
+    32.76934666578899,
+    39.80340492792385
+   ],
+   "rank_per_split": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "perm": 0.032579797738506694,
+   "perm_per_split": [
+    0.04471412698191901,
+    0.021569360643701185,
+    0.03361134101812979,
+    0.030424362310276787
+   ],
+   "abl": 0.0067373146172071685,
+   "abl_per_split": [
+    0.00537101782068794,
+    -3.9808166617305574e-05,
+    0.007627101640981904,
+    0.013990947173776136
+   ],
+   "univ": 0.5,
+   "univ_best": ""
+  },
+  {
+   "group": "minutes load (lagged)",
+   "cols": 4,
+   "shap": 2.6491807675392565,
+   "shap_rank": 6.25,
+   "shap_per_split": [
+    2.9732298133002066,
+    2.066089410081185,
+    3.2079854243127732,
+    2.349418422462862
+   ],
+   "rank_per_split": [
+    6,
+    7,
+    6,
+    6
+   ],
+   "perm": 0.005542994440508514,
+   "perm_per_split": [
+    0.016140836782431056,
+    0.0027026345045808586,
+    0.004808608282976579,
+    -0.001480101807954437
+   ],
+   "abl": 0.0034951576152078834,
+   "abl_per_split": [
+    -0.0061056306130765625,
+    0.0024723689884554867,
+    0.010193959276434295,
+    0.007419932809018315
+   ],
+   "univ": 0.5392803234791027,
+   "univ_best": "MIN_L10"
+  },
+  {
+   "group": "usage & possession (lag)",
+   "cols": 7,
+   "shap": 4.321035363774855,
+   "shap_rank": 4.5,
+   "shap_per_split": [
+    4.7905378386382615,
+    3.9651851363342727,
+    4.724210143551477,
+    3.8042083365754062
+   ],
+   "rank_per_split": [
+    4,
+    4,
+    5,
+    5
+   ],
+   "perm": 0.0045672728021066145,
+   "perm_per_split": [
+    0.011942004338570289,
+    0.00510193610410159,
+    -0.005064103446202117,
+    0.006289254211956696
+   ],
+   "abl": 0.0008921569470055346,
+   "abl_per_split": [
+    0.000993160506044477,
+    0.006463441238305445,
+    -0.0053477986356659235,
+    0.0014598246793381398
+   ],
+   "univ": 0.5400638353516205,
+   "univ_best": "DEF_POSS_L10"
+  },
+  {
+   "group": "distance & speed (lagged)",
+   "cols": 3,
+   "shap": 2.261388119297146,
+   "shap_rank": 6.75,
+   "shap_per_split": [
+    2.9457789203390856,
+    2.1027292487087577,
+    2.4100842214982565,
+    1.5869600866424853
+   ],
+   "rank_per_split": [
+    7,
+    6,
+    7,
+    7
+   ],
+   "perm": 0.007738689647762337,
+   "perm_per_split": [
+    0.010314422827987113,
+    0.006931106530631337,
+    0.003961469944559259,
+    0.009747759287871638
+   ],
+   "abl": 0.001544727221610781,
+   "abl_per_split": [
+    0.0043261979144981755,
+    -4.433330665576385e-05,
+    0.00042288969134363086,
+    0.0014741545872570816
+   ],
+   "univ": 0.5375253141649634,
+   "univ_best": "DIST_L10"
+  },
+  {
+   "group": "schedule & rest",
+   "cols": 4,
+   "shap": 0.5083549277758215,
+   "shap_rank": 8.0,
+   "shap_per_split": [
+    0.809943044836111,
+    0.20376720422524466,
+    0.5663449284739348,
+    0.45336453356799544
+   ],
+   "rank_per_split": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "perm": 0.0010252094121052935,
+   "perm_per_split": [
+    0.003143472901154132,
+    -0.0008627754408702115,
+    0.0018015534602572325,
+    1.8586727880021137e-05
+   ],
+   "abl": 0.0018992422369790984,
+   "abl_per_split": [
+    0.007055279112614499,
+    0.0008843022141432622,
+    0.0021759596690440475,
+    -0.0025185720478854146
+   ],
+   "univ": 0.5061756457939276,
+   "univ_best": "DAYS_REST"
+  },
+  {
+   "group": "age & body",
+   "cols": 4,
+   "shap": 3.9599209547951437,
+   "shap_rank": 4.5,
+   "shap_per_split": [
+    3.421949477973474,
+    2.497832288964894,
+    5.9595968123447065,
+    3.960305239897502
+   ],
+   "rank_per_split": [
+    5,
+    5,
+    4,
+    4
+   ],
+   "perm": 0.011200032988332193,
+   "perm_per_split": [
+    0.008125798016626495,
+    0.01906906919059803,
+    0.011897609308594959,
+    0.005707655437509285
+   ],
+   "abl": 0.008512846966102827,
+   "abl_per_split": [
+    0.0009973226619269804,
+    0.012264675104549205,
+    0.007665905413459795,
+    0.013123484684475328
+   ],
+   "univ": 0.5068563339697011,
+   "univ_best": "EXPERIENCE"
+  },
+  {
+   "group": "same-game box score (post-hoc)",
+   "cols": 123,
+   "shap": 26.307422578042765,
+   "shap_rank": 2.5,
+   "shap_per_split": [
+    31.382965432676517,
+    22.731694873395092,
+    28.13894352370167,
+    22.976086482397772
+   ],
+   "rank_per_split": [
+    2,
+    3,
+    2,
+    3
+   ],
+   "perm": 0.027656830932235144,
+   "perm_per_split": [
+    0.03565260448760543,
+    0.021536193847653484,
+    0.03304805167787894,
+    0.020390473715802715
+   ],
+   "abl": 0.005833031045179432,
+   "abl_per_split": [
+    0.008831611540751294,
+    0.0038008999097304264,
+    0.014103657754496957,
+    -0.003404045024260949
+   ],
+   "univ": 0.5380470151478994,
+   "univ_best": "DEF_MATCHUP_MIN_L10"
+  }
+ ],
+ "baseline": {
+  "auc": 0.695163928524551,
+  "p1": 0.044871515074563814,
+  "per_split": [
+   0.7203868463064796,
+   0.686261805466818,
+   0.6910214766096141,
+   0.6829855857152923
+  ]
+ },
+ "blend": [
+  {
+   "w": 0.0,
+   "auc": 0.6716445603507599,
+   "p1": 0.023291763558366325
+  },
+  {
+   "w": 0.25,
+   "auc": 0.6793997597518947,
+   "p1": 0.04507579530539268
+  },
+  {
+   "w": 0.5,
+   "auc": 0.6849157790376443,
+   "p1": 0.04930192879695581
+  },
+  {
+   "w": 0.75,
+   "auc": 0.6899549715724542,
+   "p1": 0.05074568028775664
+  },
+  {
+   "w": 1.0,
+   "auc": 0.695163928524551,
+   "p1": 0.044871515074563814
+  }
+ ]
+}

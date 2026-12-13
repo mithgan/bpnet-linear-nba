@@ -1,10 +1,18 @@
 # BPNet-Linear — code and data
 
-## Quick start
+Code and data for *Interpretable Per-Body-Part Injury Prediction in the NBA: How Close a Linear
+Model Comes*.
+
+**The paper's numbers are in `revision/`.** `revision/README.md` lists the file behind each table
+and figure. The notebook, the reference run and the label counts described below are the original
+submission, which used all 145 inputs and uncorrected labels, so their scores are higher than the
+paper's.
+
+## Quick start (original submission)
 
 Open `notebooks/bpnet-linear.ipynb`. It downloads the released dataset and walks
-the whole paper: labels, all sixteen architectures, the rolling-origin protocol,
-calibration, and the tables.
+the originally submitted analysis: labels, all sixteen architectures, the rolling-origin
+protocol, calibration, and the tables.
 
 ```bash
 pip install -r requirements.txt
@@ -36,10 +44,11 @@ Of the 15,789 absences, 7,032 carry a body part in the taxonomy at the `official
 `high`, or `medium` confidence tiers, and those are the ones the models see. 8,010 carry
 a body part at any tier; 978 fall to a lower tier and 7,779 are unattributed.
 
-`data/provenance/` (4.5 MB) holds the inputs to the injury derivation, so the three-source
+`data/provenance/` (7.9 MB) holds the inputs to the injury derivation, so the three-source
 attribution can be audited without re-scraping 86,000 games: ten season game logs, the two
 ProSports attribution files, the live-feed attribution file, and the parsed official injury
-reports.
+reports. `official_report_reasons.csv.gz` is the fuller set of parsed reports that the corrected
+labels are checked against.
 
 Running `scrapers/l1_labels_and_features.py` against these reproduces the published label
 arrays bit for bit:
@@ -53,10 +62,9 @@ The raw scraped box-score archive (157 MB) is not redistributed. It is regenerab
 
 ## Revision (October 2026)
 
-`revision/` holds the analyses for the major revision. They use pre-game inputs, corrected
-body-part labels and an episode-aware outcome, and every number comes from two independent runs.
-It also holds the corrected label files and the verified results. Everything above describes the
-submitted version, which is unchanged. See `revision/README.md`.
+`revision/` holds the analyses the paper reports. They use pre-game inputs, corrected body-part
+labels and an episode-aware outcome. It also holds the corrected label files, the results, and the
+21 exploratory graph variants (`revision/graph_variants.md`).
 
 ## Provenance and terms
 

@@ -1,0 +1,263 @@
+{
+  "results": {
+    "LegacyA|T0_raw": {
+      "2020-21": {
+        "y_next_mean": 0.5633372410139755,
+        "y_season_mean": 0.6396087066181801
+      },
+      "2021-22": {
+        "y_next_mean": 0.5677939981952241,
+        "y_season_mean": 0.6514250134284817
+      },
+      "2022-23": {
+        "y_next_mean": 0.5843817075504686,
+        "y_season_mean": 0.6676340441570288
+      },
+      "2023-24": {
+        "y_next_mean": 0.5557114719887304,
+        "y_season_mean": 0.673632242164948
+      }
+    },
+    "LegacyA|T1_raw_hist": {
+      "2020-21": {
+        "y_next_mean": 0.7633738461140694,
+        "y_season_mean": 0.815906184526915
+      },
+      "2021-22": {
+        "y_next_mean": 0.7607025921326599,
+        "y_season_mean": 0.8078689555996302
+      },
+      "2022-23": {
+        "y_next_mean": 0.7420687658201435,
+        "y_season_mean": 0.7909471797146904
+      },
+      "2023-24": {
+        "y_next_mean": 0.7284024580481189,
+        "y_season_mean": 0.8038374316452755
+      }
+    },
+    "LegacyA|T2_full": {
+      "2020-21": {
+        "y_next_mean": 0.7687939155544944,
+        "y_season_mean": 0.8246658825758808
+      },
+      "2021-22": {
+        "y_next_mean": 0.7673352598974068,
+        "y_season_mean": 0.8195849092686753
+      },
+      "2022-23": {
+        "y_next_mean": 0.7487094546763956,
+        "y_season_mean": 0.803003484477052
+      },
+      "2023-24": {
+        "y_next_mean": 0.7335443029353272,
+        "y_season_mean": 0.8101903813242576
+      }
+    },
+    "CBlong|T0_raw": {
+      "2020-21": {
+        "y_next_mean": 0.5419204403092803,
+        "y_season_mean": 0.6288321287006788
+      },
+      "2021-22": {
+        "y_next_mean": 0.5987004817599436,
+        "y_season_mean": 0.6500052826391086
+      },
+      "2022-23": {
+        "y_next_mean": 0.5967939553527836,
+        "y_season_mean": 0.673458679093251
+      },
+      "2023-24": {
+        "y_next_mean": 0.5826765075660042,
+        "y_season_mean": 0.6762272507534463
+      }
+    },
+    "CBlong|T1_raw_hist": {
+      "2020-21": {
+        "y_next_mean": 0.7663441623499718,
+        "y_season_mean": 0.8217650056614983
+      },
+      "2021-22": {
+        "y_next_mean": 0.7635668356412084,
+        "y_season_mean": 0.8018321257895387
+      },
+      "2022-23": {
+        "y_next_mean": 0.735145285413338,
+        "y_season_mean": 0.7946207505514437
+      },
+      "2023-24": {
+        "y_next_mean": 0.740431563531161,
+        "y_season_mean": 0.808865203655092
+      }
+    },
+    "CBlong|T2_full": {
+      "2020-21": {
+        "y_next_mean": 0.7788636566592148,
+        "y_season_mean": 0.8364002707982074
+      },
+      "2021-22": {
+        "y_next_mean": 0.7637822395780711,
+        "y_season_mean": 0.8115759502820438
+      },
+      "2022-23": {
+        "y_next_mean": 0.7400137348116629,
+        "y_season_mean": 0.799572917339023
+      },
+      "2023-24": {
+        "y_next_mean": 0.7387173877742327,
+        "y_season_mean": 0.8173620279436487
+      }
+    }
+  },
+  "temporal_cols": [
+    "MIN_L5",
+    "MIN_L10",
+    "MIN_L20",
+    "DIST_L5",
+    "DIST_L10",
+    "DIST_L20",
+    "USG_AVG_L5",
+    "USG_AVG_L10",
+    "PACE_AVG_L5",
+    "PACE_AVG_L10",
+    "TOUCHES_SUM_L10",
+    "GAMES_L7_DAYS",
+    "GAMES_L14_DAYS",
+    "DEF_POSS_L5",
+    "DEF_POSS_L10",
+    "DEF_MATCHUP_MIN_L10",
+    "MIN_L7_DAYS",
+    "MIN_L28_DAYS",
+    "DIST_L7_DAYS",
+    "DIST_L28_DAYS",
+    "ACWR_min_7_28",
+    "ACWR_dist_7_28",
+    "STD_GAMES_PLAYED",
+    "STD_MIN_MEAN",
+    "STD_DIST_MEAN",
+    "STD_USG_MEAN"
+  ],
+  "raw_cols": [
+    "HOME_AWAY",
+    "DAYS_REST",
+    "IS_BACK_TO_BACK",
+    "GAME_NUMBER_IN_SEASON",
+    "AGE",
+    "PLAYER_HEIGHT_INCHES",
+    "PLAYER_WEIGHT",
+    "EXPERIENCE",
+    "MIN",
+    "PTS",
+    "BASIC_FGM",
+    "BASIC_FGA",
+    "BASIC_FG_PCT",
+    "BASIC_FG3M",
+    "BASIC_FG3A",
+    "BASIC_FG3_PCT",
+    "BASIC_FTM",
+    "BASIC_FTA",
+    "BASIC_FT_PCT",
+    "BASIC_OREB",
+    "BASIC_DREB",
+    "BASIC_REB",
+    "BASIC_AST",
+    "BASIC_STL",
+    "BASIC_BLK",
+    "BASIC_TOV",
+    "BASIC_PF",
+    "BASIC_PTS",
+    "PLUS_MINUS",
+    "ADV_OFF_RATING",
+    "ADV_DEF_RATING",
+    "ADV_NET_RATING",
+    "ADV_AST_PCT",
+    "ADV_AST_TO",
+    "ADV_AST_RATIO",
+    "ADV_OREB_PCT",
+    "ADV_DREB_PCT",
+    "ADV_REB_PCT",
+    "ADV_TOV_RATIO",
+    "EFG_PCT",
+    "TS_PCT",
+    "USG_PCT",
+    "PACE",
+    "PACE_PER40",
+    "POSSESSIONS",
+    "ADV_PIE",
+    "USG_PCT_FGM",
+    "USG_PCT_FGA",
+    "USG_PCT_FG3M",
+    "USG_PCT_FG3A",
+    "USG_PCT_FTM",
+    "USG_PCT_FTA",
+    "USG_PCT_OREB",
+    "USG_PCT_DREB",
+    "USG_PCT_REB",
+    "USG_PCT_AST",
+    "USG_PCT_TOV",
+    "USG_PCT_STL",
+    "USG_PCT_BLK",
+    "USG_PCT_BLKA",
+    "USG_PCT_PF",
+    "USG_PCT_PFD",
+    "USG_PCT_PTS",
+    "AVG_SPEED",
+    "DIST_MILES",
+    "REB_CHANCES_OFF",
+    "REB_CHANCES_DEF",
+    "REB_CHANCES",
+    "TOUCHES",
+    "SECONDARY_AST",
+    "FT_AST",
+    "PASSES",
+    "TRACK_AST",
+    "CFGM",
+    "CFGA",
+    "CFG_PCT",
+    "UCFGM",
+    "UCFGA",
+    "UCFG_PCT",
+    "DEF_RIM_FGM",
+    "DEF_RIM_FGA",
+    "DEF_RIM_FG_PCT",
+    "FTA_RATE",
+    "TM_TOV_PCT",
+    "OPP_EFG_PCT",
+    "OPP_FTA_RATE",
+    "OPP_TOV_PCT",
+    "OPP_OREB_PCT",
+    "CONTESTED_SHOTS",
+    "CONTESTED_SHOTS_2PT",
+    "CONTESTED_SHOTS_3PT",
+    "DEFLECTIONS",
+    "CHARGES_DRAWN",
+    "SCREEN_AST",
+    "SCREEN_AST_PTS",
+    "LOOSE_BALLS_OFF",
+    "LOOSE_BALLS_DEF",
+    "LOOSE_BALLS",
+    "BOX_OUTS_OFF",
+    "BOX_OUTS_DEF",
+    "BOX_OUTS",
+    "BASIC_BLKA",
+    "BASIC_PFD",
+    "DEF_MATCHUP_MIN",
+    "DEF_PARTIAL_POSS",
+    "DEF_SWITCHES_ON",
+    "DEF_PTS_ALLOWED",
+    "DEF_REB",
+    "DEF_AST_ALLOWED",
+    "DEF_TOV_FORCED",
+    "DEF_STL",
+    "DEF_BLK",
+    "DEF_FGM_ALLOWED",
+    "DEF_FGA_ALLOWED",
+    "DEF_FG_PCT_ALLOWED",
+    "DEF_FG3M_ALLOWED",
+    "DEF_FG3A_ALLOWED",
+    "DEF_FG3_PCT_ALLOWED",
+    "PRIOR_SEASON_MIN_PER_GAME"
+  ],
+  "n_temporal": 26,
+  "n_raw": 119
+}
